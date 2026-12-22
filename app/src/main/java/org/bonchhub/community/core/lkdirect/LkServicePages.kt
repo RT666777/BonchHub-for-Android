@@ -70,6 +70,11 @@ object LkServicePages {
     private val DocumentType = Regex("typedoc=(\\d+)")
     private val LmsAddress = Regex("https?://lms\\.(sut|spbgut)\\.ru(/.*)?")
     private val Email = Regex("[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+")
+    private const val STUB_MAX_CHARS = 200
+    private val NotOffered = Regex(
+        "(?:сейчас\\s+)?выбор\\s+дисциплин\\s+закрыт(?![а-я])|нет\\s+опроса(?![а-я])|сервис\\s+доступен\\s+только(?![а-я])",
+        RegexOption.IGNORE_CASE,
+    )
     private val WifiWord = Regex("wi-?fi", RegexOption.IGNORE_CASE)
 
     private fun clean(node: LkHtmlNode): String =
@@ -84,6 +89,12 @@ object LkServicePages {
             throw LkDirectException.UnexpectedPage("Личный кабинет изменил страницу «$part».")
         }
     }
+
+    private fun notOffered(document: LkHtmlNode): String? =
+        clean(document).takeIf { it.length <= STUB_MAX_CHARS && NotOffered.find(it)?.range?.first == 0 }
+
+    fun certificatesNotOffered(html: String): LkCertificates? =
+        notOffered(LkHtmlParser.parse(html))?.let { LkCertificates(documents = emptyList(), notes = listOf(it)) }
 
     private fun isEnabled(node: LkHtmlNode): Boolean =
         node.attribute("disabled") == null && node.attribute("readonly") == null
@@ -110,6 +121,7 @@ object LkServicePages {
 
     fun parseElectives(html: String): LkElectives {
         val document = LkHtmlParser.parse(html)
+        notOffered(document)?.let { return LkElectives(notice = it) }
         requireHeading(document, "Дисциплины по выбору")
 
         val terms = document.first { it.name == "select" && it.attribute("name") == "schet" }
@@ -170,6 +182,7 @@ object LkServicePages {
 
     fun parseSurvey(html: String): LkSurvey {
         val document = LkHtmlParser.parse(html)
+        if (notOffered(document) != null) return LkSurvey(emptyList())
         requireHeading(document, "Преподаватель глазами")
 
         val entries = ArrayList<LkSurveyEntry>()

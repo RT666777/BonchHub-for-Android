@@ -357,6 +357,7 @@ class LkDirectCabinet @Inject constructor(
 
     suspend fun certificates(credentials: LkCredentials): LkCertificates = withSession(credentials) { miden ->
         val list = formPage("doc_zakaz_el.php", "2042", miden)
+        parse { LkServicePages.certificatesNotOffered(list) }?.let { return@withSession it }
         val documents = parse { LkServicePages.parseCertificateDocuments(list) }
         if (documents.none { it.id == LkServicePages.CERTIFICATE_OF_STUDY }) return@withSession LkCertificates(documents)
         val form = pageText(

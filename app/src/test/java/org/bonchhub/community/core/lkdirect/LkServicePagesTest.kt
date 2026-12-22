@@ -152,6 +152,19 @@ class LkServicePagesTest {
         <p>Вы можете создать или восстановить свой <b style='color:red;'>пароль</b>&nbsp;&nbsp;для сервисного логина.</p></div>"""
 
     @Test
+    fun `a section the cabinet does not offer is an answer, not an error`() {
+        listOf("Сейчас выбор дисциплин закрыт.", "Выбор дисциплин закрыт.").forEach { text ->
+            assertEquals(LkElectives(notice = text), LkServicePages.parseElectives("<p>$text</p>"))
+        }
+        assertTrue(LkServicePages.parseSurvey("Нет опроса для Вашей группы").entries.isEmpty())
+
+        val reason = "Сервис доступен только для студентов очной формы обучения!"
+        assertEquals(LkCertificates(notes = listOf(reason)), LkServicePages.certificatesNotOffered(reason))
+        assertNull(LkServicePages.certificatesNotOffered("<h2>Единый цифровой деканат</h2>"))
+        assertThrows(LkDirectException.UnexpectedPage::class.java) { LkServicePages.parseElectives("Ошибка доступа.") }
+    }
+
+    @Test
     fun `an unfamiliar page is an error, not an empty section`() {
         listOf<(String) -> Any>(
             LkServicePages::parseElectives,
