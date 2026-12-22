@@ -37,14 +37,14 @@ Open any route with `bash Scripts/demo.sh ROUTE`. Paths are relative to the repo
 
 ## Cabinet
 
-The phone reads these sections from the university cabinet itself, see [Cabinet.md](Modules/Cabinet.md). The library entry opens the university website.
+The server reads these sections from the university cabinet, and the phone does it when the server cannot, see [Cabinet.md](Modules/Cabinet.md). The library entry opens the university website.
 
 | Screen | Route | Start here | Demo data |
 |---|---|---|---|
-| Electives | `menu/electives` | [ElectivesRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
-| Teacher survey | `menu/teacher-survey` | [TeacherSurveyRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
-| Certificates | `menu/certificates` | [CertificatesRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
-| Wi-Fi and LMS | `menu/wifi` | [ServiceAccessRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
+| Electives | `menu/electives` | [ElectivesScreen](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/ElectivesScreen.kt) | [MockCabinetServicesRemoteDataSource](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/MockCabinetServicesRemoteDataSource.kt) |
+| Teacher survey | `menu/teacher-survey` | [TeacherSurveyScreen](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/TeacherSurveyScreen.kt) | [MockCabinetServicesRemoteDataSource](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/MockCabinetServicesRemoteDataSource.kt) |
+| Certificates | `menu/certificates` | [CertificatesScreen](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CertificatesScreen.kt) | [MockCabinetServicesRemoteDataSource](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/MockCabinetServicesRemoteDataSource.kt) |
+| Wi-Fi and LMS | `menu/wifi` | [ServiceAccessScreen](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/ServiceAccessScreen.kt) | [MockCabinetServicesRemoteDataSource](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/MockCabinetServicesRemoteDataSource.kt) |
 
 ## People
 
