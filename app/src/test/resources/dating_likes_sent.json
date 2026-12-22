@@ -1,0 +1,16 @@
+{
+  "likes": [
+    {
+      "id": "u-vera",
+      "profile": {
+        "id": "u-vera", "firstName": "Вера", "age": 19, "modes": ["relationship"],
+        "photos": [{"id": "40", "url": "https://api.example/dating/photos/40/preview", "fullUrl": "https://api.example/dating/photos/40/full", "width": 1200, "height": 1500, "placeholder": null}],
+        "about": "", "answers": [], "interestIds": [], "academic": null, "isVerifiedStudent": false
+      },
+      "target": {"kind": "photo", "id": "40"},
+      "comment": "Привет! Тоже люблю Новую Голландию.",
+      "mode": "relationship",
+      "createdAt": "2026-11-15T11:00:00Z"
+    }
+  ]
+}

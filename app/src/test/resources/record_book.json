@@ -1,0 +1,79 @@
+{
+  "semesters": [
+    {
+      "course": 1,
+      "semester": 2,
+      "entries": [
+        {
+          "name": "Высшая математика",
+          "hours": 216,
+          "control": "exam",
+          "grade": "4",
+          "grade_value": 4,
+          "teachers": [{ "name": "Алексеев А.Б.", "teacher_id": 1187 }],
+          "date": "2026-06-26"
+        },
+        {
+          "name": "Дискретная математика",
+          "hours": 108,
+          "control": "zachet",
+          "grade": "зачтено",
+          "grade_value": null,
+          "teachers": [{ "name": "Лесная Т.С.", "teacher_id": null }],
+          "date": "2026-06-09"
+        },
+        {
+          "name": "Иностранный язык",
+          "hours": 108,
+          "control": "exam",
+          "grade": "4",
+          "grade_value": 4,
+          "teachers": [
+            { "name": "Синицына А.А.", "teacher_id": 902 },
+            { "name": "Солнцева Ю.М.", "teacher_id": 1043 }
+          ],
+          "date": "2026-06-17"
+        },
+        {
+          "name": "История России",
+          "hours": 72,
+          "control": "zachet",
+          "grade": "4",
+          "grade_value": 4,
+          "teachers": [{ "name": "Воронов И.И.", "teacher_id": 771 }],
+          "date": "2026-06-11"
+        }
+      ],
+      "average_grade": 4.0
+    },
+    {
+      "course": 1,
+      "semester": 1,
+      "entries": [
+        {
+          "name": "Высшая математика",
+          "hours": 216,
+          "control": "exam",
+          "grade": "3",
+          "grade_value": 3,
+          "teachers": [{ "name": "Алексеев А.Б.", "teacher_id": 1187 }],
+          "date": "2026-01-13"
+        },
+        {
+          "name": "Физическая культура и спорт",
+          "hours": 72,
+          "control": "unknown",
+          "grade": "",
+          "grade_value": null,
+          "teachers": [{ "name": "Асеев В.В.", "teacher_id": 655 }],
+          "date": null
+        }
+      ],
+      "average_grade": 3.0
+    }
+  ],
+  "average_grade": 3.75,
+  "graded_count": 4,
+  "updated_at": "2026-08-14T09:31:22.481903",
+  "is_cached": false
+}

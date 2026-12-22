@@ -1,0 +1,36 @@
+{
+  "chatId": 41,
+  "messages": [
+    {
+      "messageId": 920,
+      "chatId": 41,
+      "senderUserId": "u-self",
+      "clientMessageId": "c-920",
+      "body": "Скинул конспект",
+      "messageType": "text",
+      "sentAt": "2026-11-26T11:00:00",
+      "version": 1,
+      "isDeleted": false,
+      "reactionsVersion": 3,
+      "reactions": [
+        {"emoji": "❤", "count": 2, "userIds": ["u-peer", "u-self"]},
+        {"emoji": "👍", "count": 1, "userIds": ["u-third"]}
+      ]
+    },
+    {
+      "messageId": 921,
+      "chatId": 41,
+      "senderUserId": "u-peer",
+      "clientMessageId": "c-921",
+      "body": null,
+      "messageType": "text",
+      "sentAt": "2026-11-26T11:01:00",
+      "deletedAt": "2026-11-26T11:02:00",
+      "version": 2,
+      "isDeleted": true,
+      "reactionsVersion": 5,
+      "reactions": []
+    }
+  ],
+  "nextBeforeMessageId": null
+}

@@ -1,0 +1,15 @@
+{
+  "postId": 345,
+  "comments": [
+    {"id": 10, "postId": 345, "body": "", "createdAt": "2026-09-24T12:05:00", "isDeleted": true, "clientCommentId": null,
+     "author": {"userId": "u-friend", "name": "Иван", "avatarUrl": null, "username": null}, "isMine": false,
+     "photo": null, "reactions": [], "myReaction": null, "reactionsVersion": 4},
+    {"id": 11, "postId": 345, "body": "Привет, @anna!", "createdAt": "2026-09-24T12:06:00", "isDeleted": false, "clientCommentId": "k-11",
+     "author": {"userId": "u-me", "name": "Я Сам", "avatarUrl": null, "username": "me"}, "isMine": true,
+     "photo": {"id": 5, "url": "https://example.org/full.jpg", "previewUrl": "https://example.org/preview.jpg", "width": 800, "height": 600, "placeholder": null},
+     "reactions": [{"emoji": "👍", "count": 1}], "myReaction": "👍", "reactionsVersion": 1}
+  ],
+  "nextBeforeId": null,
+  "hasMore": false,
+  "capabilities": {"isOwner": true, "isModerator": false, "canPost": true, "postDenial": null, "canComment": true, "commentDenial": null, "canReact": true}
+}

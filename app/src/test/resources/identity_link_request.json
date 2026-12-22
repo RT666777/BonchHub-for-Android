@@ -1,0 +1,17 @@
+{
+  "client": "giveaway",
+  "client_title": "Розыгрыши",
+  "scope_summary": "имя, фамилию и группу",
+  "subject_label": "@nevsky",
+  "subject_ref": "100000001",
+  "return_url": "https://t.me/bonch_hub_bot/giveaway",
+  "student": {
+    "user_id": "8f1c0a7e4b2d",
+    "student_key": "example-student-key",
+    "first_name": "Саша",
+    "last_name": "Невский",
+    "username": "nevsky",
+    "group_name": "ИСТ-2522"
+  },
+  "is_relink": false
+}

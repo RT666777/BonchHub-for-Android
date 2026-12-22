@@ -1,0 +1,126 @@
+[
+  {
+    "chatId": 11,
+    "chatType": "direct",
+    "title": null,
+    "createdByUserId": "u-self",
+    "lastEventId": 482,
+    "createdAt": "2026-08-10T09:12:04",
+    "updatedAt": "2026-08-17T18:40:22",
+    "viewerRole": "member",
+    "peer": {
+      "userId": "u-peer",
+      "firstName": "Аркадий",
+      "lastName": "Белов",
+      "avatar_url": "https://api.example.test/get_media?file_path=media/avatars/3f8c1d0a9b2e4c75.jpg",
+      "status": "Готовлюсь к пересдаче",
+      "emoji_id": "🎧",
+      "is_public": true
+    },
+    "participants": [
+      {
+        "userId": "u-peer",
+        "firstName": "Аркадий",
+        "lastName": "Белов",
+        "avatar_url": "https://api.example.test/get_media?file_path=media/avatars/3f8c1d0a9b2e4c75.jpg",
+        "status": "Готовлюсь к пересдаче",
+        "emoji_id": "🎧",
+        "is_public": true
+      },
+      {
+        "userId": "u-self",
+        "firstName": "Мария",
+        "lastName": "Орлова",
+        "avatar_url": null,
+        "status": null,
+        "emoji_id": null,
+        "is_public": true
+      }
+    ],
+    "lastMessage": {
+      "messageId": 903,
+      "chatId": 11,
+      "senderUserId": "u-peer",
+      "clientMessageId": "5b8c0f6e-4d21-4c0a-9d33-6f2a1b7c8e90",
+      "body": "Скинь, пожалуйста, конспект по сетям",
+      "messageType": "text",
+      "sentAt": "2026-08-17T21:05:00",
+      "deliveredAt": "2026-08-17T21:05:03",
+      "readAt": null,
+      "editedAt": null,
+      "deletedAt": null,
+      "version": 1,
+      "isDeleted": false
+    },
+    "unreadCount": 2
+  },
+  {
+    "chatId": 12,
+    "chatType": "direct",
+    "title": null,
+    "createdByUserId": "u-self",
+    "lastEventId": 401,
+    "createdAt": "2026-07-02T11:00:00",
+    "updatedAt": "2026-07-02T11:04:00",
+    "viewerRole": "member",
+    "peer": {
+      "userId": "u-gone",
+      "firstName": "Удалённый аккаунт",
+      "lastName": null,
+      "avatar_url": null,
+      "status": null,
+      "emoji_id": null,
+      "is_public": false,
+      "isDeleted": true
+    },
+    "participants": [],
+    "lastMessage": {
+      "messageId": 700,
+      "chatId": 12,
+      "senderUserId": "u-self",
+      "clientMessageId": "0c0d3d1a-1111-2222-3333-444455556666",
+      "body": null,
+      "messageType": "text",
+      "sentAt": "2026-07-02T11:04:00",
+      "deliveredAt": "2026-07-02T11:04:01",
+      "readAt": "2026-07-02T11:09:44",
+      "editedAt": null,
+      "deletedAt": "2026-07-02T12:00:00",
+      "version": 2,
+      "isDeleted": true
+    },
+    "unreadCount": 0
+  },
+  {
+    "chatId": 13,
+    "chatType": "direct",
+    "title": null,
+    "createdByUserId": "u-other",
+    "lastEventId": 120,
+    "createdAt": "2026-06-01T08:00:00",
+    "updatedAt": "2026-06-01T08:00:00",
+    "viewerRole": "member",
+    "participants": [
+      {
+        "userId": "u-self",
+        "firstName": "Мария",
+        "lastName": "Орлова",
+        "avatar_url": null,
+        "status": null,
+        "emoji_id": null,
+        "is_public": true
+      },
+      {
+        "userId": "u-third",
+        "firstName": "Пётр",
+        "lastName": "Гринёв",
+        "avatar_url": null,
+        "status": null,
+        "emoji_id": null,
+        "is_public": true
+      }
+    ],
+    "lastMessage": null,
+    "unreadCount": 0
+  }
+]

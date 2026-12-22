@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="menu_tasks">Задачи</string>
+    <string name="menu_tasks_subtitle">Что сделать — к паре или к сроку</string>
+    <string name="menu_tasks_overdue_spoken">просрочено: %1$d</string>
+    <string name="menu_tasks_due_spoken">на сегодня: %1$d</string>
+
+    <string name="tasks_title">Задачи</string>
+    <string name="tasks_new">Новая задача</string>
+    <string name="tasks_search">Поиск задач</string>
+    <string name="tasks_search_close">Закрыть поиск</string>
+    <string name="tasks_view_options">Вид списка</string>
+    <string name="tasks_view_grouping">Группировать</string>
+    <string name="tasks_grouping_by_due">По сроку</string>
+    <string name="tasks_grouping_by_subject">По предмету</string>
+    <string name="tasks_show_completed">Показывать выполненные</string>
+    <string name="tasks_only_lessons">Только к парам</string>
+    <string name="tasks_delete_completed">Удалить выполненные</string>
+    <string name="tasks_delete_completed_confirm">Удалить выполненные задачи?</string>
+    <plurals name="tasks_delete_completed_body">
+        <item quantity="one">%1$d задача исчезнет со всех ваших устройств.</item>
+        <item quantity="few">%1$d задачи исчезнут со всех ваших устройств.</item>
+        <item quantity="many">%1$d задач исчезнут со всех ваших устройств.</item>
+        <item quantity="other">%1$d задачи исчезнут со всех ваших устройств.</item>
+    </plurals>
+    <string name="tasks_completed_show">Показать</string>
+    <string name="tasks_completed_hide">Скрыть</string>
+
+    <string name="tasks_section_overdue">Просрочено</string>
+    <string name="tasks_section_today">Сегодня</string>
+    <string name="tasks_section_tomorrow">Завтра</string>
+    <string name="tasks_section_this_week">На этой неделе</string>
+    <string name="tasks_section_later">Позже</string>
+    <string name="tasks_section_no_date">Без срока</string>
+    <string name="tasks_section_no_lesson">Без пары</string>
+    <string name="tasks_section_completed">Выполнено</string>
+
+    <string name="tasks_empty_title">Задач нет</string>
+    <string name="tasks_empty_lessons_title">Задач к парам нет</string>
+    <string name="tasks_empty_body">Запишите, что нужно сделать, — или добавьте задачу к паре прямо из расписания.</string>
+    <string name="tasks_search_empty_title">Ничего не найдено</string>
+    <string name="tasks_search_empty_body">Нет задач по запросу «%1$s».</string>
+    <string name="tasks_signed_out_title">Войдите в аккаунт</string>
+    <string name="tasks_signed_out_body">Задачи хранятся в аккаунте и доступны на всех ваших устройствах.</string>
+    <string name="tasks_sign_in">Войти</string>
+    <string name="tasks_session_expired">Вход устарел — изменения отправятся, когда вы войдёте снова.</string>
+    <string name="tasks_refresh_failed">Не удалось обновить задачи</string>
+
+    <string name="tasks_check">Отметить выполненной: %1$s</string>
+    <string name="tasks_uncheck">Отметить невыполненной: %1$s</string>
+    <string name="tasks_row_actions">Действия с задачей</string>
+    <string name="tasks_completed_state">Выполнено</string>
+    <string name="tasks_has_notes">Есть заметка</string>
+    <string name="tasks_has_reminder">С напоминанием</string>
+    <string name="tasks_carries_over">Переносится до выполнения</string>
+    <string name="tasks_deleted">Задача удалена</string>
+    <plurals name="tasks_deleted_many">
+        <item quantity="one">Удалена %1$d задача</item>
+        <item quantity="few">Удалены %1$d задачи</item>
+        <item quantity="many">Удалено %1$d задач</item>
+        <item quantity="other">Удалено %1$d задачи</item>
+    </plurals>
+    <string name="tasks_completed_snackbar">Выполнено</string>
+    <string name="tasks_undo">Отменить</string>
+
+    <string name="tasks_action_complete">Выполнено</string>
+    <string name="tasks_action_uncomplete">Вернуть</string>
+    <string name="tasks_action_edit">Изменить</string>
+    <string name="tasks_action_due_tonight">Срок — сегодня вечером</string>
+    <string name="tasks_action_due_tomorrow">Срок — завтра</string>
+    <string name="tasks_action_due_next_lesson">К следующей паре</string>
+    <string name="tasks_action_due_none">Убрать срок</string>
+    <string name="tasks_action_delete">Удалить</string>
+    <string name="tasks_action_snooze">Через час</string>
+
+    <string name="tasks_due_all_day">Весь день</string>
+    <string name="tasks_due_now">сейчас</string>
+    <string name="tasks_due_in_minutes">через %1$d мин</string>
+    <string name="tasks_due_in_hours">через %1$d ч</string>
+    <string name="tasks_due_in_hours_minutes">через %1$d ч %2$d мин</string>
+    <string name="tasks_due_lesson_relative">к паре %1$s</string>
+    <string name="tasks_due_lesson_at">к паре · %1$s</string>
+    <string name="tasks_due_day_time">%1$s, %2$s</string>
+    <string name="tasks_day_today">Сегодня</string>
+    <string name="tasks_day_tomorrow">Завтра</string>
+    <string name="tasks_day_yesterday">Вчера</string>
+    <string name="tasks_lesson_line">%1$s · %2$s</string>
+    <string name="tasks_lesson_moved">Пару перенесли</string>
+    <string name="tasks_lesson_cancelled">Пару отменили</string>
+    <string name="tasks_lesson_day_time">%1$s, %2$s</string>
+    <string name="tasks_lesson_pair">%1$s пара</string>
+
+    <string name="tasks_reminder">Напомнить</string>
+    <string name="tasks_reminder_section">Напоминание</string>
+    <string name="tasks_reminder_none">Нет</string>
+    <string name="tasks_reminder_hour_before">За час</string>
+    <string name="tasks_reminder_hour_before_lesson">За час до пары</string>
+    <string name="tasks_reminder_morning">В день срока, в 9:00</string>
+    <string name="tasks_reminder_evening_before">Накануне, в 18:00</string>
+    <string name="tasks_reminder_custom">В своё время</string>
+    <string name="tasks_reminder_when">Когда</string>
+    <string name="tasks_reminder_notification_body">Напоминание о задаче</string>
+    <string name="tasks_reminder_past">Это время уже прошло — напоминание не придёт.</string>
+    <string name="tasks_reminder_permission">Чтобы напоминание пришло, разрешите приложению уведомления.</string>
+    <string name="tasks_reminder_permission_settings">Настройки</string>
+
+    <string name="tasks_editor_new">Новая задача</string>
+    <string name="tasks_editor_edit">Задача</string>
+    <string name="tasks_editor_add">Добавить</string>
+    <string name="tasks_editor_done">Готово</string>
+    <string name="tasks_editor_close">Закрыть</string>
+    <string name="tasks_editor_title_hint">Название</string>
+    <string name="tasks_editor_notes_hint">Заметка</string>
+    <string name="tasks_editor_due">Срок</string>
+    <string name="tasks_editor_due_none">Нет</string>
+    <string name="tasks_editor_due_lesson">К паре</string>
+    <string name="tasks_editor_due_date">К дате</string>
+    <string name="tasks_editor_date">Дата</string>
+    <string name="tasks_editor_has_time">Время</string>
+    <string name="tasks_editor_time">Во сколько</string>
+    <string name="tasks_editor_pick_lesson">Выбрать пару</string>
+    <string name="tasks_editor_change_lesson">Другая пара</string>
+    <string name="tasks_editor_lesson_footer">Срок — начало пары. Если пару перенесут, задача передвинется вместе с ней.</string>
+    <string name="tasks_editor_lesson_moved_footer">Пару перенесли — срок задачи передвинулся вместе с ней.</string>
+    <string name="tasks_editor_lesson_cancelled_footer">Пару убрали из расписания. Срок остался прежним — выберите новый, если нужно.</string>
+    <string name="tasks_editor_carry_over">Переносить до выполнения</string>
+    <string name="tasks_editor_carry_over_hint">Невыполненная задача после пары переедет на следующую по предмету у того же преподавателя</string>
+    <string name="tasks_editor_completed">Выполнено</string>
+    <string name="tasks_editor_delete">Удалить задачу</string>
+    <string name="tasks_editor_delete_confirm">Удалить задачу?</string>
+    <string name="tasks_editor_delete_body">Она исчезнет со всех ваших устройств.</string>
+    <string name="tasks_editor_discard_title">Не сохранять изменения?</string>
+    <string name="tasks_editor_discard">Не сохранять</string>
+    <string name="tasks_editor_missing_title">Задачи больше нет</string>
+    <string name="tasks_editor_missing_body">Её удалили — здесь или на другом устройстве.</string>
+    <string name="tasks_editor_no_lessons">Пар впереди нет. Откройте расписание, чтобы загрузить ближайшие недели.</string>
+    <string name="tasks_editor_no_group">Выберите группу в расписании, чтобы привязывать задачи к парам.</string>
+
+    <string name="tasks_lesson_picker_title">Пара</string>
+    <string name="tasks_lesson_picker_search">Предмет</string>
+    <string name="tasks_lesson_picker_empty">Ничего не найдено</string>
+
+    <string name="lesson_tasks">Задачи к паре</string>
+    <string name="lesson_tasks_add">Добавить</string>
+    <string name="lesson_tasks_empty">Пока нет задач. Добавьте, что нужно сделать к этой паре.</string>
+    <string name="lesson_tasks_new">Новая задача</string>
+
+    <plurals name="lesson_tasks_badge_spoken">
+        <item quantity="one">%1$d задача к паре</item>
+        <item quantity="few">%1$d задачи к паре</item>
+        <item quantity="many">%1$d задач к паре</item>
+        <item quantity="other">%1$d задачи к паре</item>
+    </plurals>
+    <string name="lesson_tasks_badge_overdue_spoken">%1$s, есть просроченная</string>
+
+    <string name="notifications_channel_tasks">Задачи</string>
+    <string name="notifications_channel_tasks_description">Напоминания, которые вы поставили у задач</string>
+</resources>

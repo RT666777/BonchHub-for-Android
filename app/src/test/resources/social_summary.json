@@ -1,0 +1,19 @@
+{
+  "userId": "u2",
+  "isSelf": false,
+  "relation": {
+    "status": "following",
+    "following": true,
+    "followedBy": false,
+    "isFriend": false,
+    "hasIncomingRequest": false,
+    "requestDismissed": false
+  },
+  "canFollow": true,
+  "followDenial": null,
+  "counts": {
+    "friends": 12,
+    "followers": 3,
+    "following": 5
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "post": {
+    "id": 119,
+    "author": {
+      "userId": "u3",
+      "name": "Катя Сидорова",
+      "username": null,
+      "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+      "group": null,
+      "isOfficial": false,
+      "profileVisible": false
+    },
+    "body": "Кто идёт на матан?",
+    "createdAt": "2026-10-27T10:15:00",
+    "editedAt": null,
+    "editableUntil": "2026-10-28T10:15:00",
+    "clientPostId": null,
+    "audience": "something-new",
+    "replyPolicy": "followers",
+    "photos": [
+      {
+        "id": 5,
+        "url": "https://api.example/get_media?file_path=media/feed_photos/x1.webp",
+        "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x2.webp",
+        "width": 1200,
+        "height": 900,
+        "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+      },
+      {
+        "id": 6,
+        "url": "https://api.example/get_media?file_path=media/feed_photos/x3.webp",
+        "previewUrl": "",
+        "width": 1200,
+        "height": 900,
+        "placeholder": null
+      }
+    ],
+    "poll": {
+      "options": [
+        {
+          "id": 31,
+          "title": "Иду",
+          "votes": 4
+        },
+        {
+          "id": 32,
+          "title": "Не иду",
+          "votes": 1
+        }
+      ],
+      "totalVotes": 5,
+      "myVote": 31,
+      "closesAt": "2026-10-28T10:15:00",
+      "isClosed": false
+    },
+    "lesson": {
+      "subject": "Математический анализ",
+      "kind": "Лекция",
+      "when": "пн, 10:45",
+      "room": "512"
+    },
+    "reactions": [
+      {
+        "emoji": "🔥",
+        "count": 3
+      },
+      {
+        "emoji": "❤",
+        "count": 1
+      }
+    ],
+    "myReaction": "🔥",
+    "reactionsVersion": 4,
+    "replyCount": 7,
+    "views": 64,
+    "topReply": {
+      "id": 501,
+      "postId": 119,
+      "rootReplyId": null,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": null
+      },
+      "body": "Кто-нибудь знает ответ?",
+      "createdAt": "2026-10-27T11:00:00",
+      "isDeleted": false,
+      "isMine": false,
+      "replyTo": null,
+      "clientReplyId": null,
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "childCount": 2,
+      "reason": "answered"
+    },
+    "isSeen": false,
+    "capabilities": {
+      "isMine": false,
+      "isModerator": false,
+      "canReply": false,
+      "replyDenial": {
+        "code": "followers_only",
+        "message": "Отвечать могут только подписчики автора."
+      },
+      "canReact": true,
+      "canDelete": false,
+      "followsAuthor": false
+    },
+    "futureField": {
+      "anything": 1
+    }
+  }
+}

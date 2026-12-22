@@ -1,0 +1,18 @@
+{
+  "users": [
+    {
+      "userId": "u5",
+      "name": "Павел Морозов",
+      "username": "pavel",
+      "avatarUrl": null,
+      "since": "2026-10-27T12:00:00"
+    },
+    {
+      "userId": "u6",
+      "name": null,
+      "username": null,
+      "avatarUrl": null,
+      "since": null
+    }
+  ]
+}

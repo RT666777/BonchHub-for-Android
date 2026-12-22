@@ -1,0 +1,30 @@
+{
+  "messages": [
+    {
+      "id": "123",
+      "date": "04-11-2026",
+      "time": "14:00:00",
+      "subject": "Тема",
+      "sender": "Преподаватель",
+      "fileName": "Один.pdf",
+      "fileLink": "https://lk.sut.ru/cabinet/ini/one.pdf",
+      "files": [
+        {
+          "file_name": "Один.pdf",
+          "file_url": "https://lk.sut.ru/cabinet/ini/one.pdf"
+        },
+        {
+          "file_name": "Одинаковое имя.pdf",
+          "file_url": "https://lk.sut.ru/cabinet/ini/two.pdf?a=1&b=2"
+        },
+        {
+          "file_name": "Одинаковое имя.pdf",
+          "file_url": "https://lk.sut.ru/cabinet/ini/three.pdf"
+        }
+      ],
+      "content": ""
+    }
+  ],
+  "updated_at": null,
+  "is_cached": false
+}

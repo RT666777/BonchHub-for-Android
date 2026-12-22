@@ -1,0 +1,18 @@
+# Copy to local.properties, which Git ignores. Values end up inside the APK, so they are public.
+
+# Android SDK, if ANDROID_HOME is not set. Android Studio writes this line itself.
+# sdk.dir=/path/to/Android/sdk
+
+# Your own application id
+# bonch.applicationId=com.example.bonchhub
+
+# Real accounts, see Documentation/Configuration.md
+# bonch.useMockData=false
+# bonch.baseUrl=https://api.example.invalid/
+# bonch.apiKey=
+
+# Signing of the release build. Without it the debug key is used.
+# bonch.keystore.path=
+# bonch.keystore.password=
+# bonch.key.alias=
+# bonch.key.password=

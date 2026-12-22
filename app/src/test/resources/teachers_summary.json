@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1187,
+    "full_name": "Алексеев Алексей Борисович",
+    "department": "Кафедра высшей математики",
+    "photo": "https://sut.ru/teachers/1187.jpg",
+    "rating": 4.6,
+    "reviews_count": 17
+  },
+  {
+    "id": 902,
+    "full_name": "Синицына Анна Андреевна",
+    "department": null,
+    "rating": null,
+    "reviews_count": 0
+  }
+]

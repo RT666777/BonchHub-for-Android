@@ -1,0 +1,37 @@
+{
+  "profiles": [
+    {
+      "id": "u-boris",
+      "firstName": "Борис",
+      "age": 21,
+      "modes": ["friendship", "study", "mentoring"],
+      "photos": [
+        {"id": "31", "url": "https://api.example/dating/photos/31/preview", "fullUrl": "https://api.example/dating/photos/31/full",
+         "width": 1200, "height": 1500, "placeholder": null}
+      ],
+      "about": "Пишу бэкенд, по выходным — баскетбол.",
+      "answers": [{"promptId": "team_role", "answer": "Пишет сервер в ночь перед дедлайном"}],
+      "interestIds": ["programming", "basketball"],
+      "academic": {"faculty": "ИСиТ", "course": 3},
+      "isVerifiedStudent": true
+    },
+    {
+      "id": "u-vera",
+      "firstName": "Вера",
+      "age": 19,
+      "modes": ["relationship"],
+      "photos": [
+        {"id": "40", "url": "https://api.example/dating/photos/40/preview", "fullUrl": "https://api.example/dating/photos/40/full",
+         "width": 1200, "height": 1500, "placeholder": null}
+      ],
+      "about": "",
+      "answers": [],
+      "interestIds": [],
+      "academic": {"faculty": "", "course": null},
+      "isVerifiedStudent": false
+    }
+  ],
+  "nextCursor": "eyJkIjoiMjAyNi0xMS0xNSIsImgiOjQyLCJ1IjoidS12ZXJhIn0",
+  "quota": {"limit": 30, "remaining": 27, "resetsAt": "2026-11-15T21:00:00Z"},
+  "hasSkipped": true
+}

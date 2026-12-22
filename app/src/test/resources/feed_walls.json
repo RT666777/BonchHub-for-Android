@@ -1,0 +1,1107 @@
+{
+  "items": [
+    {
+      "id": 293,
+      "ownerUserId": "u3",
+      "author": {
+        "userId": "u4",
+        "name": "Олег Смирнов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "oleg"
+      },
+      "body": "Записался, жду подтверждения.",
+      "createdAt": "2026-10-30T10:22:09",
+      "editedAt": null,
+      "editableUntil": "2026-10-31T10:22:09",
+      "clientPostId": "F3163607-0DD9-56E3-7A59-CB00F6745DED",
+      "photos": [],
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 1,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u3",
+        "name": "Катя Сидорова",
+        "avatarUrl": null,
+        "username": "katya"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 292,
+      "ownerUserId": "u5",
+      "author": {
+        "userId": "u5",
+        "name": "Мария Кузнецова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "maria"
+      },
+      "body": "",
+      "createdAt": "2026-10-30T00:11:30",
+      "editedAt": null,
+      "editableUntil": "2026-10-31T00:11:30",
+      "clientPostId": "B4B74282-1B89-0C4D-8550-144C22AC632F",
+      "photos": [
+        {
+          "id": 268,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x7.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x8.webp",
+          "width": 1170,
+          "height": 1099,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 1,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u5",
+        "name": "Мария Кузнецова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "maria"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 291,
+      "ownerUserId": "u6",
+      "author": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "body": "Согласен с предыдущим ответом.",
+      "createdAt": "2026-10-29T22:27:28",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T22:27:28",
+      "clientPostId": "7E5F139D-EB7B-9793-C59A-34A9C8D5036F",
+      "photos": [
+        {
+          "id": 267,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x9.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x10.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 1,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u6",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 290,
+      "ownerUserId": "u7",
+      "author": {
+        "userId": "u6",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "body": "Принесу распечатки завтра.",
+      "createdAt": "2026-10-29T15:27:31",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T15:27:31",
+      "clientPostId": "193E39A5-F9A9-0FC9-A923-36FDA839341B",
+      "photos": [
+        {
+          "id": 266,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x11.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x12.webp",
+          "width": 1531,
+          "height": 704,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 1,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 289,
+      "ownerUserId": "u7",
+      "author": {
+        "userId": "u8",
+        "name": "Павел Морозов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "pavel"
+      },
+      "body": "Конспект лежит в общей папке.",
+      "createdAt": "2026-10-29T15:09:12",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T15:09:12",
+      "clientPostId": "058188C7-51F2-384F-9CCC-5AD786236036",
+      "photos": [
+        {
+          "id": 265,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x13.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x14.webp",
+          "width": 896,
+          "height": 1195,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": 5
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 5,
+      "commentsCount": 1,
+      "isPinned": false,
+      "owner": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 288,
+      "ownerUserId": "u7",
+      "author": {
+        "userId": "u6",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "body": "Кто идёт на первую пару?",
+      "createdAt": "2026-10-29T15:07:10",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T15:07:10",
+      "clientPostId": "BCD37864-F29F-7C84-E3FC-AAE20CEA8193",
+      "photos": [
+        {
+          "id": 264,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x15.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x16.webp",
+          "width": 896,
+          "height": 1184,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": 4
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 4,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 287,
+      "ownerUserId": "u9",
+      "author": {
+        "userId": "u10",
+        "name": "Артём Соколов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "artem"
+      },
+      "body": "",
+      "createdAt": "2026-10-29T15:03:23",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T15:03:23",
+      "clientPostId": "5BBF0746-F7FA-903F-3788-8751941B87E7",
+      "photos": [
+        {
+          "id": 263,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x17.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x18.webp",
+          "width": 1295,
+          "height": 1215,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": 3
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 3,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u9",
+        "name": "Елена Волкова",
+        "avatarUrl": null,
+        "username": "student9"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 285,
+      "ownerUserId": "u7",
+      "author": {
+        "userId": "u8",
+        "name": "Павел Морозов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "pavel"
+      },
+      "body": "Отличная идея, поддерживаю.",
+      "createdAt": "2026-10-29T14:56:02",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T14:56:02",
+      "clientPostId": "E793552D-FA4A-EA47-D1A9-A618244EBBBA",
+      "photos": [
+        {
+          "id": 261,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x19.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x20.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😱",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 284,
+      "ownerUserId": "u10",
+      "author": {
+        "userId": "u9",
+        "name": "Елена Волкова",
+        "avatarUrl": null,
+        "username": "student9"
+      },
+      "body": "",
+      "createdAt": "2026-10-29T14:51:12",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T14:51:12",
+      "clientPostId": "BF561642-35E4-01FC-738F-8F6291035394",
+      "photos": [
+        {
+          "id": 260,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x21.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x22.webp",
+          "width": 1254,
+          "height": 1254,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u10",
+        "name": "Артём Соколов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "artem"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 283,
+      "ownerUserId": "u7",
+      "author": {
+        "userId": "u6",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "body": "Кто-нибудь знает, где аудитория?",
+      "createdAt": "2026-10-29T13:34:28",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T13:34:28",
+      "clientPostId": "3FE13310-D74A-7D7D-D684-99682298ABD8",
+      "photos": [
+        {
+          "id": 259,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x23.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x24.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 282,
+      "ownerUserId": "u11",
+      "author": {
+        "userId": "u11",
+        "name": "Анна Иванова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "anna"
+      },
+      "body": "",
+      "createdAt": "2026-10-29T12:17:43",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T12:17:43",
+      "clientPostId": "985E3E3C-529F-74A6-7564-16A0D6771C61",
+      "photos": [
+        {
+          "id": 257,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x25.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x26.webp",
+          "width": 960,
+          "height": 1280,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        },
+        {
+          "id": 258,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x27.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x28.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u11",
+        "name": "Анна Иванова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "anna"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 281,
+      "ownerUserId": "u12",
+      "author": {
+        "userId": "u12",
+        "name": "Иван Петров",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "ivan"
+      },
+      "body": "Хорошие новости для всей группы.",
+      "createdAt": "2026-10-29T12:15:49",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T12:15:49",
+      "clientPostId": "7E865067-3A24-8A2F-8803-92AC9879D597",
+      "photos": [
+        {
+          "id": 256,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x29.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x30.webp",
+          "width": 2560,
+          "height": 1920,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 3,
+      "commentsCount": 3,
+      "isPinned": false,
+      "owner": {
+        "userId": "u12",
+        "name": "Иван Петров",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "ivan"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 280,
+      "ownerUserId": "u5",
+      "author": {
+        "userId": "u5",
+        "name": "Мария Кузнецова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "maria"
+      },
+      "body": "Давайте соберёмся в субботу.",
+      "createdAt": "2026-10-29T11:29:10",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T11:29:10",
+      "clientPostId": "C3E96E1F-81C4-A3EE-AE49-69BB8EF50904",
+      "photos": [
+        {
+          "id": 251,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x31.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x32.webp",
+          "width": 2532,
+          "height": 1170,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        },
+        {
+          "id": 252,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x33.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x34.webp",
+          "width": 1170,
+          "height": 2532,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        },
+        {
+          "id": 253,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x35.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x36.webp",
+          "width": 2532,
+          "height": 1170,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "💩",
+          "count": 2
+        },
+        {
+          "emoji": "🤓",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 3,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u5",
+        "name": "Мария Кузнецова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "maria"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 279,
+      "ownerUserId": "u13",
+      "author": {
+        "userId": "u13",
+        "name": "Катя Сидорова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "katya"
+      },
+      "body": "",
+      "createdAt": "2026-10-29T09:23:11",
+      "editedAt": null,
+      "editableUntil": "2026-10-30T09:23:11",
+      "clientPostId": "76F77ED0-457D-96CE-0577-42E234424004",
+      "photos": [
+        {
+          "id": 250,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x37.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x38.webp",
+          "width": 1170,
+          "height": 953,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u13",
+        "name": "Катя Сидорова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "katya"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 277,
+      "ownerUserId": "u8",
+      "author": {
+        "userId": "u6",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "body": "Проверьте расписание на следующую неделю.",
+      "createdAt": "2026-10-28T12:54:22",
+      "editedAt": "2026-10-28T12:55:06",
+      "editableUntil": "2026-10-29T12:54:22",
+      "clientPostId": "E2471D4B-EF9E-48F7-3EE5-8BEEAFB2B6B6",
+      "photos": [
+        {
+          "id": 248,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x39.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x40.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🤓",
+          "count": 3
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 3,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u8",
+        "name": "Павел Морозов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "pavel"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 276,
+      "ownerUserId": "u7",
+      "author": {
+        "userId": "u8",
+        "name": "Павел Морозов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "pavel"
+      },
+      "body": "Записался, жду подтверждения.",
+      "createdAt": "2026-10-28T12:48:53",
+      "editedAt": "2026-10-28T12:49:12",
+      "editableUntil": "2026-10-29T12:48:53",
+      "clientPostId": "BCEC4600-A47B-563C-7A9A-3CA7FA749E4F",
+      "photos": [
+        {
+          "id": 247,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x41.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x42.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "😱",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 1,
+      "commentsCount": 1,
+      "isPinned": false,
+      "owner": {
+        "userId": "u7",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": null
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 275,
+      "ownerUserId": "u1",
+      "author": {
+        "userId": "u14",
+        "name": "Олег Смирнов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "oleg"
+      },
+      "body": "Конспект лежит в общей папке.",
+      "createdAt": "2026-10-28T10:49:54",
+      "editedAt": null,
+      "editableUntil": "2026-10-29T10:49:54",
+      "clientPostId": "19431598-4B9F-B525-0938-1924B2C06106",
+      "photos": [],
+      "reactions": [
+        {
+          "emoji": "😱",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "anna"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 273,
+      "ownerUserId": "u15",
+      "author": {
+        "userId": "u16",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "body": "",
+      "createdAt": "2026-10-27T22:18:43",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T22:18:43",
+      "clientPostId": "40F785A0-BE88-CF36-FE57-13FBA22594C7",
+      "photos": [
+        {
+          "id": 245,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x43.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x44.webp",
+          "width": 800,
+          "height": 533,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u15",
+        "name": "Мария Кузнецова",
+        "avatarUrl": null,
+        "username": "maria"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 272,
+      "ownerUserId": "u2",
+      "author": {
+        "userId": "u16",
+        "name": "Дмитрий Попов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "dmitry"
+      },
+      "body": "",
+      "createdAt": "2026-10-27T22:17:16",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T22:17:16",
+      "clientPostId": "41C22924-E440-1017-5ED9-DC2532A4830F",
+      "photos": [
+        {
+          "id": 244,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x45.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x46.webp",
+          "width": 800,
+          "height": 533,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "reactions": [
+        {
+          "emoji": "🌭",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "ivan"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    },
+    {
+      "id": 271,
+      "ownerUserId": "u17",
+      "author": {
+        "userId": "u18",
+        "name": "Павел Морозов",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "pavel"
+      },
+      "body": "Принесу распечатки завтра.",
+      "createdAt": "2026-10-27T17:02:01",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T17:02:01",
+      "clientPostId": "5CFA7570-8888-3CA2-5BE7-EAE305F2B53C",
+      "photos": [],
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": 1
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 5,
+      "commentsCount": 0,
+      "isPinned": false,
+      "owner": {
+        "userId": "u17",
+        "name": "София Орлова",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "username": "student17"
+      },
+      "capabilities": {
+        "isOwner": false,
+        "isModerator": false,
+        "canPost": false,
+        "postDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canComment": false,
+        "commentDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы писать на стене."
+        },
+        "canReact": false
+      }
+    }
+  ],
+  "nextBeforeId": 271,
+  "hasMore": true
+}

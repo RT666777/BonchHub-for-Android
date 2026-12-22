@@ -1,0 +1,75 @@
+{
+ "query": "матан",
+ "correction": null,
+ "topHit": {
+  "id": "task:17",
+  "kind": "task",
+  "title": "Матан: домашка",
+  "titleHighlights": [
+   [
+    0,
+    5
+   ]
+  ],
+  "subtitle": "Математический анализ",
+  "path": [],
+  "icon": "circle",
+  "color": "red",
+  "link": "bonchhub://tasks/17",
+  "action": null,
+  "locked": null,
+  "snippet": {
+   "text": "решить пять номеров к паре по матану",
+   "highlights": [
+    [
+     30,
+     35
+    ]
+   ]
+  },
+  "taskId": 17,
+  "clientId": "c-17",
+  "isCompleted": false,
+  "dueAt": null,
+  "dueDate": "2026-12-01"
+ },
+ "sections": [
+  {
+   "id": "messages",
+   "title": "Сообщения",
+   "items": [
+    {
+     "id": "message:9001",
+     "kind": "message",
+     "title": "Анна Матвеева",
+     "titleHighlights": [],
+     "subtitle": "Вы",
+     "path": [],
+     "icon": "bubble.left.fill",
+     "color": "green",
+     "link": "bonchhub://messages/chat/42?peer=u-anna&message=9001",
+     "action": null,
+     "locked": null,
+     "snippet": {
+      "text": "давай завтра разберём матан у 401",
+      "highlights": [
+       [
+        22,
+        27
+       ]
+      ]
+     },
+     "chatId": 42,
+     "messageId": 9001,
+     "senderUserId": "u1",
+     "peerUserId": "u-anna",
+     "sentAt": "2026-11-26T18:05:00Z",
+     "isGroup": false
+    }
+   ],
+   "total": 1,
+   "hasMore": false
+  }
+ ],
+ "partial": []
+}

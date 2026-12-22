@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="schedule_layout_week">Неделя</string>
+
+    <string name="schedule_week_empty">На этой неделе пар нет</string>
+    <string name="schedule_week_free_day">Пар нет</string>
+    <string name="schedule_week_open_day">Открыть день</string>
+    <string name="schedule_week_double">×%d</string>
+    <plurals name="schedule_week_double_spoken">
+        <item quantity="one">%d пара подряд</item>
+        <item quantity="few">%d пары подряд</item>
+        <item quantity="many">%d пар подряд</item>
+        <item quantity="other">%d пары подряд</item>
+    </plurals>
+    <string name="schedule_week_room_spoken">аудитория %s</string>
+    <string name="schedule_week_ongoing_spoken">идёт сейчас</string>
+    <string name="schedule_week_note_spoken">есть заметка</string>
+
+    <string name="schedule_week_caption">%1$s · %2$s, %3$s</string>
+    <string name="schedule_week_number">%d-я неделя</string>
+    <string name="schedule_week_number_short">%d-я</string>
+    <string name="schedule_week_odd">нечётная</string>
+    <string name="schedule_week_even">чётная</string>
+    <string name="schedule_week_caption_spoken">%1$s, %2$s, %3$s</string>
+
+    <string name="group_picker_favorites">Избранное</string>
+    <string name="group_picker_favorite_add">Добавить в избранное</string>
+    <string name="group_picker_favorite_remove">Убрать из избранного</string>
+</resources>

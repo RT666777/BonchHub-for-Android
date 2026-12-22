@@ -1,0 +1,156 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="group_service_you">Вы</string>
+    <string name="group_service_you_accusative">вас</string>
+    <string name="group_service_and">и</string>
+    <string name="group_service_neutral_created">Группа создана</string>
+    <string name="group_service_neutral_added_one">В группе новый участник</string>
+    <string name="group_service_neutral_added_many">В группе новые участники</string>
+    <string name="group_service_neutral_removed">Участник исключён</string>
+    <string name="group_service_neutral_left">Участник вышел из группы</string>
+    <string name="group_service_neutral_title_changed">Название изменено</string>
+    <string name="group_service_neutral_title_changed_to" formatted="false">Новое название: «%1$s»</string>
+    <string name="group_service_neutral_avatar_changed">Фото группы обновлено</string>
+    <string name="group_service_neutral_avatar_removed">Фото группы удалено</string>
+    <string name="group_service_neutral_unknown">Изменение в группе</string>
+    <string name="group_service_created_by_me" formatted="false">%1$s создали группу</string>
+    <string name="group_service_created_by_me_titled" formatted="false">%1$s создали группу «%2$s»</string>
+    <string name="group_service_created_by" formatted="false">%1$s создал(а) группу</string>
+    <string name="group_service_created_by_titled" formatted="false">%1$s создал(а) группу «%2$s»</string>
+    <string name="group_service_added_by_me" formatted="false">%1$s добавили %2$s</string>
+    <string name="group_service_added_by" formatted="false">%1$s добавил(а) %2$s</string>
+    <string name="group_service_removed_by_me" formatted="false">%1$s исключили %2$s</string>
+    <string name="group_service_removed_by" formatted="false">%1$s исключил(а) %2$s</string>
+    <string name="group_service_left_me" formatted="false">%1$s вышли из группы</string>
+    <string name="group_service_left" formatted="false">%1$s вышел(ла) из группы</string>
+    <string name="group_service_renamed_by_me" formatted="false">%1$s изменили название на «%2$s»</string>
+    <string name="group_service_renamed_by" formatted="false">%1$s изменил(а) название на «%2$s»</string>
+    <string name="group_service_avatar_changed_by_me" formatted="false">%1$s обновили фото группы</string>
+    <string name="group_service_avatar_changed_by" formatted="false">%1$s обновил(а) фото группы</string>
+    <string name="group_service_avatar_removed_by_me" formatted="false">%1$s удалили фото группы</string>
+    <string name="group_service_avatar_removed_by" formatted="false">%1$s удалил(а) фото группы</string>
+
+    <string name="group_preview_author">%1$s:\u0020</string>
+    <string name="group_title_fallback">Группа</string>
+    <string name="group_action_info">Информация о группе</string>
+    <string name="group_action_leave">Выйти из группы</string>
+    <string name="group_action_clear_history">Очистить историю</string>
+    <string name="group_clear_confirm_title">Очистить историю?</string>
+    <string name="group_clear_confirm_body">Сообщения исчезнут только у вас. Вы останетесь в группе, и она вернётся в список с первым новым сообщением.</string>
+    <string name="group_leave_confirm_title">Выйти из группы?</string>
+    <string name="group_leave_confirm_body">«%1$s» исчезнет из списка, а вернуть вас сможет только кто-то из участников.</string>
+    <string name="group_leave_confirm_body_heir">«%1$s» исчезнет из списка, а владельцем группы станет %2$s.</string>
+    <string name="group_left_notice">Вы больше не состоите в этой группе</string>
+    <string name="group_empty_title">Группа создана</string>
+    <string name="group_empty_body">Напишите первое сообщение — его увидят все участники.</string>
+    <string name="group_new">Новая группа</string>
+    <string name="group_new_subtitle">Переписка на несколько человек</string>
+
+    <string name="group_create_pick_subtitle_empty">Выберите участников</string>
+    <string name="group_create_next">Далее</string>
+    <string name="group_create_next_count">Далее · %1$d</string>
+    <string name="group_create_create">Создать</string>
+    <string name="group_create_title_hint">Название группы</string>
+    <string name="group_create_footer">Название и фото увидят все участники. Их можно будет сменить потом.</string>
+    <string name="group_create_only_you">Пока только вы. Участников можно добавить и после создания.</string>
+    <string name="group_create_remove_member">Убрать</string>
+    <string name="group_create_leave_title">Отменить создание группы?</string>
+    <string name="group_create_leave_body">Выбранные участники и название не сохранятся.</string>
+    <string name="group_create_leave_confirm">Отменить</string>
+    <string name="group_photo_pick">Выбрать фото группы</string>
+    <string name="group_photo_change">Сменить фото</string>
+    <string name="group_photo_remove">Удалить фото</string>
+    <string name="group_photo_tap_hint">Нажмите, чтобы выбрать фото</string>
+    <string name="group_photo_unreadable">Не удалось открыть это фото. Выберите другое.</string>
+
+    <string name="member_picker_search">Поиск по имени или @имени</string>
+    <string name="member_picker_friends">Друзья</string>
+    <string name="member_picker_recents">Недавние чаты</string>
+    <string name="member_picker_local_matches">Друзья и чаты</string>
+    <string name="member_picker_directory">Публичные профили</string>
+    <string name="member_picker_already_member">Уже в группе</string>
+    <string name="member_picker_empty_title">Найдите людей</string>
+    <string name="member_picker_empty_body">Наберите имя или @имя — здесь появятся публичные профили.</string>
+    <string name="member_picker_nothing_found">Никого не нашлось</string>
+    <string name="member_picker_nothing_found_body">По запросу «%1$s» никого нет. Закрытые профили в поиск не попадают.</string>
+    <string name="member_picker_search_failed">Поиск не удался</string>
+    <string name="member_picker_selected_remove">Убрать %1$s</string>
+    <string name="group_add_members_title">Добавить участников</string>
+    <string name="group_add_members_confirm">Добавить</string>
+
+    <string name="group_info_title">Информация</string>
+    <string name="group_info_edit">Изменить группу</string>
+    <string name="group_info_mute">Без звука</string>
+    <string name="group_info_mute_subtitle">Пуши об этой группе не придут</string>
+    <string name="group_info_add_members">Добавить участников</string>
+    <string name="group_info_full_footer">В группе максимум участников — %1$d.</string>
+    <string name="group_info_members_failed">Не удалось загрузить участников</string>
+    <string name="group_info_unavailable_title">Группа недоступна</string>
+    <string name="group_info_unavailable_body">Вы больше не состоите в этой группе.</string>
+    <string name="group_info_you">Вы</string>
+    <string name="group_info_seen_recently">был(а) недавно</string>
+    <string name="group_info_seen">был(а) %1$s</string>
+    <string name="group_role_owner">владелец</string>
+    <string name="group_role_admin">админ</string>
+    <string name="group_member_open_profile">Открыть профиль</string>
+    <string name="group_member_write">Написать</string>
+    <string name="group_member_make_admin">Назначить админом</string>
+    <string name="group_member_revoke_admin">Снять админа</string>
+    <string name="group_member_transfer">Передать владение</string>
+    <string name="group_member_remove">Исключить из группы</string>
+    <string name="group_remove_confirm_title">Исключить из группы?</string>
+    <string name="group_remove_confirm_body">%1$s больше не увидит новых сообщений. Вернуть человека сможет любой участник.</string>
+    <string name="group_remove_confirm">Исключить</string>
+    <string name="group_transfer_confirm_title">Передать владение?</string>
+    <string name="group_transfer_confirm_body">Владельцем станет %1$s, а вы — админом. Вернуть владение сможет только новый владелец.</string>
+    <string name="group_transfer_confirm">Передать</string>
+
+    <string name="group_edit_title">Изменить группу</string>
+    <string name="group_edit_save">Сохранить</string>
+    <string name="group_edit_name_header">Название</string>
+    <string name="group_title_counter">%1$d/%2$d</string>
+
+    <string name="group_invites_header">Группы</string>
+    <string name="group_invites_title">Кто может добавлять в группы</string>
+    <string name="group_invites_footer">Остальным при попытке добавить вас сервер откажет. Из групп, где вы уже состоите, настройка не выводит.</string>
+    <string name="group_invites_everyone">Все</string>
+    <string name="group_invites_friends">Только друзья</string>
+    <string name="group_invites_nobody">Никто</string>
+
+    <string name="group_error_create">Не удалось создать группу</string>
+    <string name="group_error_add">Не удалось добавить</string>
+    <string name="group_error_rename">Не удалось переименовать</string>
+    <string name="group_error_avatar">Не удалось сменить фото</string>
+    <string name="group_error_remove">Не удалось исключить</string>
+    <string name="group_error_role">Не удалось сменить роль</string>
+    <string name="group_error_leave">Не удалось выйти</string>
+    <string name="group_error_mute">Не удалось изменить уведомления</string>
+    <string name="group_error_refresh">Не удалось обновить</string>
+    <string name="group_error_offline">Нет подключения. Проверьте интернет и попробуйте ещё раз.</string>
+    <string name="group_error_forbidden">У вас нет прав на это действие.</string>
+    <string name="group_error_forbidden_info">Менять название и фото могут только владелец и админы.</string>
+    <string name="group_error_forbidden_remove">Исключать участников могут только владелец и админы, а админов — только владелец.</string>
+    <string name="group_error_forbidden_role">Назначать админов и передавать владение может только владелец.</string>
+    <string name="group_error_member_gone">Этого человека уже нет в группе.</string>
+    <string name="group_error_not_member">Вы больше не состоите в этой группе.</string>
+    <string name="group_error_full">В группе может быть не больше %1$d участников.</string>
+    <string name="group_error_photo_create">Не удалось приложить фото. Выберите его ещё раз или создайте группу без фото.</string>
+    <string name="group_error_photo">Не удалось поставить фото. Выберите его ещё раз.</string>
+    <string name="group_error_title">Название должно быть от 1 до %1$d символов.</string>
+    <string name="group_error_own_role">Свою роль поменять нельзя.</string>
+    <string name="group_error_bad_request">Сервер не принял запрос.</string>
+    <string name="group_error_server">Сервер сейчас недоступен. Попробуйте чуть позже.</string>
+    <string name="group_error_unknown">Что-то пошло не так. Попробуйте ещё раз чуть позже.</string>
+    <string name="group_error_unavailable_one_named">%1$s нельзя добавить в группу.</string>
+    <string name="group_error_unavailable_many_named">Нельзя добавить в группу: %1$s.</string>
+    <string name="group_error_unavailable_one">Этого человека нельзя добавить в группу.</string>
+    <string name="group_error_unavailable_many">Некоторых из выбранных людей нельзя добавить в группу.</string>
+    <string name="group_error_unavailable_reason">Так бывает, если в настройках приватности разрешено добавлять в группы не всем, аккаунт удалён или между вами блокировка.</string>
+    <string name="group_error_unavailable_create">Группа не создана — уберите их из списка и попробуйте снова.</string>
+    <string name="group_error_unavailable_add">Никто не добавлен — уберите их из списка и попробуйте снова.</string>
+    <string name="group_error_unavailable_title_one">Не получится добавить</string>
+    <string name="group_error_unavailable_title_many">Не всех можно добавить</string>
+    <string name="group_error_remove_unavailable">Убрать из списка</string>
+    <string name="group_error_retry">Повторить</string>
+    <string name="group_error_ok">Понятно</string>
+</resources>

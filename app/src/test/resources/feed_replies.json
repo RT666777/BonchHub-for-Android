@@ -1,0 +1,255 @@
+{
+  "postId": 7,
+  "threads": [
+    {
+      "id": 60,
+      "postId": 7,
+      "rootReplyId": null,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+      },
+      "body": "Конспект лежит в общей папке.",
+      "createdAt": "2026-10-30T17:14:35",
+      "isDeleted": false,
+      "isMine": false,
+      "replyTo": null,
+      "clientReplyId": "054BD947-988C-8B14-477E-6B49140E7764",
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "children": []
+    },
+    {
+      "id": 55,
+      "postId": 7,
+      "rootReplyId": null,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+      },
+      "body": "Спасибо, очень помогло.",
+      "createdAt": "2026-10-30T16:49:02",
+      "isDeleted": false,
+      "isMine": false,
+      "replyTo": null,
+      "clientReplyId": "7EEE28F3-EE7B-5696-290C-5CD2ABE16495",
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "children": [
+        {
+          "id": 56,
+          "postId": 7,
+          "rootReplyId": 55,
+          "author": {
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Согласен с предыдущим ответом.",
+          "createdAt": "2026-10-30T16:49:18",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": null,
+          "clientReplyId": "D987E727-1CAD-CDA3-2FFD-5DE4F84D4747",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        },
+        {
+          "id": 57,
+          "postId": 7,
+          "rootReplyId": 55,
+          "author": {
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Увидимся в аудитории после обеда.",
+          "createdAt": "2026-10-30T17:13:41",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": {
+            "replyId": 56,
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan"
+          },
+          "clientReplyId": "CBD62D4B-FB68-DCAD-46E9-53B7366DE824",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        },
+        {
+          "id": 58,
+          "postId": 7,
+          "rootReplyId": 55,
+          "author": {
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Напомню про дедлайн в пятницу.",
+          "createdAt": "2026-10-30T17:14:00",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": {
+            "replyId": 57,
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan"
+          },
+          "clientReplyId": "8DBBA9A5-DE2D-ABD6-3633-AAB6F7749D47",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        },
+        {
+          "id": 59,
+          "postId": 7,
+          "rootReplyId": 55,
+          "author": {
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Вопрос по лабораторной: что сдавать?",
+          "createdAt": "2026-10-30T17:14:04",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": {
+            "replyId": 56,
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan"
+          },
+          "clientReplyId": "8DC92F35-38C7-CE12-1E13-4330C6A6A28B",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        },
+        {
+          "id": 67,
+          "postId": 7,
+          "rootReplyId": 55,
+          "author": {
+            "userId": "u1",
+            "name": "Анна Иванова",
+            "username": "anna",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Увидимся в аудитории после обеда.",
+          "createdAt": "2026-10-30T20:35:34",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": {
+            "replyId": 57,
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan"
+          },
+          "clientReplyId": "824EF946-9DCF-5210-518B-F524BC1BED55",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        },
+        {
+          "id": 68,
+          "postId": 7,
+          "rootReplyId": 55,
+          "author": {
+            "userId": "u1",
+            "name": "Анна Иванова",
+            "username": "anna",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Проверьте расписание на следующую неделю.",
+          "createdAt": "2026-10-30T20:35:45",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": {
+            "replyId": 57,
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan"
+          },
+          "clientReplyId": "566BF86F-2764-1AD9-EA31-2BB6AF7AC646",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        }
+      ]
+    },
+    {
+      "id": 61,
+      "postId": 7,
+      "rootReplyId": null,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+      },
+      "body": "Записался, жду подтверждения.",
+      "createdAt": "2026-10-30T17:18:07",
+      "isDeleted": false,
+      "isMine": false,
+      "replyTo": null,
+      "clientReplyId": "2214E36B-3AD0-3016-2C5F-4E99D085DE46",
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "children": [
+        {
+          "id": 62,
+          "postId": 7,
+          "rootReplyId": 61,
+          "author": {
+            "userId": "u2",
+            "name": "Иван Петров",
+            "username": "ivan",
+            "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+          },
+          "body": "Записался, жду подтверждения.",
+          "createdAt": "2026-10-30T17:18:19",
+          "isDeleted": false,
+          "isMine": false,
+          "replyTo": null,
+          "clientReplyId": "22A6C623-C7CD-1D3E-D14A-C9C014BE80E7",
+          "reactions": [],
+          "myReaction": null,
+          "reactionsVersion": 0
+        }
+      ]
+    }
+  ],
+  "replyCount": 10,
+  "nextOffset": null,
+  "hasMore": false,
+  "capabilities": {
+    "isMine": false,
+    "isModerator": false,
+    "canReply": false,
+    "replyDenial": {
+      "code": "sign_in",
+      "message": "Войдите в профиль, чтобы отвечать."
+    },
+    "canReact": false,
+    "canDelete": false,
+    "followsAuthor": false
+  }
+}

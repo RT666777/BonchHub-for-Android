@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="awards_section_title">Награды</string>
+    <string name="awards_show_all">Все</string>
+    <string name="awards_show_all_description">Все награды</string>
+
+    <string name="awards_tier_common">Обычная</string>
+    <string name="awards_tier_special">Особая</string>
+    <string name="awards_tier_legendary">Легендарная</string>
+    <string name="awards_tier_common_plural">Обычные</string>
+    <string name="awards_tier_special_plural">Особые</string>
+    <string name="awards_tier_legendary_plural">Легендарные</string>
+    <string name="awards_tier_special_award">Особая награда</string>
+    <string name="awards_tier_legendary_award">Легендарная награда</string>
+
+    <string name="awards_serial_short">№%1$d</string>
+    <string name="awards_serial_spoken">номер %1$d</string>
+    <string name="awards_repeat_count">×%1$d</string>
+    <string name="awards_state_pinned">закреплена</string>
+    <string name="awards_state_hidden">скрыта из профиля</string>
+
+    <string name="awards_fact_rarity">Редкость</string>
+    <string name="awards_fact_serial">Номер</string>
+    <string name="awards_fact_serial_of">%1$d из %2$d</string>
+    <string name="awards_fact_copies">Экземпляров</string>
+    <string name="awards_fact_copies_owner">%1$d у вас</string>
+    <string name="awards_fact_copies_visitor">%1$d у этого человека</string>
+    <string name="awards_fact_received">Получена</string>
+    <string name="awards_fact_last_received">Последний раз</string>
+    <string name="awards_fact_holders">Есть у</string>
+    <string name="awards_holders_only_owner">Только у вас</string>
+    <string name="awards_holders_only_visitor">Только у этого человека</string>
+
+    <string name="awards_reasons_header">За что</string>
+    <string name="awards_reason_suggestion">Идея реализована</string>
+    <string name="awards_reason_bug_report">Баг исправлен</string>
+    <string name="awards_reason_season">Итоги сезона</string>
+    <string name="awards_reason_event">Событие</string>
+    <string name="awards_reason_caption">%1$s · %2$s</string>
+
+    <string name="awards_pin">Закрепить</string>
+    <string name="awards_unpin">Открепить</string>
+    <string name="awards_hide">Скрыть</string>
+    <string name="awards_show">Показать</string>
+    <string name="awards_pin_in_profile">Закрепить в профиле</string>
+    <string name="awards_hide_from_profile">Скрыть из профиля</string>
+    <string name="awards_show_in_profile">Показать в профиле</string>
+    <string name="awards_hidden_footer">Награда скрыта: её видите только вы, и на карточку её не наклеить.</string>
+    <string name="awards_card_stick">Наклеить на карточку</string>
+    <string name="awards_card_edit">Изменить на карточке</string>
+    <string name="awards_card_hidden_detail">Скрытую награду не видно на карточке</string>
+    <string name="awards_pin_limit_footer">Закреплено уже %1$d — столько видно в профиле. Открепите одну, чтобы закрепить эту.</string>
+
+    <string name="awards_error_not_found">Этой награды больше нет в профиле.</string>
+    <string name="awards_error_unavailable">Награды сейчас недоступны. Попробуйте позже.</string>
+    <string name="awards_page_indicator">Награда %1$d из %2$d</string>
+
+    <plurals name="awards_count">
+        <item quantity="one">%d награда</item>
+        <item quantity="few">%d награды</item>
+        <item quantity="many">%d наград</item>
+        <item quantity="other">%d награды</item>
+    </plurals>
+
+    <plurals name="awards_times">
+        <item quantity="one">%d раз</item>
+        <item quantity="few">%d раза</item>
+        <item quantity="many">%d раз</item>
+        <item quantity="other">%d раза</item>
+    </plurals>
+
+    <plurals name="awards_holders">
+        <item quantity="one">%d человека</item>
+        <item quantity="few">%d человек</item>
+        <item quantity="many">%d человек</item>
+        <item quantity="other">%d человека</item>
+    </plurals>
+
+    <plurals name="awards_error_pin_limit">
+        <item quantity="one">Закрепить можно не больше %d награды — столько видно в профиле. Открепите одну из них, чтобы закрепить эту.</item>
+        <item quantity="few">Закрепить можно не больше %d наград — столько видно в профиле. Открепите одну из них, чтобы закрепить эту.</item>
+        <item quantity="many">Закрепить можно не больше %d наград — столько видно в профиле. Открепите одну из них, чтобы закрепить эту.</item>
+        <item quantity="other">Закрепить можно не больше %d награды — столько видно в профиле. Открепите одну из них, чтобы закрепить эту.</item>
+    </plurals>
+
+    <plurals name="awards_error_card_sticker_limit">
+        <item quantity="one">На карточке помещается не больше %1$d стикера.</item>
+        <item quantity="few">На карточке помещается не больше %1$d стикеров.</item>
+        <item quantity="many">На карточке помещается не больше %1$d стикеров.</item>
+        <item quantity="other">На карточке помещается не больше %1$d стикеров.</item>
+    </plurals>
+
+    <string name="card_stickers_title">Стикеры на карточке</string>
+    <string name="card_stickers_close">Закрыть без сохранения</string>
+    <string name="card_stickers_done">Готово</string>
+    <string name="card_stickers_hint">Тяните стикер пальцем, щипком меняйте размер, двумя пальцами поворачивайте</string>
+    <string name="card_stickers_tray_title">Ваши награды</string>
+    <string name="card_stickers_tray_release">Отпустите, чтобы отклеить</string>
+    <string name="card_stickers_counter">%1$d из %2$d</string>
+    <string name="card_stickers_counter_spoken">Наклеено %1$d из %2$d</string>
+    <string name="card_stickers_tray_empty">Здесь появятся ваши награды — их можно будет наклеить на карточку.</string>
+    <string name="card_stickers_remove">Отклеить стикер</string>
+    <string name="card_stickers_tile_placed">На карточке</string>
+    <string name="card_stickers_tile_stick">Наклеить на карточку</string>
+    <string name="card_stickers_tile_select">Выбрать на карточке</string>
+    <string name="card_stickers_discard_title">Изменения на карточке не сохранятся</string>
+    <string name="card_stickers_discard">Не сохранять</string>
+    <string name="card_stickers_save_failed">Не удалось сохранить: %1$s</string>
+</resources>

@@ -1,0 +1,13 @@
+{
+  "term_key": "2026-autumn",
+  "starts_on": "2026-09-01",
+  "ends_on": "2027-01-31",
+  "group_id": 55210,
+  "marks": [
+    {"rasp_id": "4410021", "week_id": "105", "subject": "Базы данных", "lesson_time": "3 (13:00-14:35)", "lesson_date": "2026-09-08", "mark_type": "auto", "marked_at": "2026-09-08T13:04:11"},
+    {"rasp_id": "4410388", "week_id": "107", "subject": "Сети связи", "lesson_time": "2 (10:45-12:20)", "lesson_date": "2026-09-21", "mark_type": "manual", "marked_at": "2026-09-21T10:52:40"},
+    {"rasp_id": "4410390", "week_id": "107", "subject": "Сети связи", "lesson_time": "2 (10:45-12:20)", "lesson_date": "2026-09-21", "mark_type": "external", "marked_at": null},
+    {"rasp_id": "4410502", "week_id": "108", "subject": null, "lesson_time": "1 (9:00-10:35)", "lesson_date": "2026-09-28", "mark_type": "manual", "marked_at": null},
+    {"rasp_id": "4410503", "week_id": "108", "subject": "Физика", "lesson_time": "", "lesson_date": "2026-09-28", "mark_type": "manual", "marked_at": null}
+  ]
+}

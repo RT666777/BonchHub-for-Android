@@ -1,0 +1,36 @@
+{
+  "chatId": 11,
+  "messages": [
+    {
+      "messageId": 903,
+      "chatId": 11,
+      "senderUserId": "u-peer",
+      "clientMessageId": "5b8c0f6e-4d21-4c0a-9d33-6f2a1b7c8e90",
+      "body": "Скинь, пожалуйста, конспект по сетям",
+      "messageType": "text",
+      "sentAt": "2026-08-17T21:05:00",
+      "deliveredAt": "2026-08-17T21:05:03",
+      "readAt": null,
+      "editedAt": null,
+      "deletedAt": null,
+      "version": 1,
+      "isDeleted": false
+    },
+    {
+      "messageId": 902,
+      "chatId": 11,
+      "senderUserId": "u-self",
+      "clientMessageId": "9a1f77e2-8c3b-4d55-b0aa-1e2d3c4b5a69",
+      "body": "Ага, я в 305 аудитории",
+      "messageType": "text",
+      "sentAt": "2026-08-17T20:58:12",
+      "deliveredAt": "2026-08-17T20:58:15",
+      "readAt": "2026-08-17T21:00:00",
+      "editedAt": "2026-08-17T20:59:00",
+      "deletedAt": null,
+      "version": 2,
+      "isDeleted": false
+    }
+  ],
+  "nextBeforeMessageId": 902
+}

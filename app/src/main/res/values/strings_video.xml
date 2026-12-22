@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="video_play">Воспроизвести</string>
+    <string name="video_pause">Пауза</string>
+    <string name="video_position">Позиция</string>
+    <string name="video_position_value">%1$s из %2$s</string>
+    <string name="video_tile">Видео, %1$s</string>
+    <string name="video_tile_muted">Видео, %1$s, без звука</string>
+    <string name="video_tile_position">Видео %1$d из %2$d, %3$s</string>
+
+    <string name="video_add_media">Фото или видео</string>
+    <string name="video_take_photo">Снять фото</string>
+    <string name="video_take_video">Снять видео</string>
+    <string name="video_remove">Убрать видео</string>
+    <string name="video_uploading">Видео загружается, %1$d%%</string>
+    <string name="video_error_unreadable">Не удалось прочитать видео. Попробуйте другое.</string>
+    <string name="video_error_too_long">Видео больше 64 МБ даже после сжатия. Обрежьте его и отправьте снова.</string>
+    <string name="video_error_disk_full">Не хватает места на устройстве, чтобы подготовить видео.</string>
+    <string name="video_error_upload">Не удалось загрузить видео. Проверьте подключение.</string>
+</resources>

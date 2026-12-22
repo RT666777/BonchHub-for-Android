@@ -1,0 +1,47 @@
+{
+  "leaderboard": [
+    {
+      "rank": 1,
+      "user_id": "3f9c1e7a4b2d48c0",
+      "first_name": "Аркадий",
+      "last_name": "Белов",
+      "avatar_url": "https://example.invalid/media/avatars/3f9c.jpg",
+      "emoji_id": "🔥",
+      "absences_count": 61,
+      "badges": [
+        {
+          "id": "absence_champion",
+          "emoji_id": "8b1a9953c4611296a827abf8c47804d7a6c3f4b1e2d5a09876543210fedcba98.png",
+          "title": "Топ-1 по прогулам",
+          "description": "Первое место в лидерборде по пропускам. Значок остаётся до конца текущего сезона."
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "user_id": "",
+      "first_name": "Пользователь",
+      "last_name": "",
+      "avatar_url": "",
+      "emoji_id": null,
+      "absences_count": 54,
+      "badges": []
+    },
+    {
+      "rank": 3,
+      "user_id": "b7e21a05c9f34d68",
+      "first_name": "Марина",
+      "last_name": "",
+      "avatar_url": null,
+      "absences_count": 47
+    }
+  ],
+  "season": {
+    "key": "2025-2026",
+    "title": "2025/26",
+    "starts_on": "2025-09-01",
+    "ends_on": "2026-08-31",
+    "is_current": true,
+    "is_closed": false
+  }
+}

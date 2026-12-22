@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path
+        name="group_files"
+        path="group_files/" />
+    <cache-path
+        name="feed_camera"
+        path="feed_camera/" />
+    <cache-path
+        name="messenger_camera"
+        path="messenger_camera/" />
+    <cache-path
+        name="group_board_files"
+        path="group_board_files/" />
+</paths>

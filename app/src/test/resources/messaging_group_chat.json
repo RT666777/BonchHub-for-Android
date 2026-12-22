@@ -1,0 +1,34 @@
+{
+  "chatId": 42,
+  "chatType": "group",
+  "title": "  ИКТ-2511 · курсовая ",
+  "avatar": {"id": 9, "url": "https://api.example/messaging/photos/9/full",
+             "previewUrl": "https://api.example/messaging/photos/9/preview",
+             "thumbnailUrl": "https://api.example/messaging/photos/9/thumbnail",
+             "width": 640, "height": 640, "placeholder": "UklGRg=="},
+  "memberCount": 3,
+  "createdByUserId": "u-owner",
+  "peer": null,
+  "participants": [
+    {"userId": "u-owner", "firstName": "Анна", "lastName": "Иванова", "avatar_url": "https://api.example/a.jpg",
+     "status": null, "emoji_id": null, "is_public": true, "role": "owner", "joinedAt": "2026-11-10T12:00:00"},
+    {"userId": "u-self", "firstName": "Пётр", "lastName": "Смирнов", "avatar_url": null,
+     "status": "на паре", "emoji_id": "📚", "is_public": true, "role": "admin", "joinedAt": "2026-11-10T12:00:01"},
+    {"userId": "u-gone", "firstName": null, "lastName": null, "avatar_url": null,
+     "is_public": false, "isDeleted": true, "role": "moderator", "joinedAt": "2026-11-10T12:05:00"}
+  ],
+  "viewerRole": "admin",
+  "muted": true,
+  "lastMessage": {
+    "messageId": 501, "chatId": 42, "senderUserId": "u-owner", "clientMessageId": "c-501",
+    "body": null, "messageType": "service", "sentAt": "2026-11-12T10:00:00",
+    "version": 1, "isDeleted": false,
+    "service": {"action": "members_added", "targetUserIds": ["u-self", "u-gone"], "futureField": 7}
+  },
+  "unreadCount": 2,
+  "markedUnread": false,
+  "unseenReaction": null,
+  "lastEventId": 1234,
+  "createdAt": "2026-11-10T12:00:00",
+  "updatedAt": "2026-11-12T10:00:00"
+}

@@ -1,0 +1,53 @@
+{
+  "ownerUserId": "u-owner",
+  "capabilities": {
+    "isOwner": false,
+    "isModerator": false,
+    "canPost": false,
+    "postDenial": {"code": "owner_only", "message": "Владелец закрыл стену для записей."},
+    "canComment": true,
+    "commentDenial": null,
+    "canReact": true
+  },
+  "pinned": {
+    "id": 340,
+    "ownerUserId": "u-owner",
+    "author": {"userId": "u-owner", "name": "Анна Петрова", "avatarUrl": null, "username": "anna"},
+    "body": "Закреплённая запись",
+    "createdAt": "2026-09-20T10:00:00",
+    "editedAt": null,
+    "editableUntil": "2026-09-21T10:00:00",
+    "clientPostId": "c-340",
+    "photos": [],
+    "reactions": [],
+    "myReaction": null,
+    "reactionsVersion": 0,
+    "commentsCount": 0,
+    "isPinned": true
+  },
+  "posts": [
+    {
+      "id": 345,
+      "ownerUserId": "u-owner",
+      "author": {"userId": "u-friend", "name": "", "avatarUrl": "", "username": null},
+      "body": "",
+      "createdAt": "2026-09-24T12:00:00",
+      "editedAt": "2026-09-24T12:30:00.123456",
+      "editableUntil": "2026-09-25T12:00:00",
+      "clientPostId": "c-345",
+      "photos": [
+        {"id": 11, "url": "https://example.org/get_media?file_path=wall_photos/a.jpg", "previewUrl": "https://example.org/get_media?file_path=wall_photos/a_preview.jpg", "width": 1600, "height": 1200, "placeholder": "UklGRg=="},
+        {"id": 12, "url": "", "previewUrl": "", "width": 0, "height": 0, "placeholder": null}
+      ],
+      "reactions": [{"emoji": "🔥", "count": 2}, {"emoji": "❤️", "count": 1}, {"emoji": "👍", "count": 0}],
+      "myReaction": "❤️",
+      "reactionsVersion": 3,
+      "commentsCount": 1,
+      "isPinned": false,
+      "someFutureField": {"nested": true}
+    }
+  ],
+  "postsCount": 12,
+  "nextBeforeId": 345,
+  "hasMore": true
+}

@@ -1,0 +1,14 @@
+{
+  "detail": {
+    "code": "rate_limited",
+    "message": "Имя пользователя меняется слишком часто.",
+    "retryAfterSeconds": 4
+  },
+  "rateLimit": {
+    "scope": "username:write",
+    "title": "Слишком часто",
+    "message": "Имя пользователя меняется слишком часто.",
+    "retryAfterSeconds": 4,
+    "presentation": "alert"
+  }
+}

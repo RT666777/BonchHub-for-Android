@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="semester_progress_title">Ход семестра</string>
+    <string name="menu_semester_progress_subtitle">Сколько занятий позади и впереди</string>
+
+    <string name="semester_progress_order">Порядок</string>
+    <string name="semester_progress_order_deadline">Что закончится раньше</string>
+    <string name="semester_progress_order_title">По алфавиту</string>
+
+    <string name="semester_progress_no_group_title">Группа не выбрана</string>
+    <string name="semester_progress_no_group_body">Ход семестра считается по расписанию группы. Выберите её на экране расписания.</string>
+    <string name="semester_progress_empty_title">Ход семестра не посчитан</string>
+    <string name="semester_progress_empty_body">Расписание семестра ещё собирается. Загляните позже — счёт появится сам.</string>
+
+    <string name="semester_progress_footer_complete">Считается по опубликованному расписанию группы: занятие в расписании — занятие в счёте.</string>
+    <string name="semester_progress_footer_partial">%1$s семестра из %2$d — пока показываем только то, сколько занятий уже прошло.</string>
+    <plurals name="semester_weeks_known">
+        <item quantity="one">Известна %d неделя</item>
+        <item quantity="few">Известно %d недели</item>
+        <item quantity="many">Известно %d недель</item>
+        <item quantity="other">Известно %d недели</item>
+    </plurals>
+
+    <plurals name="semester_course_ahead">
+        <item quantity="one">%d занятие впереди</item>
+        <item quantity="few">%d занятия впереди</item>
+        <item quantity="many">%d занятий впереди</item>
+        <item quantity="other">%d занятия впереди</item>
+    </plurals>
+    <string name="semester_course_ahead_until">%1$s, последнее %2$s</string>
+    <string name="semester_course_finished_on">Занятия закончились %s</string>
+    <string name="semester_course_finished">Занятий не осталось</string>
+
+    <string name="course_kind_lectures">Лекции</string>
+    <string name="course_kind_practices">Практики</string>
+    <string name="course_kind_labs">Лабораторные</string>
+    <string name="course_kind_others">Другие занятия</string>
+
+    <plurals name="course_lectures">
+        <item quantity="one">%d лекция</item>
+        <item quantity="few">%d лекции</item>
+        <item quantity="many">%d лекций</item>
+        <item quantity="other">%d лекции</item>
+    </plurals>
+    <plurals name="course_practices">
+        <item quantity="one">%d практика</item>
+        <item quantity="few">%d практики</item>
+        <item quantity="many">%d практик</item>
+        <item quantity="other">%d практики</item>
+    </plurals>
+    <plurals name="course_labs">
+        <item quantity="one">%d лабораторная</item>
+        <item quantity="few">%d лабораторные</item>
+        <item quantity="many">%d лабораторных</item>
+        <item quantity="other">%d лабораторной</item>
+    </plurals>
+    <plurals name="course_others">
+        <item quantity="one">%d занятие</item>
+        <item quantity="few">%d занятия</item>
+        <item quantity="many">%d занятий</item>
+        <item quantity="other">%d занятия</item>
+    </plurals>
+
+    <string name="course_ordinal_lecture">%d-я лекция</string>
+    <string name="course_ordinal_practice">%d-я практика</string>
+    <string name="course_ordinal_lab">%d-я лабораторная</string>
+    <string name="course_ordinal_other">%d-е занятие</string>
+
+    <string name="course_count_of">%1$d из %2$d</string>
+    <string name="course_count_passed">прошло %d</string>
+    <string name="course_standing_of">%1$s %2$d из %3$d</string>
+    <string name="course_standing_short_of">%1$d/%2$d</string>
+    <string name="course_standing_short_number">№%d</string>
+    <string name="course_standing_spoken_of">%1$s, %2$d из %3$d</string>
+    <string name="course_standing_spoken_number">%1$s, номер %2$d</string>
+
+    <string name="subject_course_title">Ход дисциплины</string>
+    <string name="subject_course_next">Следующее</string>
+    <string name="subject_course_passed_spoken">прошло</string>
+    <string name="subject_course_row_remaining">Осталось %1$s, последнее %2$s.</string>
+    <string name="subject_course_row_finished">Закончились %s.</string>
+    <string name="subject_course_provenance">Считается по опубликованному расписанию группы.</string>
+    <string name="subject_course_provenance_term">Считается по опубликованному расписанию группы, %s.</string>
+    <string name="subject_course_missing_title">Дисциплины нет в расписании семестра</string>
+    <string name="subject_course_missing_body">Возможно, её убрали из расписания. Откройте ход семестра заново.</string>
+
+    <string name="lesson_course_header">Ход дисциплины</string>
+    <string name="lesson_course_open">Открыть все занятия дисциплины</string>
+    <string name="lesson_course_partial">Расписание семестра ещё собирается — занятий может быть больше</string>
+    <string name="lesson_course_added_later">Пара появилась в расписании позже — занятий может быть больше</string>
+    <string name="lesson_course_last">Последнее занятие этого вида в семестре</string>
+    <string name="lesson_course_remaining">Дальше ещё %1$s</string>
+    <string name="lesson_course_remaining_until">%1$s · последнее %2$s</string>
+    <string name="semester_record_provenance_attendance">Посещение — по отметкам в ЛК: автоотметка, кнопка в приложении или отметка на сайте. Оценки и «Н» — из дневника.</string>
+    <string name="semester_record_provenance_journal">Оценки и «Н» — из дневника ЛК.</string>
+    <string name="semester_record_day_marks_two">За обе пары дня</string>
+    <plurals name="semester_record_day_marks">
+        <item quantity="one">За %d пару дня</item>
+        <item quantity="few">За %d пары дня</item>
+        <item quantity="many">За %d пар дня</item>
+        <item quantity="other">За %d пары дня</item>
+    </plurals>
+    <string name="semester_record_unplaced_header">Вне расписания</string>
+    <string name="semester_record_unplaced_footer">Отметки дневника в дни, когда пар по этой дисциплине в расписании не было.</string>
+    <string name="semester_record_absence_mark">Н</string>
+    <string name="semester_record_absences_pill">%d Н</string>
+    <string name="semester_record_average_pill">ср. %s</string>
+    <string name="semester_record_tile_marked">Отметки</string>
+    <string name="semester_record_tile_absences">Пропуски</string>
+    <string name="semester_record_tile_average">Средний</string>
+    <string name="semester_record_tile_of">\u0020из %d</string>
+    <string name="semester_record_tile_count">\u0020· %d</string>
+    <string name="semester_record_marked_spoken">Отметки: %1$d из %2$d прошедших</string>
+    <string name="semester_record_no_absences_spoken">Пропусков нет</string>
+    <string name="semester_record_average_spoken">Средний балл %1$s, %2$s</string>
+    <string name="semester_record_no_grades_spoken">Оценок нет</string>
+    <string name="semester_record_average_short_spoken">средний балл %s</string>
+    <string name="semester_record_absent_spoken">пропуск</string>
+    <string name="semester_record_grades_spoken">оценка %s</string>
+    <string name="semester_record_day_marks_spoken">за день: %s</string>
+    <string name="semester_record_scale_grades_spoken">оценки %s</string>
+    <string name="semester_record_and">\u0020и\u0020</string>
+</resources>

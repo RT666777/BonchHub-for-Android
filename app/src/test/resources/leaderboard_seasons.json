@@ -1,0 +1,35 @@
+{
+  "seasons": [
+    {
+      "season": {
+        "key": "2025-2026",
+        "title": "2025/26",
+        "starts_on": "2025-09-01",
+        "ends_on": "2026-08-31",
+        "is_current": true,
+        "is_closed": false
+      },
+      "champion": null
+    },
+    {
+      "season": {
+        "key": "2024-2025",
+        "title": "2024/25",
+        "starts_on": "2024-09-01",
+        "ends_on": "2025-08-31",
+        "is_current": false,
+        "is_closed": true
+      },
+      "champion": {
+        "rank": 1,
+        "user_id": "",
+        "first_name": "Пользователь",
+        "last_name": "",
+        "avatar_url": "",
+        "emoji_id": null,
+        "absences_count": 88,
+        "badges": []
+      }
+    }
+  ]
+}

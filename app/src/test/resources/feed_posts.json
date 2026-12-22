@@ -1,0 +1,85 @@
+{
+  "items": [
+    {
+      "id": 118,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Конспект по матанализу выложен в общую папку.",
+      "createdAt": "2026-10-27T10:15:00",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T10:15:00",
+      "clientPostId": null,
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": 3
+        }
+      ],
+      "myReaction": "🔥",
+      "reactionsVersion": 3,
+      "replyCount": 2,
+      "views": 15,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": true,
+        "replyDenial": null,
+        "canReact": true,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 115,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Старая запись",
+      "createdAt": "2026-10-27T10:15:00",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T10:15:00",
+      "clientPostId": null,
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": null,
+      "lesson": null,
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "replyCount": 7,
+      "views": 64,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": true,
+        "replyDenial": null,
+        "canReact": true,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    }
+  ]
+}

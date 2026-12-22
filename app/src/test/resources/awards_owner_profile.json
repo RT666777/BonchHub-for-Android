@@ -1,0 +1,245 @@
+{
+  "pinLimit": 6,
+  "awards": [
+    {
+      "id": 101,
+      "award": {
+        "id": "legend",
+        "title": "Легенда Бонча",
+        "summary": "Идея, которая стала одной из главных функций приложения",
+        "tier": "legendary",
+        "sticker": {
+          "id": "257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0",
+          "url": "/awards/stickers/257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0.tgs",
+          "byteSize": 38122,
+          "frameRate": 60,
+          "frameCount": 180
+        },
+        "backdrop": {
+          "centerColor": "#F7C85C",
+          "edgeColor": "#D9822B",
+          "patternColor": "#A3531A",
+          "patternSymbol": "star.fill"
+        },
+        "randomBackdrop": false,
+        "editionSize": 10,
+        "isRepeatable": false,
+        "holdersCount": 7
+      },
+      "backdrop": {
+        "centerColor": "#F7C85C",
+        "edgeColor": "#D9822B",
+        "patternColor": "#A3531A",
+        "patternSymbol": "star.fill"
+      },
+      "serialNumber": 3,
+      "pinnedAt": 1767225600.123,
+      "grants": [
+        {
+          "id": 11,
+          "grantedAt": 1756684800.5,
+          "reason": {
+            "kind": "suggestion",
+            "title": "Статус «в сети» у собеседника"
+          }
+        }
+      ],
+      "isHidden": false
+    },
+    {
+      "id": 102,
+      "award": {
+        "id": "lucky",
+        "title": "Счастливчик",
+        "summary": "Подложка у каждого своя",
+        "tier": "special",
+        "sticker": {
+          "id": "257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0",
+          "url": "/awards/stickers/257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0.tgs",
+          "byteSize": 38122,
+          "frameRate": 60,
+          "frameCount": 180
+        },
+        "backdrop": null,
+        "randomBackdrop": true,
+        "editionSize": null,
+        "isRepeatable": false,
+        "holdersCount": 7
+      },
+      "backdrop": {
+        "centerColor": "#6FB6F5",
+        "edgeColor": "#2F6FD6",
+        "patternColor": "#1F4FA8",
+        "patternSymbol": "moon.fill"
+      },
+      "serialNumber": null,
+      "pinnedAt": null,
+      "grants": [
+        {
+          "id": 40,
+          "grantedAt": 1756500000.0,
+          "reason": {
+            "kind": "event",
+            "title": "Бета-тест"
+          }
+        }
+      ],
+      "isHidden": false
+    },
+    {
+      "id": 103,
+      "award": {
+        "id": "idea_author",
+        "title": "Автор идеи",
+        "summary": "Предложение реализовано в приложении",
+        "tier": "common",
+        "sticker": {
+          "id": "d017495ad0e69835644573a44c3d5f3a4787dbe75e8e4256c4de5012ac04481d",
+          "url": "/awards/stickers/d017495ad0e69835644573a44c3d5f3a4787dbe75e8e4256c4de5012ac04481d.tgs",
+          "byteSize": 63360,
+          "frameRate": 60,
+          "frameCount": 180
+        },
+        "backdrop": null,
+        "randomBackdrop": false,
+        "editionSize": null,
+        "isRepeatable": true,
+        "holdersCount": 7
+      },
+      "backdrop": null,
+      "serialNumber": null,
+      "pinnedAt": null,
+      "grants": [
+        {
+          "id": 22,
+          "grantedAt": 1757000000.0,
+          "reason": {
+            "kind": "newKind",
+            "title": "Шкала до конца пары"
+          }
+        },
+        {
+          "id": 21,
+          "grantedAt": 1756000000.0,
+          "reason": {
+            "kind": "suggestion",
+            "title": "Избранные группы"
+          }
+        }
+      ],
+      "isHidden": true
+    },
+    {
+      "id": 104,
+      "award": {
+        "id": "future_tier",
+        "title": "Из будущего",
+        "summary": "Ступень, которой приложение ещё не знает",
+        "tier": "mythic",
+        "sticker": {
+          "id": "d017495ad0e69835644573a44c3d5f3a4787dbe75e8e4256c4de5012ac04481d",
+          "url": "/awards/stickers/d017495ad0e69835644573a44c3d5f3a4787dbe75e8e4256c4de5012ac04481d.tgs",
+          "byteSize": 63360,
+          "frameRate": 60,
+          "frameCount": 180
+        },
+        "backdrop": null,
+        "randomBackdrop": false,
+        "editionSize": null,
+        "isRepeatable": false,
+        "holdersCount": 7
+      },
+      "backdrop": null,
+      "serialNumber": null,
+      "pinnedAt": null,
+      "grants": [
+        {
+          "id": 30,
+          "grantedAt": 1757100000.0,
+          "reason": null
+        }
+      ],
+      "isHidden": false
+    },
+    {
+      "id": 105,
+      "award": {
+        "id": "collector",
+        "title": "Коллекционер",
+        "summary": "Ограниченная, её можно собрать несколько",
+        "tier": "special",
+        "sticker": {
+          "id": "257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0",
+          "url": "/awards/stickers/257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0.tgs",
+          "byteSize": 38122,
+          "frameRate": 60,
+          "frameCount": 180
+        },
+        "backdrop": null,
+        "randomBackdrop": true,
+        "editionSize": 100,
+        "isRepeatable": true,
+        "holdersCount": 7
+      },
+      "backdrop": {
+        "centerColor": "#8ED081",
+        "edgeColor": "#3E8E4A",
+        "patternColor": "#2C6B35",
+        "patternSymbol": "leaf.fill"
+      },
+      "serialNumber": 12,
+      "pinnedAt": null,
+      "grants": [
+        {
+          "id": 50,
+          "grantedAt": 1757200000.0,
+          "reason": {
+            "kind": "event",
+            "title": "Первый экземпляр"
+          }
+        }
+      ],
+      "isHidden": false
+    },
+    {
+      "id": 106,
+      "award": {
+        "id": "collector",
+        "title": "Коллекционер",
+        "summary": "Ограниченная, её можно собрать несколько",
+        "tier": "special",
+        "sticker": {
+          "id": "257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0",
+          "url": "/awards/stickers/257e38dcc76f8bb32fae610de29b8fb6ded290a921875e3e673f63128c3f8ad0.tgs",
+          "byteSize": 38122,
+          "frameRate": 60,
+          "frameCount": 180
+        },
+        "backdrop": null,
+        "randomBackdrop": true,
+        "editionSize": 100,
+        "isRepeatable": true,
+        "holdersCount": 7
+      },
+      "backdrop": {
+        "centerColor": "#C9A7F5",
+        "edgeColor": "#7B4FD6",
+        "patternColor": "#5A36A8",
+        "patternSymbol": "sparkles"
+      },
+      "serialNumber": 40,
+      "pinnedAt": 1767225700.0,
+      "grants": [
+        {
+          "id": 51,
+          "grantedAt": 1757300000.0,
+          "reason": {
+            "kind": "event",
+            "title": "Второй экземпляр"
+          }
+        }
+      ],
+      "isHidden": false
+    }
+  ]
+}

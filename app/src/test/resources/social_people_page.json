@@ -1,0 +1,37 @@
+{
+  "users": [
+    {
+      "userId": "u5",
+      "name": "Анна Иванова",
+      "username": "anna",
+      "avatarUrl": "https://example.org/a.jpg",
+      "since": "2026-10-27T12:00:00",
+      "isSelf": false,
+      "relation": {
+        "status": "follower",
+        "following": false,
+        "followedBy": true,
+        "isFriend": false,
+        "hasIncomingRequest": true,
+        "requestDismissed": false
+      },
+      "isNew": true
+    },
+    {
+      "userId": "u6",
+      "name": "  ",
+      "username": "",
+      "avatarUrl": "",
+      "since": "вчера"
+    },
+    {
+      "userId": "me",
+      "name": "Я Сам",
+      "since": "2026-10-20T08:30:00+03:00",
+      "isSelf": true,
+      "relation": {"status": "none", "following": false, "followedBy": false}
+    }
+  ],
+  "nextOffset": 30,
+  "hasMore": true
+}

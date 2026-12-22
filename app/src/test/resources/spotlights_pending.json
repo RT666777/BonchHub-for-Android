@@ -1,0 +1,32 @@
+{
+  "spotlights": [
+    {
+      "id": 7,
+      "trigger": "launch",
+      "eyebrow": "Новое",
+      "title": "Знакомства уже в приложении",
+      "body": "Находи людей из своего вуза.\n\nАнкета заполняется за минуту.",
+      "image": {"url": "https://api.example.org/get_media?file_path=spotlights/3f2a.webp", "width": 1350, "height": 2400},
+      "action": {"title": "Попробовать", "link": "bonchhub://menu/dating"}
+    },
+    {
+      "id": 4,
+      "trigger": "tab:menu",
+      "eyebrow": null,
+      "title": "Сессия близко",
+      "body": "Проверьте зачётку.",
+      "image": null,
+      "action": null
+    },
+    {
+      "id": 3,
+      "trigger": "tab:wallet",
+      "eyebrow": "  ",
+      "title": " ",
+      "body": "",
+      "image": null,
+      "action": null,
+      "somethingNew": {"a": 1}
+    }
+  ]
+}

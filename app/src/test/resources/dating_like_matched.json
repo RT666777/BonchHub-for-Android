@@ -1,0 +1,19 @@
+{
+  "result": "matched",
+  "match": {
+    "id": "12",
+    "profile": {
+      "id": "u-boris", "firstName": "Борис", "age": 21, "modes": ["friendship"],
+      "photos": [{"id": "31", "url": "https://api.example/dating/photos/31/preview", "fullUrl": "https://api.example/dating/photos/31/full", "width": 1200, "height": 1500, "placeholder": null}],
+      "about": "", "answers": [{"promptId": "team_role", "answer": "Пишет сервер в ночь перед дедлайном"}],
+      "interestIds": [], "academic": null, "isVerifiedStudent": true
+    },
+    "target": {"kind": "prompt", "id": "team_role"},
+    "startedByMe": true,
+    "comment": "Возьмёшь в команду на хакатон?",
+    "mode": "networking",
+    "peerUserId": "u-boris",
+    "createdAt": "2026-11-15T10:20:30.123456Z"
+  },
+  "quota": {"limit": 30, "remaining": 26, "resetsAt": "2026-11-15T21:00:00Z"}
+}

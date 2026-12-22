@@ -1,0 +1,119 @@
+{
+  "chatId": 41,
+  "messages": [
+    {
+      "messageId": 905,
+      "chatId": 41,
+      "senderUserId": "u-peer",
+      "clientMessageId": "c-905",
+      "body": "Да, в 513",
+      "messageType": "text",
+      "sentAt": "2026-11-26T10:05:00",
+      "version": 1,
+      "isDeleted": false,
+      "replyToMessageId": 900,
+      "replyTo": {
+        "messageId": 900,
+        "senderUserId": "u-self",
+        "body": "Пара сегодня\nв 513?",
+        "isDeleted": false
+      }
+    },
+    {
+      "messageId": 906,
+      "chatId": 41,
+      "senderUserId": "u-self",
+      "clientMessageId": "c-906",
+      "body": "Красиво",
+      "messageType": "text",
+      "sentAt": "2026-11-26T10:06:00",
+      "version": 1,
+      "isDeleted": false,
+      "replyToMessageId": 901,
+      "replyTo": {
+        "messageId": 901,
+        "senderUserId": "u-peer",
+        "body": "📷 Альбом: 2 фото",
+        "isDeleted": false,
+        "caption": null,
+        "photo": {
+          "id": 12,
+          "url": "https://api.example.test/messaging/photos/12/full",
+          "previewUrl": "https://api.example.test/messaging/photos/12/preview",
+          "thumbnailUrl": "https://api.example.test/messaging/photos/12/thumbnail",
+          "width": 2560,
+          "height": 1920
+        },
+        "photoCount": 2
+      }
+    },
+    {
+      "messageId": 907,
+      "chatId": 41,
+      "senderUserId": "u-self",
+      "clientMessageId": "c-907",
+      "body": "Смешно",
+      "messageType": "text",
+      "sentAt": "2026-11-26T10:07:00",
+      "version": 1,
+      "isDeleted": false,
+      "replyToMessageId": 902,
+      "replyTo": {
+        "messageId": 902,
+        "senderUserId": "u-peer",
+        "body": "🎬 Видео\nс лекции",
+        "isDeleted": false,
+        "caption": "с лекции",
+        "media": {
+          "type": "video",
+          "id": 31,
+          "width": 1280,
+          "height": 720,
+          "posterUrl": "https://api.example.test/messaging/videos/31/poster",
+          "thumbnailUrl": "https://api.example.test/messaging/videos/31/thumbnail",
+          "durationMs": 4200,
+          "hasAudio": true
+        },
+        "mediaCount": 1
+      }
+    },
+    {
+      "messageId": 908,
+      "chatId": 41,
+      "senderUserId": "u-peer",
+      "clientMessageId": "c-908",
+      "body": "Это про что было?",
+      "messageType": "text",
+      "sentAt": "2026-11-26T10:08:00",
+      "version": 1,
+      "isDeleted": false,
+      "replyToMessageId": 870,
+      "replyTo": {
+        "messageId": 870,
+        "senderUserId": null,
+        "body": null,
+        "isDeleted": true
+      }
+    },
+    {
+      "messageId": 909,
+      "chatId": 41,
+      "senderUserId": "u-peer",
+      "clientMessageId": "c-909",
+      "body": null,
+      "messageType": "text",
+      "sentAt": "2026-11-26T10:09:00",
+      "deletedAt": "2026-11-26T10:10:00",
+      "version": 2,
+      "isDeleted": true,
+      "replyToMessageId": 905,
+      "replyTo": {
+        "messageId": 905,
+        "senderUserId": "u-peer",
+        "body": "Да, в 513",
+        "isDeleted": false
+      }
+    }
+  ],
+  "nextBeforeMessageId": null
+}

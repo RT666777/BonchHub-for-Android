@@ -1,0 +1,103 @@
+{
+  "chatId": 11,
+  "messages": [
+    {
+      "messageId": 920,
+      "chatId": 11,
+      "senderUserId": "u-peer",
+      "clientMessageId": "1f0c2b8e-7a44-4f3e-9b1d-0c9a8e7d6f51",
+      "body": "📷 Альбом: 2 фото\nНа паре",
+      "messageType": "photo",
+      "sentAt": "2026-09-28T19:40:00",
+      "deliveredAt": "2026-09-28T19:40:02",
+      "readAt": null,
+      "editedAt": null,
+      "deletedAt": null,
+      "version": 1,
+      "isDeleted": false,
+      "caption": "На паре",
+      "photos": [
+        {
+          "id": 12,
+          "url": "https://api.example.test/messaging/photos/12/full",
+          "previewUrl": "https://api.example.test/messaging/photos/12/preview",
+          "thumbnailUrl": "https://api.example.test/messaging/photos/12/thumbnail",
+          "width": 2560,
+          "height": 1920,
+          "placeholder": "UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAwA0JaQAA3AA/vuUAAA="
+        },
+        {
+          "id": 13,
+          "url": "https://api.example.test/messaging/photos/13/full",
+          "previewUrl": "https://api.example.test/messaging/photos/13/preview",
+          "thumbnailUrl": "https://api.example.test/messaging/photos/13/thumbnail",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": null
+        }
+      ]
+    },
+    {
+      "messageId": 919,
+      "chatId": 11,
+      "senderUserId": "u-self",
+      "clientMessageId": "7d3a9c10-2b55-4e8f-a1c4-5e6f7a8b9c0d",
+      "body": "📷 Фото",
+      "messageType": "photo",
+      "sentAt": "2026-09-28T19:38:00",
+      "deliveredAt": "2026-09-28T19:38:01",
+      "readAt": "2026-09-28T19:39:00",
+      "editedAt": null,
+      "deletedAt": null,
+      "version": 1,
+      "isDeleted": false,
+      "caption": null,
+      "photos": [
+        {
+          "id": 11,
+          "url": "https://api.example.test/messaging/photos/11/full",
+          "previewUrl": "https://api.example.test/messaging/photos/11/preview",
+          "thumbnailUrl": "https://api.example.test/messaging/photos/11/thumbnail",
+          "width": 1280,
+          "height": 960,
+          "placeholder": null
+        }
+      ]
+    },
+    {
+      "messageId": 918,
+      "chatId": 11,
+      "senderUserId": "u-peer",
+      "clientMessageId": "c2e4f6a8-1b3d-4f5a-8c7e-9d0b1a2c3e4f",
+      "body": null,
+      "messageType": "photo",
+      "sentAt": "2026-09-28T19:30:00",
+      "deliveredAt": "2026-09-28T19:30:01",
+      "readAt": null,
+      "editedAt": null,
+      "deletedAt": "2026-09-28T19:31:00",
+      "version": 2,
+      "isDeleted": true,
+      "caption": null,
+      "photos": []
+    },
+    {
+      "messageId": 917,
+      "chatId": 11,
+      "senderUserId": "u-peer",
+      "clientMessageId": "a1b2c3d4-e5f6-4a7b-8c9d-0e1f2a3b4c5d",
+      "body": "🎬 Видео",
+      "messageType": "media",
+      "sentAt": "2026-09-28T19:20:00",
+      "deliveredAt": "2026-09-28T19:20:01",
+      "readAt": null,
+      "editedAt": null,
+      "deletedAt": null,
+      "version": 1,
+      "isDeleted": false,
+      "caption": null,
+      "media": [{"type": "video", "id": 5, "width": 1920, "height": 1080, "posterUrl": "https://api.example.test/messaging/videos/5/poster", "durationMs": 4200}]
+    }
+  ],
+  "nextBeforeMessageId": null
+}

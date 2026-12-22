@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="comparison_action">Сравнить с другими группами</string>
+    <string name="comparison_action_active">Сравнение: %1$s</string>
+    <string name="comparison_sheet_title">Сравнение</string>
+    <string name="comparison_sheet_subtitle">Пары групп видны в вашем расписании рядом с вашими. Зелёным — время, когда свободны все.</string>
+    <string name="comparison_section_layers">Показывать в расписании</string>
+    <string name="comparison_add_group">Добавить группу…</string>
+    <string name="comparison_edit_groups">Изменить группы…</string>
+    <string name="comparison_retry">Загрузить снова</string>
+    <string name="comparison_end">Завершить сравнение</string>
+    <string name="comparison_group_failed">Не загрузилось</string>
+
+    <string name="comparison_picker_title">Сравнить с группами</string>
+    <string name="comparison_picker_count">Отмечено %1$d из %2$d. Отмеченные группы видны в вашем расписании рядом с вашими парами.</string>
+    <string name="comparison_picker_full">Отмечено %1$d из %2$d — больше групп в расписании не уместить. Чтобы добавить другую, снимите отметку с одной из этих.</string>
+    <string name="comparison_picker_own">Ваша группа</string>
+    <string name="comparison_picker_done">Готово</string>
+    <string name="comparison_compare_with_mine">Сравнить с моей группой</string>
+    <string name="comparison_remove">Убрать из сравнения</string>
+    <string name="comparison_in_comparison">В сравнении</string>
+    <string name="comparison_long_press_label">открыть действия</string>
+
+    <string name="comparison_slot_number">%1$s пара</string>
+    <string name="comparison_slot_title">%1$s пара · %2$s</string>
+    <string name="comparison_all_day">Весь день</string>
+    <string name="comparison_no_pairs">Нет пар</string>
+    <string name="comparison_no_pair">Нет пары</string>
+    <string name="comparison_pairs_from">Пары с %1$s</string>
+    <string name="comparison_loading">Загружаем пары</string>
+    <string name="comparison_failed">Не загрузилось</string>
+    <string name="comparison_status_next">Следующая</string>
+    <string name="comparison_status_left">Ещё %1$s</string>
+    <string name="comparison_break_header">Перерыв · %1$s</string>
+    <string name="comparison_everyone_free">Все свободны</string>
+    <string name="comparison_day_end_header">Конец дня · %1$s</string>
+    <string name="comparison_home_together">Домой вместе</string>
+    <string name="comparison_home_at">Домой в %1$s</string>
+    <string name="comparison_home_one">%1$s · пары закончились</string>
+    <string name="comparison_home_many">%1$s · вместе</string>
+    <string name="comparison_together_with">Вместе с %1$s</string>
+    <string name="comparison_list_two">%1$s и %2$s</string>
+    <string name="comparison_teachers_more">%1$s и ещё %2$d</string>
+    <string name="comparison_you">Вы</string>
+    <string name="comparison_empty_everyone">Пар нет ни у кого из групп сравнения</string>
+    <string name="comparison_break_spoken">Общий перерыв с %1$s до %2$s, %3$s</string>
+    <string name="comparison_break_left_spoken">Общий перерыв, осталось %1$s</string>
+    <string name="comparison_day_has_break">есть общий перерыв</string>
+
+    <string name="comparison_week_break">Перерыв</string>
+    <string name="comparison_week_home_together">Домой вместе</string>
+    <string name="comparison_week_at">в %1$s</string>
+    <string name="comparison_week_home_spoken">Домой вместе в %1$s</string>
+
+    <string name="lesson_concurrent_header">В это же время</string>
+    <string name="lesson_concurrent_loading">Загружаем расписание…</string>
+    <string name="lesson_concurrent_failed">Расписание не загрузилось</string>
+    <string name="lesson_concurrent_free">Пары нет — группа свободна</string>
+    <string name="lesson_concurrent_joint">Совместная пара</string>
+</resources>

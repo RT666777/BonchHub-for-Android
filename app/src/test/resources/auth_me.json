@@ -1,0 +1,25 @@
+{
+  "userId": "00000000000000000000000000000001",
+  "email": null,
+  "firstName": "Саша",
+  "lastName": "Невский",
+  "description": "Пишу это приложение",
+  "status": "на паре",
+  "username": "nevsky",
+  "emoji_id": "👨‍💻",
+  "apple_refresh_token": null,
+  "device_token": null,
+  "platform": "android",
+  "is_public": true,
+  "avatar_url": "https://api.example.test/get_media?file_path=media/avatars/0000000000000001.jpg",
+  "can_suggest_photos": true,
+  "show_in_leaderboards": false,
+  "roles": [
+    {
+      "id": "developer",
+      "name": "Разработчик",
+      "emoji": "👨‍💻",
+      "params": null
+    }
+  ]
+}

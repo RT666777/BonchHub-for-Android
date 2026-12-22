@@ -1,0 +1,74 @@
+{
+  "group_name": "ИКВТ-31",
+  "files": [
+    {
+      "id": "3857010",
+      "sender": "Ковалёва Наталья Александровна",
+      "date": "24-09-2026",
+      "time": "15:16:50",
+      "subject": "Результаты контрольной",
+      "message": "Проверьте свои баллы.",
+      "is_read": false,
+      "files": [
+        {
+          "file_name": "Rezyltati_KR-1.xlsx",
+          "file_url": "https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3857010/Rezyltati_KR-1.xlsx"
+        }
+      ],
+      "source": "pps"
+    },
+    {
+      "id": "3689945",
+      "sender": "Смирнов Олег Викторович",
+      "date": "21-09-2026",
+      "time": "12:04:48",
+      "subject": "Курсовая работа",
+      "message": "-",
+      "is_read": false,
+      "files": [
+        {
+          "file_name": "planraboti_04.12.docx",
+          "file_url": "https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3689945/planraboti_04.12.docx"
+        },
+        {
+          "file_name": "Лекция 3",
+          "file_url": "/cabinet/ini/subconto/sendto/101/3689945/lekciya 3.pptx?download=1&amp;v=2"
+        },
+        {
+          "file_name": "broken",
+          "file_url": "javascript:void(0)"
+        }
+      ],
+      "source": "pps"
+    },
+    {
+      "id": "star-2f1c",
+      "sender": "Староста группы",
+      "date": "18-09-2026",
+      "time": "09:05:00",
+      "subject": "",
+      "message": "",
+      "is_read": false,
+      "files": [
+        {
+          "file_name": "zadanie5_25.pdf",
+          "file_url": "https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf"
+        }
+      ],
+      "source": "starosta"
+    },
+    {
+      "id": "3100001",
+      "sender": "Смирнов Олег Викторович",
+      "date": "",
+      "time": "",
+      "subject": "Объявление",
+      "message": "Консультация в четверг.",
+      "is_read": true,
+      "files": [],
+      "source": "pps"
+    }
+  ],
+  "updated_at": "2026-09-24T15:20:00",
+  "is_cached": false
+}

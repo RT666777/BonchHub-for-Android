@@ -1,0 +1,10 @@
+{
+  "values": {
+    "group": " ИКПИ-21 ",
+    "course": "3",
+    "faculty": "Инфокоммуникационных сетей и систем",
+    "specialty": "11.03.02"
+  },
+  "visible": ["course", "group", "specialty"],
+  "synced_at": "2026-09-01T10:00:00Z"
+}

@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wall_title">Стена</string>
+    <string name="wall_tab_profile">Профиль</string>
+    <string name="wall_tab_wall">Стена</string>
+    <string name="wall_tabs_description">Раздел профиля</string>
+
+    <string name="wall_composer_placeholder_own">Что у вас нового?</string>
+    <string name="wall_composer_placeholder_other">Написать на стене</string>
+    <string name="wall_composer_placeholder_edit">Текст записи</string>
+    <string name="wall_composer_publish">Опубликовать</string>
+    <string name="wall_composer_save">Сохранить</string>
+    <string name="wall_composer_editing">Изменение записи</string>
+    <string name="wall_composer_cancel_edit">Отменить изменение</string>
+    <string name="wall_composer_add_photo">Добавить фото</string>
+    <string name="wall_composer_counter">%1$d/%2$d</string>
+
+    <string name="wall_empty_own">Здесь пока пусто. Записи на стене видят все, кому виден ваш профиль.</string>
+    <string name="wall_empty_other">Записей пока нет — напишите первым.</string>
+    <string name="wall_empty_closed">Записей пока нет.</string>
+    <string name="wall_loading">Загрузка стены</string>
+    <string name="wall_retry">Повторить</string>
+
+    <string name="wall_date_today">сегодня в %1$s</string>
+    <string name="wall_date_yesterday">вчера в %1$s</string>
+    <string name="wall_date_on">%1$s в %2$s</string>
+    <string name="wall_post_edited">%1$s · изм.</string>
+    <string name="wall_post_pinned">Закреплённая запись</string>
+    <string name="wall_post_show_more">Показать полностью</string>
+    <string name="wall_post_show_less">Свернуть</string>
+    <string name="wall_post_actions">Действия с записью</string>
+    <string name="wall_post_photo">Фото записи</string>
+    <string name="wall_comment_action">Комментировать</string>
+
+    <string name="wall_action_copy">Копировать</string>
+    <string name="wall_action_edit">Изменить</string>
+    <string name="wall_action_pin">Закрепить</string>
+    <string name="wall_action_unpin">Открепить</string>
+    <string name="wall_action_delete">Удалить</string>
+    <string name="wall_action_report">Пожаловаться</string>
+    <string name="wall_copied">Скопировано</string>
+
+    <string name="wall_reactions_add">Добавить реакцию</string>
+    <string name="wall_reactions_more">Ещё реакции</string>
+    <string name="wall_reactions_less">Меньше реакций</string>
+    <string name="wall_reaction_chip">%1$s: %2$d</string>
+
+    <string name="wall_delete_post_title">Удалить запись?</string>
+    <string name="wall_delete_post_body">Вместе с ней удалятся комментарии и реакции.</string>
+    <string name="wall_delete_comment_title">Удалить комментарий?</string>
+    <string name="wall_delete_comment_body">На его месте останется пометка, что комментарий удалён.</string>
+
+    <string name="wall_report_title">Пожаловаться</string>
+    <string name="wall_report_post_placeholder">Опишите, что не так с этой записью…</string>
+    <string name="wall_report_comment_placeholder">Опишите, что не так с этим комментарием…</string>
+    <string name="wall_report_post_footer">Жалоба отправит запись на проверку модерацией.</string>
+    <string name="wall_report_comment_footer">Жалоба отправит комментарий на проверку модерацией.</string>
+    <string name="wall_report_send">Отправить</string>
+    <string name="wall_report_sent">Спасибо, жалоба отправлена на проверку модерацией.</string>
+
+    <string name="wall_photo_make_first">Сделать главной</string>
+    <string name="wall_photo_remove">Убрать фото</string>
+    <string name="wall_photo_retry">Повторить загрузку</string>
+    <string name="wall_photo_uploading">Фото загружается</string>
+
+    <string name="wall_error_not_found">Запись удалена или недоступна.</string>
+    <string name="wall_error_sign_in">Войдите в профиль, чтобы писать на стене.</string>
+    <string name="wall_error_photo_unavailable">Фото больше недоступно. Выберите его ещё раз.</string>
+    <string name="wall_error_network">Нет связи с сервером. Проверьте подключение.</string>
+    <string name="wall_error_photo_prepare">Не удалось подготовить фото.</string>
+    <string name="wall_error_photos_upload">Не все фото загрузились. Нажмите на фото, чтобы повторить, или уберите его.</string>
+    <string name="wall_error_reaction">Не удалось поставить реакцию. Проверьте подключение.</string>
+
+    <string name="wall_thread_title">Комментарии</string>
+    <string name="wall_thread_subtitle_of">к записи %1$s</string>
+    <string name="wall_thread_subtitle">к записи на стене</string>
+    <string name="wall_thread_empty_title">Комментариев пока нет</string>
+    <string name="wall_thread_empty_body">Начните обсуждение первым.</string>
+    <string name="wall_thread_gone_title">Запись удалена</string>
+    <string name="wall_thread_gone_body">Эта запись больше недоступна.</string>
+    <string name="wall_thread_failed">Комментарии не загрузились</string>
+    <string name="wall_comment_deleted">Комментарий удалён</string>
+    <string name="wall_comment_pending">Отправляется…</string>
+    <string name="wall_comment_placeholder">Комментарий</string>
+    <string name="wall_comment_send">Отправить</string>
+    <string name="wall_comment_denied">Комментировать эту запись нельзя.</string>
+    <string name="wall_comment_photo">Фото комментария</string>
+    <string name="wall_sign_in">Войти</string>
+    <string name="wall_comment_loading_rights">Загрузка…</string>
+
+    <string name="privacy_section_wall">Стена</string>
+    <string name="wall_settings_who_can_post">Кто может писать</string>
+    <string name="wall_settings_who_can_comment">Кто может комментировать</string>
+    <string name="wall_audience_everyone">Все</string>
+    <string name="wall_audience_contacts">Собеседники</string>
+    <string name="wall_audience_owner">Только я</string>
+    <string name="wall_audience_nobody">Никто</string>
+    <string name="wall_settings_footer">Собеседники — те, с кем у вас есть переписка. Вы сами пишете и отвечаете на своей стене всегда.</string>
+    <string name="wall_settings_load_failed">Не удалось загрузить настройки стены.</string>
+
+    <string name="notifications_section_wall">Стена</string>
+    <string name="notifications_wall_posts">Записи на стене</string>
+    <string name="notifications_wall_posts_subtitle">Когда вам пишут на стене</string>
+    <string name="notifications_wall_comments">Комментарии к записям</string>
+    <string name="notifications_wall_comments_subtitle">Под вашими записями и на вашей стене</string>
+    <string name="notifications_channel_wall">Стена</string>
+    <string name="notifications_channel_wall_description">Записи на вашей стене и комментарии к ним</string>
+</resources>

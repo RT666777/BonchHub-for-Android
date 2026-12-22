@@ -1,0 +1,32 @@
+{
+  "likes": [
+    {
+      "id": "77",
+      "profile": {
+        "id": "u-galina", "firstName": "Галина", "age": 20, "modes": ["relationship", "friendship"],
+        "photos": [{"id": "55", "url": "https://api.example/dating/photos/55/preview", "fullUrl": "https://api.example/dating/photos/55/full", "width": 1200, "height": 1500, "placeholder": null}],
+        "about": "Снимаю на плёнку.", "answers": [], "interestIds": ["photo"],
+        "academic": {"faculty": null, "course": 2}, "isVerifiedStudent": false
+      },
+      "target": {"kind": "photo", "id": "17"},
+      "comment": "Какой классный свет на фото! Это где?",
+      "mode": "relationship",
+      "createdAt": "2026-11-15T08:00:00Z",
+      "isNew": true
+    },
+    {
+      "id": "76",
+      "profile": {
+        "id": "u-dmitry", "firstName": "Дмитрий", "age": 22, "modes": ["study"],
+        "photos": [{"id": "60", "url": "https://api.example/dating/photos/60/preview", "fullUrl": "https://api.example/dating/photos/60/full", "width": 1200, "height": 1500, "placeholder": null}],
+        "about": "", "answers": [], "interestIds": [], "academic": null, "isVerifiedStudent": true
+      },
+      "target": {"kind": "prompt", "id": "spb_place"},
+      "comment": null,
+      "mode": "study",
+      "createdAt": "2026-11-14T15:30:00Z",
+      "isNew": false
+    }
+  ],
+  "nextCursor": "eyJiIjo3Nn0"
+}

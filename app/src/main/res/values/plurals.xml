@@ -1,0 +1,330 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <plurals name="days">
+        <item quantity="one">%d день</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дня</item>
+    </plurals>
+
+    <plurals name="weeks">
+        <item quantity="one">%d неделю</item>
+        <item quantity="few">%d недели</item>
+        <item quantity="many">%d недель</item>
+        <item quantity="other">%d недели</item>
+    </plurals>
+
+    <plurals name="minutes">
+        <item quantity="one">%d минуту</item>
+        <item quantity="few">%d минуты</item>
+        <item quantity="many">%d минут</item>
+        <item quantity="other">%d минуты</item>
+    </plurals>
+
+    <plurals name="grades">
+        <item quantity="one">%d оценка</item>
+        <item quantity="few">%d оценки</item>
+        <item quantity="many">%d оценок</item>
+        <item quantity="other">%d оценки</item>
+    </plurals>
+
+    <plurals name="subjects_more">
+        <item quantity="one">Ещё %d дисциплина</item>
+        <item quantity="few">Ещё %d дисциплины</item>
+        <item quantity="many">Ещё %d дисциплин</item>
+        <item quantity="other">Ещё %d дисциплины</item>
+    </plurals>
+
+    <plurals name="teacher_summary_source_reviews">
+        <item quantity="one">По %d отзыву</item>
+        <item quantity="few">По %d отзывам</item>
+        <item quantity="many">По %d отзывам</item>
+        <item quantity="other">По %d отзывам</item>
+    </plurals>
+    <plurals name="teacher_summary_source_tags">
+        <item quantity="one">%d тегу</item>
+        <item quantity="few">%d тегам</item>
+        <item quantity="many">%d тегам</item>
+        <item quantity="other">%d тегам</item>
+    </plurals>
+    <plurals name="teacher_summary_missing_body">
+        <item quantity="one">Он появится, когда наберётся %d отзыв.</item>
+        <item quantity="few">Он появится, когда наберётся %d отзыва.</item>
+        <item quantity="many">Он появится, когда наберётся %d отзывов.</item>
+        <item quantity="other">Он появится, когда наберётся %d отзыва.</item>
+    </plurals>
+
+    <plurals name="reviews">
+        <item quantity="one">%d отзыв</item>
+        <item quantity="few">%d отзыва</item>
+        <item quantity="many">%d отзывов</item>
+        <item quantity="other">%d отзыва</item>
+    </plurals>
+
+    <plurals name="teacher_review_refused_edit_limit_count">
+        <item quantity="one">Отзыв можно менять не больше %d раза в сутки.</item>
+        <item quantity="few">Отзыв можно менять не больше %d раз в сутки.</item>
+        <item quantity="many">Отзыв можно менять не больше %d раз в сутки.</item>
+        <item quantity="other">Отзыв можно менять не больше %d раза в сутки.</item>
+    </plurals>
+
+    <plurals name="teacher_review_refused_create_limit_count">
+        <item quantity="one">За сутки можно оставить не больше %d отзыва.</item>
+        <item quantity="few">За сутки можно оставить не больше %d отзывов.</item>
+        <item quantity="many">За сутки можно оставить не больше %d отзывов.</item>
+        <item quantity="other">За сутки можно оставить не больше %d отзыва.</item>
+    </plurals>
+
+    <plurals name="teacher_review_edits_left">
+        <item quantity="one">Можно изменить ещё %d раз за сутки</item>
+        <item quantity="few">Можно изменить ещё %d раза за сутки</item>
+        <item quantity="many">Можно изменить ещё %d раз за сутки</item>
+        <item quantity="other">Можно изменить ещё %d раза за сутки</item>
+    </plurals>
+
+    <plurals name="teacher_review_delete_body">
+        <item quantity="one">Вместе с ним удалятся комментарии. Новый отзыв об этом преподавателе можно будет оставить через %d час.</item>
+        <item quantity="few">Вместе с ним удалятся комментарии. Новый отзыв об этом преподавателе можно будет оставить через %d часа.</item>
+        <item quantity="many">Вместе с ним удалятся комментарии. Новый отзыв об этом преподавателе можно будет оставить через %d часов.</item>
+        <item quantity="other">Вместе с ним удалятся комментарии. Новый отзыв об этом преподавателе можно будет оставить через %d часа.</item>
+    </plurals>
+
+    <plurals name="wait_seconds">
+        <item quantity="one">через %d секунду</item>
+        <item quantity="few">через %d секунды</item>
+        <item quantity="many">через %d секунд</item>
+        <item quantity="other">через %d секунды</item>
+    </plurals>
+    <plurals name="wait_minutes">
+        <item quantity="one">через %d минуту</item>
+        <item quantity="few">через %d минуты</item>
+        <item quantity="many">через %d минут</item>
+        <item quantity="other">через %d минуты</item>
+    </plurals>
+
+    <plurals name="pairs">
+        <item quantity="one">%d пара</item>
+        <item quantity="few">%d пары</item>
+        <item quantity="many">%d пар</item>
+        <item quantity="other">%d пары</item>
+    </plurals>
+
+    <plurals name="groups">
+        <item quantity="one">%d группа</item>
+        <item quantity="few">%d группы</item>
+        <item quantity="many">%d групп</item>
+        <item quantity="other">%d группы</item>
+    </plurals>
+
+    <plurals name="absences">
+        <item quantity="one">%d пропуск</item>
+        <item quantity="few">%d пропуска</item>
+        <item quantity="many">%d пропусков</item>
+        <item quantity="other">%d пропуска</item>
+    </plurals>
+
+    <plurals name="widget_lessons_more">
+        <item quantity="one">Ещё %d пара</item>
+        <item quantity="few">Ещё %d пары</item>
+        <item quantity="many">Ещё %d пар</item>
+        <item quantity="other">Ещё %d пары</item>
+    </plurals>
+
+    <plurals name="widget_lessons_ended">
+        <item quantity="one">Прошла %d пара</item>
+        <item quantity="few">Прошли %d пары</item>
+        <item quantity="many">Прошло %d пар</item>
+        <item quantity="other">Прошли %d пары</item>
+    </plurals>
+
+    <plurals name="settings_widgets_count">
+        <item quantity="one">%d на рабочем столе</item>
+        <item quantity="few">%d на рабочем столе</item>
+        <item quantity="many">%d на рабочем столе</item>
+        <item quantity="other">%d на рабочем столе</item>
+    </plurals>
+
+    <plurals name="presence_minutes_ago">
+        <item quantity="one">%d минуту назад</item>
+        <item quantity="few">%d минуты назад</item>
+        <item quantity="many">%d минут назад</item>
+        <item quantity="other">%d минуты назад</item>
+    </plurals>
+    <plurals name="wall_comments">
+        <item quantity="one">%d комментарий</item>
+        <item quantity="few">%d комментария</item>
+        <item quantity="many">%d комментариев</item>
+        <item quantity="other">%d комментария</item>
+    </plurals>
+
+    <plurals name="profile_followers">
+        <item quantity="one">%1$s подписчик</item>
+        <item quantity="few">%1$s подписчика</item>
+        <item quantity="many">%1$s подписчиков</item>
+        <item quantity="other">%1$s подписчика</item>
+    </plurals>
+
+    <plurals name="feed_replies_more">
+        <item quantity="one">Ещё %d ответ</item>
+        <item quantity="few">Ещё %d ответа</item>
+        <item quantity="many">Ещё %d ответов</item>
+        <item quantity="other">Ещё %d ответа</item>
+    </plurals>
+    <plurals name="feed_show_more_replies">
+        <item quantity="one">Показать ещё %d ответ</item>
+        <item quantity="few">Показать ещё %d ответа</item>
+        <item quantity="many">Показать ещё %d ответов</item>
+        <item quantity="other">Показать ещё %d ответа</item>
+    </plurals>
+    <plurals name="feed_views_count">
+        <item quantity="one">%1$s просмотр</item>
+        <item quantity="few">%1$s просмотра</item>
+        <item quantity="many">%1$s просмотров</item>
+        <item quantity="other">%1$s просмотра</item>
+    </plurals>
+    <plurals name="feed_replies_count">
+        <item quantity="one">%d ответ</item>
+        <item quantity="few">%d ответа</item>
+        <item quantity="many">%d ответов</item>
+        <item quantity="other">%d ответа</item>
+    </plurals>
+    <plurals name="feed_relative_minutes">
+        <item quantity="one">%d мин</item>
+        <item quantity="few">%d мин</item>
+        <item quantity="many">%d мин</item>
+        <item quantity="other">%d мин</item>
+    </plurals>
+    <plurals name="feed_relative_hours">
+        <item quantity="one">%d ч</item>
+        <item quantity="few">%d ч</item>
+        <item quantity="many">%d ч</item>
+        <item quantity="other">%d ч</item>
+    </plurals>
+    <plurals name="feed_relative_days">
+        <item quantity="one">%d дн</item>
+        <item quantity="few">%d дн</item>
+        <item quantity="many">%d дн</item>
+        <item quantity="other">%d дн</item>
+    </plurals>
+    <plurals name="feed_poll_hours">
+        <item quantity="one">Остался %d час</item>
+        <item quantity="few">Осталось %d часа</item>
+        <item quantity="many">Осталось %d часов</item>
+        <item quantity="other">Осталось %d часа</item>
+    </plurals>
+    <plurals name="feed_poll_days">
+        <item quantity="one">Остался %d день</item>
+        <item quantity="few">Осталось %d дня</item>
+        <item quantity="many">Осталось %d дней</item>
+        <item quantity="other">Осталось %d дня</item>
+    </plurals>
+    <plurals name="feed_votes">
+        <item quantity="one">%d голос</item>
+        <item quantity="few">%d голоса</item>
+        <item quantity="many">%d голосов</item>
+        <item quantity="other">%d голоса</item>
+    </plurals>
+    <plurals name="group_members_count">
+        <item quantity="one">%d участник</item>
+        <item quantity="few">%d участника</item>
+        <item quantity="many">%d участников</item>
+        <item quantity="other">%d участника</item>
+    </plurals>
+
+    <plurals name="group_board_files">
+        <item quantity="one">%d файл</item>
+        <item quantity="few">%d файла</item>
+        <item quantity="many">%d файлов</item>
+        <item quantity="other">%d файла</item>
+    </plurals>
+    <plurals name="group_board_audience">
+        <item quantity="one">Увидит %d одногруппник</item>
+        <item quantity="few">Увидят %d одногруппника</item>
+        <item quantity="many">Увидят %d одногруппников</item>
+        <item quantity="other">Увидят %d одногруппника</item>
+    </plurals>
+    <plurals name="group_board_members">
+        <item quantity="one">%d человек в приложении, считая вас</item>
+        <item quantity="few">%d человека в приложении, считая вас</item>
+        <item quantity="many">%d человек в приложении, считая вас</item>
+        <item quantity="other">%d человека в приложении, считая вас</item>
+    </plurals>
+    <plurals name="group_board_read_progress">
+        <item quantity="one">Прочитали %1$d из %2$d адресата</item>
+        <item quantity="few">Прочитали %1$d из %2$d адресатов</item>
+        <item quantity="many">Прочитали %1$d из %2$d адресатов</item>
+        <item quantity="other">Прочитали %1$d из %2$d адресата</item>
+    </plurals>
+    <plurals name="group_board_assistants_about">
+        <item quantity="one">Помощники публикуют объявления и задания и решают, что делать с предложениями одногруппников. Назначить можно не больше %d человека.</item>
+        <item quantity="few">Помощники публикуют объявления и задания и решают, что делать с предложениями одногруппников. Назначить можно не больше %d человек.</item>
+        <item quantity="many">Помощники публикуют объявления и задания и решают, что делать с предложениями одногруппников. Назначить можно не больше %d человек.</item>
+        <item quantity="other">Помощники публикуют объявления и задания и решают, что делать с предложениями одногруппников. Назначить можно не больше %d человека.</item>
+    </plurals>
+    <plurals name="menu_group_board_unread">
+        <item quantity="one">%d новое объявление</item>
+        <item quantity="few">%d новых объявления</item>
+        <item quantity="many">%d новых объявлений</item>
+        <item quantity="other">%d новых объявления</item>
+    </plurals>
+    <plurals name="menu_group_board_proposals">
+        <item quantity="one">%d предложение ждёт решения</item>
+        <item quantity="few">%d предложения ждут решения</item>
+        <item quantity="many">%d предложений ждут решения</item>
+        <item quantity="other">%d предложения ждут решения</item>
+    </plurals>
+    <plurals name="notification_feed_bell_unread">
+        <item quantity="one">%d непрочитанное</item>
+        <item quantity="few">%d непрочитанных</item>
+        <item quantity="many">%d непрочитанных</item>
+        <item quantity="other">%d непрочитанного</item>
+    </plurals>
+    <plurals name="notification_feed_chat_unread_spoken">
+        <item quantity="one">%d новое сообщение</item>
+        <item quantity="few">%d новых сообщения</item>
+        <item quantity="many">%d новых сообщений</item>
+        <item quantity="other">%d нового сообщения</item>
+    </plurals>
+    <plurals name="notification_feed_filter_unread_spoken">
+        <item quantity="one">%d непрочитанное</item>
+        <item quantity="few">%d непрочитанных</item>
+        <item quantity="many">%d непрочитанных</item>
+        <item quantity="other">%d непрочитанного</item>
+    </plurals>
+    <plurals name="friends_banner_requests">
+        <item quantity="one">%1$s заявка в друзья</item>
+        <item quantity="few">%1$s заявки в друзья</item>
+        <item quantity="many">%1$s заявок в друзья</item>
+        <item quantity="other">%1$s заявки в друзья</item>
+    </plurals>
+    <plurals name="card_friends_word">
+        <item quantity="one">друг</item>
+        <item quantity="few">друга</item>
+        <item quantity="many">друзей</item>
+        <item quantity="other">друга</item>
+    </plurals>
+    <plurals name="card_friends_spoken">
+        <item quantity="one">%1$s друг</item>
+        <item quantity="few">%1$s друга</item>
+        <item quantity="many">%1$s друзей</item>
+        <item quantity="other">%1$s друга</item>
+    </plurals>
+    <plurals name="friends_mutual">
+        <item quantity="one">%d общий друг</item>
+        <item quantity="few">%d общих друга</item>
+        <item quantity="many">%d общих друзей</item>
+        <item quantity="other">%d общего друга</item>
+    </plurals>
+    <plurals name="friends_hours_ago">
+        <item quantity="one">%d час назад</item>
+        <item quantity="few">%d часа назад</item>
+        <item quantity="many">%d часов назад</item>
+        <item quantity="other">%d часа назад</item>
+    </plurals>
+    <plurals name="friends_days_ago">
+        <item quantity="one">%d день назад</item>
+        <item quantity="few">%d дня назад</item>
+        <item quantity="many">%d дней назад</item>
+        <item quantity="other">%d дня назад</item>
+    </plurals>
+</resources>

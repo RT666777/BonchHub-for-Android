@@ -1,0 +1,93 @@
+[
+  {
+    "day": 1,
+    "day_name": 0,
+    "date": "2026-09-07",
+    "pairs": [
+      {
+        "pair_number": "2",
+        "time_start": "10:45",
+        "time_end": "12:20",
+        "subject": "Высшая математика",
+        "teacher": "Алексеев А.Б.",
+        "room": "501/1",
+        "type": "Лекция",
+        "group_id": 55210,
+        "group_name": "ИКПИ-15"
+      },
+      {
+        "pair_number": "2",
+        "time_start": "10:45",
+        "time_end": "12:20",
+        "subject": "ВЫСШАЯ  МАТЕМАТИКА",
+        "teacher": "Алексеев А.Б.",
+        "room": "501/1",
+        "type": "Лекция",
+        "group_id": 55212,
+        "group_name": "ИКПИ-2"
+      },
+      {
+        "pair_number": "2",
+        "time_start": "10:45",
+        "time_end": "12:20",
+        "subject": "Высшая математика",
+        "teacher": "Алексеев А.Б.",
+        "room": "501/1",
+        "type": "Лекция",
+        "group_id": 55210,
+        "group_name": "ИКПИ-15"
+      },
+      {
+        "pair_number": "3",
+        "time_start": "13:00",
+        "time_end": "14:35",
+        "subject": "Высшая математика",
+        "teacher": "Алексеев А.Б.",
+        "room": "503/1",
+        "type": "Практические занятия",
+        "group_id": 55211,
+        "group_name": null
+      },
+      {
+        "pair_number": "4",
+        "time_start": "14:45",
+        "time_end": "16:20",
+        "subject": "Дискретная математика",
+        "teacher": "Алексеев А.Б.",
+        "room": "308/2",
+        "type": "Лабораторная работа",
+        "group_id": 55210,
+        "group_name": "ИКПИ-15"
+      },
+      {
+        "pair_number": "4",
+        "time_start": "14:45",
+        "time_end": "16:20",
+        "subject": "Дискретная математика",
+        "teacher": "Алексеев А.Б.",
+        "room": "310/2",
+        "type": "Лабораторная работа",
+        "group_id": 55212,
+        "group_name": "ИКПИ-2"
+      }
+    ]
+  },
+  {
+    "day": 3,
+    "day_name": 2,
+    "date": "2026-09-09",
+    "pairs": [
+      {
+        "pair_number": "",
+        "time_start": "",
+        "time_end": "",
+        "subject": "Консультация перед экзаменом",
+        "teacher": "Алексеев А.Б.",
+        "room": "501/1",
+        "type": "Консультация",
+        "group_id": 55210,
+        "group_name": "ИКПИ-15"
+      }
+    ]
+  }
+]

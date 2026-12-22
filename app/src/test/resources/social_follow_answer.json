@@ -1,0 +1,12 @@
+{
+  "userId": "u2",
+  "relation": {
+    "status": "friends",
+    "following": true,
+    "followedBy": true,
+    "isFriend": true,
+    "hasIncomingRequest": false,
+    "requestDismissed": false
+  },
+  "changed": true
+}

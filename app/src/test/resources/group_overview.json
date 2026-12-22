@@ -1,0 +1,13 @@
+{
+  "group": {"id": 55021, "name": "ИКПИ-31"},
+  "role": "starosta",
+  "subgroup": 2,
+  "staff": [
+    {"userId": "u-starosta", "name": "Мария Иванова", "role": "starosta", "source": "admin"},
+    {"userId": "u-assistant", "name": "Вера Смирнова", "role": "assistant", "source": "starosta"}
+  ],
+  "memberCount": 25,
+  "canPublish": true,
+  "canManageAssistants": true,
+  "maxAssistants": 2
+}

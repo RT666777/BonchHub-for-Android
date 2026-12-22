@@ -1,0 +1,9 @@
+{
+  "profiles": [
+    {
+      "id": "u-egor", "firstName": "Егор", "age": 23, "modes": ["friendship"],
+      "photos": [{"id": "70", "url": "https://api.example/dating/photos/70/preview", "fullUrl": "https://api.example/dating/photos/70/full", "width": 1200, "height": 1500, "placeholder": null}],
+      "about": "", "answers": [], "interestIds": [], "academic": null, "isVerifiedStudent": false
+    }
+  ]
+}

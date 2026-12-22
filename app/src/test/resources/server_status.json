@@ -1,0 +1,16 @@
+{
+  "api_server": {
+    "status": "online",
+    "message": "API работает в штатном режиме."
+  },
+  "sut.ru": {
+    "status": "degraded",
+    "status_code": 502
+  },
+  "lk.sut.ru": {
+    "status": "timeout",
+    "status_code": null,
+    "message": "Таймаут при авторизации в ЛК."
+  },
+  "cached_at": "2026-08-15T09:12:44.318921+00:00"
+}

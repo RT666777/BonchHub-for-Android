@@ -1,0 +1,150 @@
+{
+ "query": "ghjabkm",
+ "correction": {
+  "text": "профиль",
+  "kind": "layout"
+ },
+ "topHit": {
+  "id": "catalog:section.profile",
+  "kind": "section",
+  "title": "Профиль",
+  "titleHighlights": [
+   [
+    0,
+    7
+   ]
+  ],
+  "subtitle": null,
+  "path": [],
+  "icon": "person.crop.circle.fill",
+  "color": "gray",
+  "link": "bonchhub://profile",
+  "action": null,
+  "locked": null
+ },
+ "sections": [
+  {
+   "id": "settings",
+   "title": "Настройки и разделы",
+   "items": [
+    {
+     "id": "catalog:setting.privacy.public_profile",
+     "kind": "setting",
+     "title": "Публичный профиль",
+     "titleHighlights": [
+      [
+       10,
+       17
+      ]
+     ],
+     "subtitle": "Профиль › Приватность",
+     "path": [
+      "Профиль",
+      "Приватность"
+     ],
+     "icon": "lock.fill",
+     "color": "gray",
+     "link": "bonchhub://profile/privacy?highlight=public-profile",
+     "action": null,
+     "locked": null,
+     "anchor": "public-profile"
+    },
+    {
+     "id": "catalog:section.username",
+     "kind": "section",
+     "title": "Имя пользователя",
+     "titleHighlights": [],
+     "subtitle": "Профиль",
+     "path": [
+      "Профиль"
+     ],
+     "icon": "at",
+     "color": "blue",
+     "link": "bonchhub://profile/username",
+     "action": null,
+     "locked": null
+    },
+    {
+     "id": "catalog:section.academic_info",
+     "kind": "section",
+     "title": "Учебные сведения",
+     "titleHighlights": [],
+     "subtitle": "Профиль › Приватность",
+     "path": [
+      "Профиль",
+      "Приватность"
+     ],
+     "icon": "graduationcap.fill",
+     "color": "blue",
+     "link": "bonchhub://profile/academic-info",
+     "action": null,
+     "locked": null
+    },
+    {
+     "id": "catalog:setting.account.delete",
+     "kind": "setting",
+     "title": "Удалить аккаунт",
+     "titleHighlights": [],
+     "subtitle": "Профиль › Настройки аккаунта",
+     "path": [
+      "Профиль",
+      "Настройки аккаунта"
+     ],
+     "icon": "trash.fill",
+     "color": "red",
+     "link": "bonchhub://profile?highlight=account-delete",
+     "action": null,
+     "locked": null,
+     "anchor": "account-delete"
+    }
+   ],
+   "total": 4,
+   "hasMore": false
+  },
+  {
+   "id": "actions",
+   "title": "Действия",
+   "items": [
+    {
+     "id": "catalog:action.edit_profile",
+     "kind": "action",
+     "title": "Изменить профиль",
+     "titleHighlights": [
+      [
+       9,
+       16
+      ]
+     ],
+     "subtitle": "Профиль",
+     "path": [
+      "Профиль"
+     ],
+     "icon": "pencil",
+     "color": "blue",
+     "link": "bonchhub://profile",
+     "action": "profile.edit",
+     "locked": null
+    },
+    {
+     "id": "catalog:action.username_qr",
+     "kind": "action",
+     "title": "Мой QR-код",
+     "titleHighlights": [],
+     "subtitle": "Профиль › Имя пользователя",
+     "path": [
+      "Профиль",
+      "Имя пользователя"
+     ],
+     "icon": "qrcode",
+     "color": "blue",
+     "link": "bonchhub://profile/username",
+     "action": "profile.qr",
+     "locked": null
+    }
+   ],
+   "total": 2,
+   "hasMore": false
+  }
+ ],
+ "partial": []
+}

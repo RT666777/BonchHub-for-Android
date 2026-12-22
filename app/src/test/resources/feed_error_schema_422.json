@@ -1,0 +1,12 @@
+{
+  "detail": [
+    {
+      "loc": [
+        "query",
+        "limit"
+      ],
+      "msg": "ensure this value is less than or equal to 50",
+      "type": "value_error.number.not_le"
+    }
+  ]
+}

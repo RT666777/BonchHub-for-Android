@@ -1,0 +1,21 @@
+{
+  "postId": 118,
+  "poll": {
+    "options": [
+      {
+        "id": 31,
+        "title": "Иду",
+        "votes": 5
+      },
+      {
+        "id": 32,
+        "title": "Не иду",
+        "votes": 1
+      }
+    ],
+    "totalVotes": 6,
+    "myVote": 31,
+    "closesAt": "2026-10-28T10:15:00",
+    "isClosed": false
+  }
+}

@@ -1,0 +1,28 @@
+# Build output
+build/
+.gradle/
+.kotlin/
+.cxx/
+.externalNativeBuild/
+captures/
+
+# IDE
+.idea/
+*.iml
+
+# Personal configuration and keys
+local.properties
+*.jks
+*.keystore
+*.p12
+google-services.json
+.env
+
+# Python
+__pycache__/
+
+.DS_Store
+
+# Personal agent settings
+.claude/settings.local.json
+CLAUDE.local.md

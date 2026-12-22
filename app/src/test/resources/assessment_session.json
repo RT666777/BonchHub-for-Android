@@ -1,0 +1,4 @@
+[
+  {"date": "12.09.2026", "day_of_week": "Суббота", "pair_number": "", "time_start": "", "time_end": "", "subject": "Теория электрических цепей", "teacher": "Заречный О.Л.", "room": "501; 22; к.1", "type": "Консультация"},
+  {"date": "10.09.2026", "day_of_week": "Четверг", "pair_number": "2", "time_start": "10.45", "time_end": "12.20", "subject": "Электроника", "teacher": "Хвойнов С.Д.", "room": "448; д. 22; к. 1", "type": "Зачет"}
+]

@@ -1,0 +1,14 @@
+{"tasks":[
+ {"id":7,"clientId":"c-7","title":"Задачи 4–9","notes":null,"dueKind":"lesson","dueDate":null,
+  "dueAt":"2026-10-21T10:00:00Z",
+  "lesson":{"groupId":55021,"groupName":"ИКПИ-31","date":"2026-10-21","pairNumber":"3","subject":"Математический анализ",
+            "type":"Практические занятия","timeStart":"13:00","timeEnd":"14:35","room":"501","teacher":null,
+            "state":"moved","movedFrom":{"date":"2026-10-19","pairNumber":"2","timeStart":"10:45"}},
+  "reminder":"hour_before","reminderAt":null,"carryOver":true,"isCompleted":false,"completedAt":null,
+  "createdAt":"2026-10-17T09:00:00Z","updatedAt":"2026-10-17T09:00:00Z","version":3,"seq":12,"deleted":false},
+ {"id":8,"clientId":"c-8","deleted":true,"version":2,"seq":13},
+ {"id":9,"clientId":"c-9","title":"Из будущего","dueKind":"someday","version":1,"seq":14},
+ {"id":10,"clientId":"c-10","title":"Реферат","notes":"Шрифт 14","dueKind":"date","dueDate":"2026-10-22","dueAt":null,"lesson":null,
+  "reminder":"custom","reminderAt":"2026-10-21T15:30:00Z","isCompleted":true,"completedAt":"2026-10-18T08:00:00.123456Z",
+  "createdAt":"2026-10-16T09:00:00Z","updatedAt":"2026-10-18T08:00:00Z","version":4,"seq":15,"deleted":false}
+],"cursor":15,"full":false}

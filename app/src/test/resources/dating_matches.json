@@ -1,0 +1,18 @@
+{
+  "matches": [
+    {
+      "id": "12",
+      "profile": {
+        "id": "u-boris", "firstName": "Борис", "age": 21, "modes": ["friendship"],
+        "photos": [{"id": "31", "url": "https://api.example/dating/photos/31/preview", "fullUrl": "https://api.example/dating/photos/31/full", "width": 1200, "height": 1500, "placeholder": null}],
+        "about": "", "answers": [], "interestIds": [], "academic": null, "isVerifiedStudent": true
+      },
+      "target": {"kind": "photo", "id": "17"},
+      "startedByMe": false,
+      "comment": null,
+      "mode": "friendship",
+      "peerUserId": "u-boris",
+      "createdAt": "2026-11-15T10:20:30Z"
+    }
+  ]
+}

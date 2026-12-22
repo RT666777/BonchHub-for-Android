@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="widget_preview_surface_container">#FFECEDFB</color>
+    <color name="widget_preview_on_surface">#FF181B25</color>
+    <color name="widget_preview_on_surface_variant">#FF434654</color>
+    <color name="widget_preview_outline_variant">#FFC3C6D6</color>
+    <color name="widget_preview_lecture">#FF0856CF</color>
+    <color name="widget_preview_practice">#FF006E2E</color>
+    <color name="widget_preview_lab">#FFBA1919</color>
+    <color name="widget_preview_lecture_highlight">#FFC7D3F0</color>
+</resources>

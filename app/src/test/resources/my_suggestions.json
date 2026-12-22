@@ -1,0 +1,52 @@
+[
+  {
+    "id": 42,
+    "text": "Хочу видеть на виджете следующую пару, а не только первую за день.",
+    "images": [
+      "media/suggest_improvments/7c1f0a93b2e64d18.jpg"
+    ],
+    "videos": [
+      {
+        "type": "video",
+        "id": 305,
+        "width": 886,
+        "height": 1920,
+        "durationMs": 14200,
+        "hasAudio": false,
+        "sizeBytes": 4194304,
+        "placeholder": null,
+        "posterUrl": "https://api.example/suggestions/videos/305/poster",
+        "thumbnailUrl": "https://api.example/suggestions/videos/305/thumbnail"
+      }
+    ],
+    "status": "rejected",
+    "created_at": "2026-03-02 09:14:51",
+    "updated_at": "2026-03-06 18:20:03",
+    "events": [
+      {
+        "status": "new",
+        "comment": null,
+        "created_at": "2026-03-02 09:14:51"
+      },
+      {
+        "status": "accepted",
+        "comment": "Идея понятная, посмотрим что можно сделать.",
+        "created_at": "2026-03-04 11:02:40"
+      },
+      {
+        "status": "rejected",
+        "comment": "Виджет не может обновляться так часто — система не даёт.",
+        "created_at": "2026-03-06 18:20:03"
+      }
+    ]
+  },
+  {
+    "id": 37,
+    "text": "Добавьте тёмную тему для карты корпуса.",
+    "images": [],
+    "status": "escalated",
+    "created_at": "2026-02-11 20:03:00",
+    "updated_at": "2026-02-11 20:03:00",
+    "events": []
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "items": [
+    {
+      "userId": "3f8c1d0a9b2e4c7581a6d3f0e5b74c29",
+      "firstName": "Аркадий",
+      "lastName": "Белов",
+      "description": "Пишу конспекты по сетям, обращайтесь",
+      "status": "на паре",
+      "username": "arkadiy_b",
+      "emoji_id": "🎧",
+      "email": null,
+      "avatar_url": "https://api.example.test/get_media?file_path=media/avatars/3f8c1d0a9b2e4c75.jpg",
+      "roles": [],
+      "academic": {
+        "course": "3",
+        "group": "ИКПИ-21",
+        "faculty": null
+      }
+    },
+    {
+      "userId": "c41b7e5d6a08492fb3d1c8e07a5f6b2d",
+      "firstName": "Марина",
+      "lastName": "",
+      "description": null,
+      "status": null,
+      "emoji_id": "9d2f4b6ac81e05374fb92c6d8e1a03f57b4c9d20e63a8f157c04b9e2d6a3f810.png",
+      "email": null,
+      "avatar_url": null,
+      "roles": [
+        {
+          "id": "moderator",
+          "name": "Модератор",
+          "emoji": "9d2f4b6ac81e05374fb92c6d8e1a03f57b4c9d20e63a8f157c04b9e2d6a3f810.png",
+          "params": null
+        },
+        {
+          "id": "beta_tester",
+          "name": "beta_tester",
+          "emoji": null,
+          "params": null
+        }
+      ]
+    },
+    {
+      "userId": "0e7a2c94f1b8436da5c20e91b7d4a86f",
+      "firstName": "",
+      "lastName": "",
+      "description": null,
+      "status": "тестирую",
+      "emoji_id": null,
+      "email": null,
+      "avatar_url": null,
+      "roles": []
+    }
+  ],
+  "page": 1,
+  "page_size": 20,
+  "total": 41,
+  "has_more": true
+}

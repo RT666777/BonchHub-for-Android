@@ -1,0 +1,34 @@
+{
+  "post": {
+    "id": 204,
+    "author": {"userId": "u7", "name": "Аня Петрова", "username": "anya", "avatarUrl": null, "group": "ИКТ-21", "isOfficial": false, "profileVisible": true},
+    "body": "С экскурсии",
+    "createdAt": "2026-11-02T14:00:00",
+    "editedAt": null,
+    "editableUntil": "2026-11-03T14:00:00",
+    "clientPostId": "c-204",
+    "audience": "everyone",
+    "replyPolicy": "everyone",
+    "photos": [
+      {"id": 7, "url": "https://api.example/get_media?file_path=media/feed_photos/a1.webp", "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/a2.webp", "width": 1200, "height": 900, "placeholder": null}
+    ],
+    "media": [
+      {"type": "video", "id": 7, "width": 1080, "height": 1920, "durationMs": 41600, "hasAudio": false, "sizeBytes": 31457280,
+       "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA==",
+       "posterUrl": "https://api.example/get_media?file_path=media/videos/7/poster.jpg",
+       "thumbnailUrl": "https://api.example/get_media?file_path=media/videos/7/thumb.jpg",
+       "url": "https://api.example/media/videos/7/stream?e=1762300800&s=ab12"},
+      {"type": "photo", "id": 7, "url": "https://api.example/get_media?file_path=media/feed_photos/a1.webp", "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/a2.webp", "width": 1200, "height": 900, "placeholder": null},
+      {"type": "sticker", "id": 3, "url": "https://api.example/s"},
+      {"type": "video", "id": 9, "width": 1280, "height": 720, "durationMs": 5000, "hasAudio": true, "posterUrl": null, "thumbnailUrl": null, "url": "https://api.example/media/videos/9/stream?e=1&s=c"},
+      {"type": "video", "id": 10, "width": 1280, "height": 720, "posterUrl": "https://api.example/get_media?file_path=media/videos/10/poster.jpg", "thumbnailUrl": null}
+    ],
+    "reactions": [],
+    "myReaction": null,
+    "reactionsVersion": 0,
+    "replyCount": 0,
+    "views": 3,
+    "isSeen": false,
+    "capabilities": {"isMine": false}
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": 128305,
+      "kind": "schedule_change",
+      "title": "Изменения в расписании",
+      "body": "Нажмите, чтобы узнать подробности",
+      "link": "bonchhub://schedule/changes",
+      "group_key": "schedule_change:ИКПИ-31",
+      "occurrences": 1,
+      "created_at": "2026-11-23T13:42:07+03:00",
+      "read_at": null
+    },
+    {
+      "id": 128289,
+      "kind": "lk_zachetka",
+      "title": "  Появились новые оценки ",
+      "body": "В зачётке добавлены 2 оценки",
+      "link": "bonchhub://menu/zachetka",
+      "group_key": "lk_zachetka",
+      "occurrences": 3,
+      "created_at": "2026-11-23T13:36:34+03:00",
+      "read_at": null
+    },
+    {
+      "id": 127990,
+      "kind": "wall_comment",
+      "title": "Новый комментарий",
+      "body": "",
+      "link": "bonchhub://wall/post/512",
+      "group_key": "wall_comment:512",
+      "occurrences": 1,
+      "created_at": "2026-11-22T21:05:00+03:00",
+      "read_at": "2026-11-22T21:30:12+03:00"
+    },
+    {
+      "id": 127500,
+      "kind": "something_newer_than_this_build",
+      "title": "Неизвестное событие",
+      "body": "Сервер знает виды, о которых сборка ещё не слышала",
+      "link": "bonchhub://menu/wifi",
+      "group_key": null,
+      "occurrences": 1,
+      "created_at": "2026-11-20T09:00:00+03:00",
+      "read_at": "2026-11-20T10:00:00+03:00"
+    },
+    {
+      "id": 127499,
+      "kind": "award",
+      "title": "Сломанная дата",
+      "body": "",
+      "link": null,
+      "group_key": null,
+      "occurrences": 1,
+      "created_at": "позавчера",
+      "read_at": null
+    }
+  ],
+  "has_more": true,
+  "unread_count": 7
+}

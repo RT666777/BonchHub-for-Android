@@ -1,0 +1,1563 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Bonch Hub</string>
+
+    <string name="sheet_drag_handle">Потяните, чтобы закрыть</string>
+
+    <string name="action_retry">Повторить</string>
+    <string name="action_close">Закрыть</string>
+    <string name="photo_position">%1$d из %2$d</string>
+    <string name="action_back">Назад</string>
+    <string name="action_cancel">Отмена</string>
+    <string name="action_save">Готово</string>
+    <string name="picker_hours">Часы</string>
+    <string name="picker_minutes">Минуты</string>
+    <string name="action_next">Далее</string>
+    <string name="label_coming_soon">Скоро</string>
+    <string name="state_error_network_title">Нет соединения</string>
+    <string name="state_error_network_body">Проверьте интернет и попробуйте ещё раз</string>
+    <string name="state_error_unknown_title">Не удалось загрузить</string>
+    <string name="state_error_unknown_body">Что-то пошло не так на нашей стороне</string>
+    <string name="state_error_unauthorized_title">Нужно войти заново</string>
+    <string name="state_error_unauthorized_body">Сессия истекла. Войдите через личный кабинет, чтобы открыть раздел</string>
+    <string name="state_stale_banner">Показаны сохранённые данные — обновить не удалось</string>
+    <string name="state_save_failed_network">Нет соединения — настройка не сохранена</string>
+    <string name="state_save_failed_unknown">Не удалось сохранить настройку</string>
+
+    <string name="nav_schedule">Расписание</string>
+    <string name="nav_menu">Меню</string>
+    <string name="nav_messages">Сообщения</string>
+    <string name="nav_profile">Профиль</string>
+    <string name="nav_tab_move_left">Переместить влево</string>
+    <string name="nav_tab_move_right">Переместить вправо</string>
+    <string name="nav_tab_move_up">Переместить выше</string>
+    <string name="nav_tab_move_down">Переместить ниже</string>
+
+    <string name="schedule_choose_group">Выберите группу</string>
+    <string name="schedule_change_group">Сменить группу</string>
+    <string name="schedule_previous_week">Предыдущая неделя</string>
+    <string name="schedule_next_week">Следующая неделя</string>
+    <string name="schedule_pick_week">Выбрать неделю</string>
+    <string name="schedule_today">Сегодня</string>
+    <string name="schedule_no_group_title">Группа не выбрана</string>
+    <string name="schedule_no_group_body">Выберите свою группу, чтобы увидеть расписание занятий</string>
+    <string name="schedule_retry">Повторить</string>
+    <string name="schedule_error_network">Нет соединения с сервером</string>
+    <string name="schedule_error_unknown">Не удалось загрузить расписание</string>
+
+    <string-array name="schedule_empty_day">
+        <item>В понедельник пар нет</item>
+        <item>Во вторник пар нет</item>
+        <item>В среду пар нет</item>
+        <item>В четверг пар нет</item>
+        <item>В пятницу пар нет</item>
+        <item>В субботу пар нет</item>
+    </string-array>
+    <string name="schedule_empty_day_hint">Можно выдохнуть</string>
+    <string name="schedule_day_free">пар нет</string>
+
+    <string name="lesson_next">Следующая пара</string>
+    <string name="lesson_time_unknown">Время не указано</string>
+    <string name="lesson_room">Аудитория</string>
+    <string name="lesson_room_unknown">Аудитория не указана</string>
+    <string name="lesson_teacher">Преподаватель</string>
+    <string name="lesson_teachers">Преподаватели</string>
+    <string name="lesson_teacher_unknown">Преподаватель не указан</string>
+    <string name="lesson_pair_number">Пара №%1$s</string>
+
+    <string name="lesson_missing_title">Занятия больше нет</string>
+    <string name="lesson_missing_body">Университет убрал эту пару из расписания.</string>
+    <string name="lesson_running_now">Идёт сейчас</string>
+    <string name="lesson_ended">Завершилась</string>
+    <plurals name="group_files_links">
+        <item quantity="one">%d ссылка</item>
+        <item quantity="few">%d ссылки</item>
+        <item quantity="many">%d ссылок</item>
+        <item quantity="other">%d ссылки</item>
+    </plurals>
+    <plurals name="group_files_count">
+        <item quantity="one">%d файл</item>
+        <item quantity="few">%d файла</item>
+        <item quantity="many">%d файлов</item>
+        <item quantity="other">%d файла</item>
+    </plurals>
+    <plurals name="group_files_count_of">
+        <item quantity="one">%1$d из %2$d файла</item>
+        <item quantity="few">%1$d из %2$d файлов</item>
+        <item quantity="many">%1$d из %2$d файлов</item>
+        <item quantity="other">%1$d из %2$d файла</item>
+    </plurals>
+    <plurals name="group_files_save_count">
+        <item quantity="one">Скачать %d файл</item>
+        <item quantity="few">Скачать %d файла</item>
+        <item quantity="many">Скачать %d файлов</item>
+        <item quantity="other">Скачать %d файла</item>
+    </plurals>
+    <plurals name="group_files_selected_already_saved">
+        <item quantity="one">%d уже на телефоне — его не скачаем ещё раз</item>
+        <item quantity="few">%d уже на телефоне — их не скачаем ещё раз</item>
+        <item quantity="many">%d уже на телефоне — их не скачаем ещё раз</item>
+        <item quantity="other">%d уже на телефоне — их не скачаем ещё раз</item>
+    </plurals>
+    <plurals name="group_files_saved_many">
+        <item quantity="one">Сохранён %1$d файл в «%2$s»</item>
+        <item quantity="few">Сохранено %1$d файла в «%2$s»</item>
+        <item quantity="many">Сохранено %1$d файлов в «%2$s»</item>
+        <item quantity="other">Сохранено %1$d файла в «%2$s»</item>
+    </plurals>
+    <plurals name="group_files_saved_needs_browser">
+        <item quantity="one">%d кабинет отдаёт только через браузер.</item>
+        <item quantity="few">%d кабинет отдаёт только через браузер.</item>
+        <item quantity="many">%d кабинет отдаёт только через браузер.</item>
+        <item quantity="other">%d кабинет отдаёт только через браузер.</item>
+    </plurals>
+    <plurals name="group_files_saved_failed">
+        <item quantity="one">%d не скачался — проверьте подключение.</item>
+        <item quantity="few">%d не скачались — проверьте подключение.</item>
+        <item quantity="many">%d не скачались — проверьте подключение.</item>
+        <item quantity="other">%d не скачались — проверьте подключение.</item>
+    </plurals>
+    <plurals name="lesson_starts_in_minutes">
+        <item quantity="one">через %1$d минуту</item>
+        <item quantity="few">через %1$d минуты</item>
+        <item quantity="many">через %1$d минут</item>
+        <item quantity="other">через %1$d минуты</item>
+    </plurals>
+
+    <string name="lesson_attendance_header">Посещаемость</string>
+    <string name="lesson_attendance_mark">Отметиться</string>
+    <string name="lesson_attendance_open_footer">Отметка уйдёт в личный кабинет СПбГУТ.</string>
+    <string name="lesson_attendance_manual">Вы отметились</string>
+    <string name="lesson_attendance_automatic">Автоотметка</string>
+    <string name="lesson_attendance_at">в %1$s</string>
+    <string name="lesson_attendance_marked">Отметка отправлена</string>
+    <string name="lesson_attendance_failed">Не удалось отметиться</string>
+    <string name="lesson_attendance_closed">Отметка закрыта</string>
+    <string name="lesson_attendance_closed_subtitle">Кнопка появится, когда преподаватель откроет отметку</string>
+    <string name="lesson_attendance_open_now">Можно отметиться</string>
+    <string name="lesson_attendance_marked_short">Отмечено</string>
+    <string name="lesson_attendance_automatic_short">Автоотметка</string>
+    <string name="lesson_time_left">Осталось %1$s</string>
+    <string name="lesson_duration_minutes_short">%1$d мин</string>
+    <string name="lesson_duration_hours_short">%1$d ч</string>
+    <string name="lesson_duration_hours_minutes_short">%1$d ч %2$d мин</string>
+    <string name="lesson_time_left_spoken">До конца пары %1$s</string>
+    <string name="lesson_attendance_open_time_left_spoken">Можно отметиться, до конца пары %1$s</string>
+    <plurals name="lesson_duration_minutes_spoken">
+        <item quantity="one">%1$d минута</item>
+        <item quantity="few">%1$d минуты</item>
+        <item quantity="many">%1$d минут</item>
+        <item quantity="other">%1$d минуты</item>
+    </plurals>
+    <plurals name="lesson_duration_hours_spoken">
+        <item quantity="one">%1$d час</item>
+        <item quantity="few">%1$d часа</item>
+        <item quantity="many">%1$d часов</item>
+        <item quantity="other">%1$d часа</item>
+    </plurals>
+
+    <string name="lesson_room_on_map">Показать на карте</string>
+    <string name="lesson_room_photo">Фотография аудитории</string>
+    <string name="lesson_photo_add">Добавить</string>
+    <string name="lesson_photos_empty">Фотографий пока нет — предложите первую.</string>
+    <string name="lesson_photo_pending">Фотография отправлена на модерацию и появится здесь после проверки.</string>
+    <string name="lesson_photo_sent">Фотография отправлена на модерацию</string>
+    <string name="lesson_photo_rejected">Вам закрыли возможность предлагать фотографии</string>
+    <string name="lesson_photo_failed">Не удалось отправить фотографию</string>
+
+    <string name="lesson_teacher_unrated">Оценок пока нет</string>
+    <plurals name="lesson_teacher_reviews">
+        <item quantity="one">%1$d отзыв</item>
+        <item quantity="few">%1$d отзыва</item>
+        <item quantity="many">%1$d отзывов</item>
+        <item quantity="other">%1$d отзыва</item>
+    </plurals>
+
+    <string name="lesson_note">Заметка</string>
+    <string name="lesson_note_placeholder">Например: принести методичку</string>
+    <string name="lesson_note_footer">Заметка хранится только на этом устройстве.</string>
+
+    <string name="lesson_type_lecture">Лекция</string>
+    <string name="lesson_type_practice">Практика</string>
+    <string name="lesson_type_lab">Лабораторная</string>
+    <string name="lesson_type_exam">Экзамен</string>
+    <string name="lesson_type_credit">Зачёт</string>
+    <string name="lesson_type_graded_credit">Зачёт с оценкой</string>
+    <string name="lesson_type_assessment">Зачёт/экзамен</string>
+    <string name="lesson_type_consultation">Консультация</string>
+    <string name="lesson_type_other">Занятие</string>
+
+    <string name="group_picker_search">Найти группу</string>
+    <string name="group_picker_recent">Недавние</string>
+    <string name="group_picker_empty">Группа не найдена</string>
+    <string name="group_picker_empty_body">Проверьте название — например, ИКТ-11</string>
+    <string name="group_picker_clear">Очистить</string>
+
+    <string name="week_picker_title">Выберите неделю</string>
+    <string name="week_picker_confirm">Показать</string>
+    <string name="week_picker_cancel">Отмена</string>
+
+    <string name="menu_section_study">Учёба</string>
+    <string name="menu_section_university">Университет</string>
+    <string name="menu_section_community">Сообщество</string>
+    <string name="menu_section_locked_footer">Разделы с замком работают на данных личного кабинета. Привяжите его, чтобы открыть их.</string>
+
+    <string name="menu_diary">Дневник</string>
+    <string name="menu_diary_subtitle">Оценки и пропуски по предметам</string>
+    <string name="menu_attestation">Аттестация</string>
+    <string name="menu_attestation_subtitle">Допуски и задолженности за период</string>
+    <string name="menu_record_book">Зачётка</string>
+    <string name="menu_record_book_subtitle">Итоги сессий и средний балл</string>
+    <string name="menu_study_plan">Учебный план</string>
+    <string name="menu_study_plan_subtitle">Дисциплины и формы контроля по семестрам</string>
+    <string name="menu_teachers">Преподаватели</string>
+    <string name="menu_teachers_subtitle">Справочник, рейтинги и отзывы</string>
+    <string name="menu_public_users">Пользователи</string>
+    <string name="menu_public_users_subtitle">Публичные профили студентов</string>
+    <string name="menu_dating">Знакомства</string>
+    <string name="menu_dating_subtitle">Друзья, учёба и отношения</string>
+    <plurals name="menu_dating_likes_spoken">
+        <item quantity="one">%1$d новый лайк</item>
+        <item quantity="few">%1$d новых лайка</item>
+        <item quantity="many">%1$d новых лайков</item>
+        <item quantity="other">%1$d нового лайка</item>
+    </plurals>
+    <string name="menu_navigator">Навигатор</string>
+    <string name="menu_navigator_subtitle">Как найти аудиторию в корпусе</string>
+    <string name="menu_auto_attendance_subtitle">Отметка на парах без вас</string>
+    <string name="menu_app_status">Статистика</string>
+    <string name="menu_app_status_subtitle">Состояние серверов и статистика</string>
+
+    <string name="menu_locked">Требуется личный кабинет</string>
+    <string name="menu_account_not_linked">Личный кабинет не привязан</string>
+    <string name="account_no_group">Группа не выбрана</string>
+    <string name="menu_account_link">Привязать</string>
+    <string name="menu_account_link_hint">Нажмите, чтобы открыть оценки, зачётку и учебный план</string>
+    <string name="menu_account_unlink">Отвязать</string>
+    <string name="choose_group_title">Выберите группу</string>
+    <string name="choose_group_body">Расписание показывается для одной группы. Её можно будет сменить в любой момент — в шапке расписания.</string>
+
+    <string name="sign_in_title">Вход в личный кабинет</string>
+    <string name="sign_in_body">Войдите теми же логином и паролем, что и на lk.sut.ru. Это откроет оценки, зачётку, аттестации и учебный план.</string>
+    <string name="sign_in_login_label">Логин</string>
+    <string name="sign_in_password_label">Пароль</string>
+    <string name="sign_in_password_show">Показать</string>
+    <string name="sign_in_password_hide">Скрыть</string>
+    <string name="sign_in_submit">Войти</string>
+    <string name="sign_in_privacy">Пароль не сохраняется на телефоне: он нужен серверу, чтобы забирать за вас новые оценки и сообщения.</string>
+    <string name="sign_in_error_credentials">Неверный логин или пароль</string>
+    <string name="sign_in_error_cabinet">Личный кабинет СПбГУТ сейчас недоступен. Попробуйте позже — пароль тут ни при чём</string>
+    <string name="sign_in_error_throttled">Слишком много попыток. Подождите минуту и попробуйте снова</string>
+    <string name="sign_in_error_network">Нет соединения. Проверьте интернет</string>
+    <string name="sign_in_error_unknown">Не удалось войти. Попробуйте ещё раз</string>
+
+    <string name="menu_link_sheet_title">«%1$s» — нужен личный кабинет</string>
+    <string name="menu_link_sheet_body">Раздел показывает ваши личные данные из ЛК университета. Привяжите кабинет, чтобы открыть его.</string>
+
+    <string name="academic_semester_title">%1$d курс · %2$d семестр</string>
+    <string name="control_exam">Экзамен</string>
+    <string name="control_credit">Зачёт</string>
+    <string name="control_graded_credit">Зачёт с оценкой</string>
+    <string name="control_graded_credit_short">Зачёт с оц.</string>
+    <string name="control_course_project">Курсовой проект</string>
+    <string name="control_course_project_short">Курс. проект</string>
+    <string name="control_course_work">Курсовая работа</string>
+    <string name="control_course_work_short">Курс. работа</string>
+    <string name="control_unknown">Ожидается</string>
+
+    <string name="study_plan_empty_title">Учебный план недоступен</string>
+    <string name="study_plan_empty_body">Данные ещё не выгружены из личного кабинета</string>
+    <string name="study_plan_hours_total">%1$d ч.</string>
+    <string name="study_plan_hours_audit">%1$d ауд.</string>
+    <string name="study_plan_updated">Обновлено: %1$s</string>
+    <string name="study_plan_updated_group">Данные группы обновлены: %1$s</string>
+
+    <string name="record_book_empty_title">Зачётка пуста</string>
+    <string name="record_book_empty_body">Оценки появятся, когда преподаватель закроет ведомость</string>
+    <string name="record_book_average">Средний балл</string>
+    <string name="record_book_semester_average">Средний за семестр: %1$s</string>
+
+    <string name="attestation_period">Период</string>
+    <string name="attestation_empty_title">Нет данных по аттестации</string>
+    <string name="attestation_empty_body">Попробуйте выбрать другой период</string>
+    <string name="attestation_empty_term">За этот период аттестация ещё не выставлена. Выберите другой период выше.</string>
+
+    <string name="diary_empty_title">Пока нет оценок</string>
+    <string name="diary_empty_body">Здесь появятся оценки и пропуски, когда преподаватели начнут их выставлять</string>
+    <string name="diary_no_marks">Нет данных</string>
+    <string name="diary_replay">Повторить анимацию оценок</string>
+    <string name="diary_leaderboard">Лидерборд</string>
+    <string name="diary_absence">Пропуск</string>
+    <string name="diary_subject_marks_header">Все отметки</string>
+    <string name="diary_subject_average">Средний балл: %1$s</string>
+    <string name="diary_subject_empty_title">По предмету пока пусто</string>
+    <string name="diary_subject_empty_body">Ни оценок, ни пропусков не отмечено</string>
+
+    <string name="leaderboard_title">Лидерборд</string>
+    <string name="leaderboard_header">Топ-30 по пропускам</string>
+    <string name="leaderboard_footer">Счёт обнуляется 1 сентября: сезон уезжает в архив, а его победитель получает значок рядом с именем. Показаны только те, кто хотя бы раз заходил в дневник. Скрыть себя можно в настройках приватности.</string>
+    <string name="leaderboard_footer_archive">Итоги сезона зафиксированы при его закрытии и больше не меняются.</string>
+    <string name="leaderboard_season_current">Сезон %1$s · идёт до %2$s</string>
+    <string name="leaderboard_season_current_short">Сезон %1$s</string>
+    <string name="leaderboard_season_archive">Итоги сезона %1$s</string>
+    <string name="leaderboard_seasons_action">Выбрать сезон</string>
+    <string name="leaderboard_seasons_title">Сезоны</string>
+    <string name="leaderboard_seasons_subtitle">Таблица считается за учебный год — с 1 сентября по 31 августа.</string>
+    <string name="leaderboard_season_row_current">Текущий сезон · %1$s</string>
+    <string name="leaderboard_season_row">Сезон %1$s</string>
+    <string name="leaderboard_season_range">%1$s — %2$s</string>
+    <string name="leaderboard_season_champion">Победитель: %1$s</string>
+    <string name="leaderboard_season_champion_hidden">Победитель скрыл себя в рейтинге</string>
+    <string name="leaderboard_empty_title">Сезон только начался</string>
+    <string name="leaderboard_empty_body">Здесь появятся лидеры по пропускам</string>
+    <string name="leaderboard_empty_body_has_archive">Пропусков в новом сезоне ещё никто не набрал. Итоги прошлого — в списке сезонов.</string>
+    <string name="leaderboard_empty_title_archive">Итогов нет</string>
+    <string name="leaderboard_empty_body_archive">За этот сезон таблица не сохранилась</string>
+    <string name="leaderboard_self_header">Ваше место</string>
+    <string name="leaderboard_self_unranked_title">Вас нет в рейтинге</string>
+    <string name="leaderboard_self_unranked_body">Значит, пропусков у вас меньше, чем у тридцати человек выше</string>
+    <string name="leaderboard_rank">%d место</string>
+
+    <string name="app_status_services_header">Доступность сервисов</string>
+    <string name="app_status_services_footer">Если приложение ведёт себя странно — сначала загляните сюда.</string>
+    <string name="app_status_service_api">Сервер приложения</string>
+    <string name="app_status_service_sut">sut.ru</string>
+    <string name="app_status_service_lk">lk.sut.ru</string>
+    <string name="app_status_online">Доступен</string>
+    <string name="app_status_degraded">С перебоями</string>
+    <string name="app_status_offline">Недоступен</string>
+    <string name="app_status_unknown">Не проверялся</string>
+    <string name="app_status_checked_just_now">Проверено только что.</string>
+    <string name="app_status_checked_ago">Проверено %1$s назад.</string>
+    <string name="app_status_checked_at">Последняя проверка: %1$s.</string>
+
+    <string name="app_status_stats_header">Статистика приложения</string>
+    <string name="app_status_installations">Установки</string>
+    <string name="app_status_registered">Зарегистрировано</string>
+    <string name="app_status_daily">В среднем за день</string>
+    <string name="app_status_weekly">В среднем за неделю</string>
+    <string name="app_status_online_now">Сейчас онлайн</string>
+    <string name="app_status_accumulating">накапливается</string>
+    <string name="app_status_stats_footer">Средние — за последние %1$s и %2$s. Текущие сутки и неделя в них не входят.</string>
+    <string name="app_status_stats_footer_pending">Средние считаются по полным дням и неделям — сегодняшний день ещё не закончился и в них не входит.</string>
+    <string name="app_status_stats_footer_empty">Средние появятся, когда накопится статистика хотя бы за один полный день.</string>
+
+    <string name="teachers_search">Поиск преподавателя</string>
+    <string name="teachers_sort">Сортировка</string>
+    <string name="teachers_sort_name_asc">По имени: А–Я</string>
+    <string name="teachers_sort_name_desc">По имени: Я–А</string>
+    <string name="teachers_sort_rating_desc">По рейтингу: сначала выше</string>
+    <string name="teachers_sort_rating_asc">По рейтингу: сначала ниже</string>
+    <string name="teachers_sort_reviews_desc">По числу отзывов</string>
+    <string name="teachers_scope_all">Все</string>
+    <string name="teachers_no_reviews">нет отзывов</string>
+    <string name="teachers_nothing_found">Никого не нашлось</string>
+    <string name="teachers_nothing_found_body">Попробуйте изменить запрос</string>
+    <string name="teachers_group_empty_title">Занятий не нашлось</string>
+    <string name="teachers_group_empty_body">В расписании группы нет пар с преподавателями из справочника</string>
+    <string name="teachers_department">Кафедра</string>
+    <string name="teachers_department_all">Все кафедры</string>
+    <string name="teachers_department_clear">Показать все кафедры</string>
+    <string name="teachers_department_search">Название или сокращение</string>
+    <string name="teachers_department_base">Базовые кафедры</string>
+    <string name="teachers_department_other">Другие подразделения</string>
+    <string name="teachers_department_nothing_found">Такой кафедры нет</string>
+    <string name="teachers_department_known">Кафедра известна у %1$d из %2$d преподавателей: у остальных её не указывает сайт вуза.</string>
+    <string name="teachers_department_empty_all">Никого с этой кафедры</string>
+    <string name="teachers_department_empty_group">У группы не ведут</string>
+
+    <string name="teacher_title">Преподаватель</string>
+    <string name="teacher_about">О преподавателе</string>
+    <string name="teacher_summary_title">Коротко о преподавателе</string>
+    <string name="teacher_summary_missing_title">Конспекта пока нет</string>
+    <string name="teacher_summary_missing_have">%1$s Сейчас %2$d.</string>
+    <string name="teacher_summary_source_with_tags">%1$s и %2$s</string>
+    <string name="teacher_summary_source_updated">%1$s · обновлено %2$s</string>
+    <string name="teacher_subjects">Дисциплины</string>
+    <string name="teacher_show_all">Показать полностью</string>
+    <string name="teacher_collapse">Свернуть</string>
+    <string name="teacher_contacts">Контакты</string>
+    <string name="teacher_phone">Телефон</string>
+    <string name="teacher_email">Почта</string>
+    <string name="teacher_tab_reviews">Отзывы</string>
+    <string name="teacher_tab_lessons">Занятия</string>
+    <string name="teacher_no_reviews_title">Отзывов пока нет</string>
+    <string name="teacher_no_reviews_body">Будьте первым, кто расскажет о занятиях</string>
+    <string name="teacher_no_lessons_title">Ближайших занятий нет</string>
+    <string name="teacher_no_lessons_body">В расписании на три недели вперёд пар не найдено</string>
+    <string name="teacher_lessons_note">Занятия собраны из общего расписания на три недели вперёд.</string>
+    <string name="teacher_lesson_groups">Группы</string>
+    <string name="teacher_lesson_groups_empty">Расписание не назвало ни одной группы на этом занятии.</string>
+    <string name="teacher_lesson_group_unnamed">Группа %1$d</string>
+    <string name="teacher_lesson_group_unknown">Группа без названия</string>
+    <string name="teacher_write_review">Написать отзыв</string>
+    <string name="teacher_review_title">Отзыв о преподавателе</string>
+    <string name="teacher_review_placeholder">Как проходят занятия, что важно знать заранее…</string>
+    <string name="teacher_review_anonymous">Анонимно</string>
+    <string name="teacher_review_anonymous_hint">Имя не будет показано рядом с отзывом</string>
+    <string name="teacher_review_send">Отправить</string>
+    <string name="teacher_review_star">Оценка %1$d из 5</string>
+    <string name="teacher_review_needs_rating">Поставьте оценку</string>
+    <string name="teacher_review_needs_text">Напишите хотя бы пару предложений</string>
+    <string name="teacher_review_submitted">Спасибо, отзыв опубликован</string>
+    <string name="teacher_review_mine">Ваш отзыв</string>
+    <string name="teacher_review_edited">изменён</string>
+    <string name="teacher_review_edit_title">Изменить отзыв</string>
+    <string name="teacher_review_save">Сохранить</string>
+    <string name="teacher_review_unchanged">Измените оценку или текст, чтобы сохранить</string>
+    <string name="teacher_review_edit">Изменить</string>
+    <string name="teacher_review_delete">Удалить</string>
+    <string name="teacher_review_edit_next">Следующая правка — %1$s</string>
+    <string name="teacher_review_delete_title">Удалить отзыв?</string>
+    <string name="teacher_review_saved">Отзыв изменён</string>
+    <string name="teacher_review_deleted">Отзыв удалён</string>
+    <string name="teacher_review_refused_already">Вы уже оставили отзыв об этом преподавателе. Его можно изменить или удалить.</string>
+    <string name="teacher_review_refused_edit_limit">Лимит правок на сегодня исчерпан.</string>
+    <string name="teacher_review_refused_create_limit">Лимит новых отзывов на сегодня исчерпан.</string>
+    <string name="teacher_review_refused_next_create">Следующий — %1$s.</string>
+    <string name="teacher_review_refused_recently_deleted">Отзыв об этом преподавателе недавно удалён. Новый можно оставить %1$s.</string>
+    <string name="teacher_review_refused_later">позже</string>
+    <string name="teacher_review_refused_not_found">Отзыв уже удалён.</string>
+    <string name="teacher_review_refused_not_author">Менять можно только свой отзыв.</string>
+    <string name="teacher_review_refused_sign_in">Войдите в профиль, чтобы оставлять отзывы.</string>
+    <string name="teacher_review_refused_unavailable">Не удалось связаться с сервером. Проверьте подключение и попробуйте ещё раз.</string>
+    <string name="wait_today">сегодня в %1$s</string>
+    <string name="wait_tomorrow">завтра в %1$s</string>
+    <string name="wait_on_day">%1$s в %2$s</string>
+
+    <string name="users_search">Поиск по имени или @имени</string>
+    <string name="users_online_now">Сейчас в сети</string>
+    <string name="users_empty_title">Публичных профилей пока нет</string>
+    <string name="users_empty_body">Здесь появятся студенты, открывшие свой профиль</string>
+    <string name="users_nothing_found">Никого не нашлось</string>
+    <string name="users_nothing_found_body">Попробуйте изменить запрос</string>
+    <string name="users_profile_title">Профиль</string>
+    <string name="users_profile_missing_title">Профиль недоступен</string>
+    <string name="users_profile_missing_body">Возможно, пользователь скрыл его из общего списка</string>
+    <string name="users_profile_quiet">Пользователь ничего не написал о себе</string>
+    <string name="users_photo_description">Фото профиля</string>
+    <string name="users_more_actions">Ещё</string>
+    <string name="users_copy_name">Скопировать имя</string>
+    <string name="users_copy_id">Скопировать ID</string>
+    <string name="users_copied">Скопировано</string>
+    <string name="users_badge_status_title">Личный значок</string>
+    <string name="users_badge_status_body">Этот значок пользователь выбрал сам — он показывается рядом с именем.</string>
+    <string name="users_badge_role_body">Этот значок — роль в приложении. Роли выдаёт администрация, и они показываются рядом с именем.</string>
+    <string name="badge_content_description">Значок: %1$s</string>
+
+
+    <string name="identity_link_subtitle">Приложение просит подтвердить, что вы студент СПбГУТ</string>
+    <string name="identity_link_subtitle_relink">Подтвердите привязку заново</string>
+    <string name="identity_link_scope_header">Что увидит приложение</string>
+    <string name="identity_link_scope_footer">Приложение «%1$s» получит %2$s. Логин и пароль личного кабинета не передаются.</string>
+    <string name="identity_link_name_fallback">Имя и фамилия из профиля</string>
+    <string name="identity_link_account_footer">Подтверждение получит именно этот аккаунт. Если он не ваш — закройте окно.</string>
+    <string name="identity_link_approve">Подтвердить</string>
+    <string name="identity_link_decline">Не сейчас</string>
+    <string name="identity_link_approved_title">Статус подтверждён</string>
+    <string name="identity_link_approved_body">Можно возвращаться в «%1$s».</string>
+    <string name="identity_link_return">Вернуться в Telegram</string>
+    <string name="identity_link_error_cabinet_title">Кабинет не привязан</string>
+    <string name="identity_link_error_cabinet_body">Привяжите личный кабинет СПбГУТ в профиле — без него подтверждать нечего.</string>
+    <string name="identity_link_error_expired_title">Запрос устарел</string>
+    <string name="identity_link_error_expired_body">Начните подтверждение заново в приложении, которое его запросило.</string>
+    <string name="identity_link_error_taken_title">Привязка занята</string>
+    <string name="identity_link_error_taken_body">Этот аккаунт уже подтверждён для другого.</string>
+    <string name="identity_link_error_signed_out_title">Нужно войти</string>
+    <string name="identity_link_error_signed_out_body">Войдите через личный кабинет, чтобы подтвердить студенческий статус.</string>
+    <string name="identity_link_error_refused_title">Не удалось подтвердить</string>
+    <string name="identity_link_error_refused_body">Попробуйте ещё раз позже.</string>
+    <string name="identity_link_error_unavailable_title">Нет связи с сервером</string>
+    <string name="identity_link_error_unavailable_body">Проверьте интернет и попробуйте ещё раз</string>
+
+    <string name="profile_no_name">Без имени</string>
+    <string name="profile_version">Версия %1$s (%2$d)</string>
+    <string name="profile_pending_title">Раздел в разработке</string>
+
+    <string name="profile_signed_out_title">Личный кабинет не привязан</string>
+    <string name="profile_signed_out_body">Войдите с логином и паролем от ЛК СПбГУТ — здесь появятся ваш профиль и его настройки.</string>
+    <string name="profile_sign_in">Войти</string>
+
+    <string name="profile_section_settings">Настройки</string>
+    <string name="profile_section_feedback">Обратная связь</string>
+    <string name="profile_section_account">Аккаунт</string>
+
+    <string name="profile_notifications">Уведомления</string>
+    <string name="profile_notifications_subtitle">О парах, оценках и сообщениях</string>
+
+    <string name="profile_privacy">Приватность</string>
+    <string name="profile_privacy_subtitle">Публичный профиль и рейтинги</string>
+
+    <string name="profile_app">Приложение</string>
+    <string name="profile_app_subtitle">Тема, иконка, виджеты и версия</string>
+
+    <string name="profile_sessions">Устройства и сессии</string>
+    <string name="profile_sessions_subtitle">Где выполнен вход в аккаунт</string>
+    <string name="profile_sessions_pending">Скоро здесь будут устройства, на которых открыт аккаунт, и возможность завершить сессию на любом из них.</string>
+
+    <string name="profile_sign_out">Выйти</string>
+    <string name="profile_sign_out_subtitle">Завершить сессию на этом устройстве</string>
+    <string name="profile_sign_out_confirm_title">Выйти из аккаунта?</string>
+    <string name="profile_sign_out_confirm_body">Расписание останется на месте, а личные разделы закроются до следующего входа.</string>
+
+    <string name="profile_delete_account">Удалить аккаунт</string>
+    <string name="profile_delete_account_subtitle">Данные удалятся безвозвратно</string>
+    <string name="profile_delete_account_pending">Скоро отсюда можно будет удалить аккаунт вместе со всеми данными на сервере.</string>
+
+    <string name="profile_edit">Редактировать профиль</string>
+    <string name="profile_edit_subtitle">Имя, статус и фотография</string>
+
+    <string name="profile_edit_title">Редактировать профиль</string>
+    <string name="profile_edit_save">Сохранить</string>
+    <string name="profile_edit_change_photo">Изменить фото</string>
+    <string name="profile_edit_uploading_photo">Загрузка…</string>
+    <string name="profile_edit_deleting_photo">Удаление…</string>
+    <string name="profile_edit_pick_photo">Выбрать фото</string>
+    <string name="profile_edit_delete_photo">Удалить фото</string>
+    <string name="profile_edit_delete_photo_title">Удалить фото профиля?</string>
+    <string name="profile_edit_delete_photo_body">Вместо фото в профиле будут ваши инициалы. Новое фото можно выбрать в любой момент.</string>
+    <string name="profile_edit_counter">%1$d/%2$d</string>
+
+    <string name="profile_edit_section_name">Личные данные</string>
+    <string name="profile_edit_first_name">Имя</string>
+    <string name="profile_edit_last_name">Фамилия</string>
+    <string name="profile_edit_name_footer">Так вас видят одногруппники, преподаватели и рейтинги.</string>
+
+    <string name="profile_edit_username_footer">По нему вас находят в поиске и открывают профиль по ссылке. Меняется на своей странице — там проверяется, свободно ли имя.</string>
+
+    <string name="profile_edit_section_status">Статус</string>
+    <string name="profile_edit_status">Чем заняты</string>
+    <string name="profile_edit_status_footer">Короткая строка под именем в профиле — например, «Готовлюсь к сессии».</string>
+
+    <string name="profile_edit_section_about">О себе</string>
+    <string name="profile_edit_about">Пара слов о вас</string>
+    <string name="profile_edit_about_footer">Видно всем, кто открывает ваш профиль в приложении.</string>
+
+    <string name="profile_edit_hint_name_missing">Укажите имя</string>
+    <string name="profile_edit_hint_surname_missing">Укажите фамилию</string>
+    <string name="profile_edit_hint_name_too_long">Имя и фамилия — не длиннее 30 символов</string>
+    <string name="profile_edit_hint_text_too_long">Статус или текст о себе слишком длинные</string>
+
+    <string name="profile_edit_discard_title">Не сохранять изменения?</string>
+    <string name="profile_edit_discard_body">Всё, что вы изменили на этой странице, будет потеряно.</string>
+    <string name="profile_edit_discard_confirm">Не сохранять</string>
+
+    <string name="profile_edit_error_network">Не удалось сохранить — проверьте соединение</string>
+    <string name="profile_edit_error_unknown">Не удалось сохранить профиль</string>
+    <string name="profile_edit_error_avatar">Сервер не принял фотографию</string>
+    <string name="profile_edit_error_avatar_delete">Не удалось удалить фото</string>
+    <string name="profile_edit_error_unreadable">Не удалось прочитать это изображение</string>
+
+    <string name="username_title">Имя пользователя</string>
+    <string name="username_none">Не выбрано</string>
+    <string name="username_field_label">имя_пользователя</string>
+    <string name="username_rules">Латинские буквы, цифры и подчёркивание, от %1$d до %2$d символов. Начинается с буквы.</string>
+
+    <string name="username_private_title">Профиль скрыт</string>
+    <string name="username_private_body">Имя пользователя есть только у публичного профиля</string>
+    <string name="username_private_footer">По имени пользователя вас находят в поиске и открывают профиль по ссылке. Имя можно подобрать и проверить сейчас — профиль откроется при сохранении.</string>
+    <string name="username_make_public">Сделать профиль публичным</string>
+    <string name="username_public_offer_title">Сделать профиль публичным?</string>
+    <string name="username_public_offer_body">Имя пользователя есть только у публичного профиля. Профиль станет виден в поиске, и его можно будет открыть по ссылке.</string>
+    <string name="username_public_offer_confirm">Сделать публичным</string>
+
+    <string name="username_checking">Проверяем…</string>
+    <string name="username_available">Имя %1$s свободно.</string>
+    <string name="username_taken">Имя %1$s уже занято.</string>
+    <string name="username_taken_plain">Это имя пользователя занято.</string>
+    <string name="username_own">Это ваше имя пользователя.</string>
+
+    <string name="username_problem_short">Не короче 3 символов.</string>
+    <string name="username_problem_long">Не длиннее 32 символов.</string>
+    <string name="username_problem_digit">Начните с латинской буквы.</string>
+    <string name="username_problem_leading_underscore">Имя не может начинаться с подчёркивания.</string>
+    <string name="username_problem_trailing_underscore">Имя не может заканчиваться подчёркиванием.</string>
+    <string name="username_problem_characters">Только латинские буквы, цифры и подчёркивание.</string>
+
+    <string name="username_link_header">Ссылка на профиль</string>
+    <string name="username_link_footer">Нажмите, чтобы скопировать. По этой ссылке ваш профиль откроется прямо в приложении.</string>
+
+    <string name="username_remove_title">Удалить имя пользователя</string>
+    <string name="username_remove_body">Ссылка на профиль перестанет работать, а имя снова смогут занять.</string>
+    <string name="username_remove_confirm">Удалить</string>
+    <string name="username_remove_footer">Без имени пользователя профиль останется доступен по поиску и по переписке — исчезнет только ссылка на него.</string>
+    <string name="username_removed">Имя пользователя удалено</string>
+
+    <string name="username_copy_name">Скопировать имя</string>
+    <string name="username_copy_link">Скопировать ссылку</string>
+    <string name="username_share">Поделиться</string>
+    <string name="username_share_link">Поделиться ссылкой</string>
+
+    <string name="username_code_title">QR-код</string>
+    <string name="username_code_hint">Наведите камеру на код — откроется профиль в приложении.</string>
+
+    <string name="username_error_not_found">Пользователь не найден.</string>
+    <string name="username_error_network">Не удалось сохранить — проверьте соединение</string>
+    <string name="username_error_unknown">Не удалось сохранить имя пользователя</string>
+
+    <string name="rate_limit_title">Слишком часто</string>
+    <string name="rate_limit_message">Слишком много запросов.</string>
+    <string name="rate_limit_retry_in">Попробуйте снова %1$s.</string>
+    <string name="rate_limit_retry_now">Можно попробовать снова.</string>
+    <string name="rate_limit_ok">Понятно</string>
+
+    <string name="auto_attendance_title">Автопосещение</string>
+    <string name="auto_attendance_switch">Отмечать на занятиях</string>
+    <string name="auto_attendance_empty_body">Настройки появятся, когда сервер ответит.</string>
+    <string name="university_automark_subtitle">Отмечаться на парах без вас</string>
+    <string name="university_automark_footer">Сервер сам заходит в личный кабинет и нажимает «отметиться», как только преподаватель откроет отметку на паре. Телефон при этом может быть выключен.</string>
+
+    <string name="university_section_subjects">Предметы</string>
+    <string name="university_subjects_footer">Пока ничего не выбрано, отметка ставится на всех парах. Нажмите на предмет, чтобы выбрать отдельные виды занятий.</string>
+    <string name="university_subjects_empty_title">Предметов пока нет</string>
+    <string name="university_subjects_empty_body">Личный кабинет ещё не отдал список дисциплин. Пока его нет, отметка ставится на всех парах.</string>
+    <string name="university_subjects_failed_title">Список дисциплин не загрузился</string>
+    <string name="university_subjects_failed_body">Потяните экран вниз, чтобы попробовать снова. Отметка пока ставится на всех парах.</string>
+    <string name="university_all_lessons">Все занятия</string>
+    <string name="university_types_footer">Выберите виды занятий, на которых нужно отмечаться. «Все занятия» охватит и те, что появятся в расписании позже.</string>
+    <string name="university_types_unknown_footer">Виды занятий берутся из расписания вашей группы, а по этому предмету пар в нём пока не было. Отмечаться можно на всех.</string>
+    <string name="university_reset">Отмечать на всех парах</string>
+    <string name="university_reset_subtitle">Сбросить выбранные предметы</string>
+
+    <string name="university_empty_title">Раздел пока пуст</string>
+
+    <string name="privacy_section_profile">Профиль</string>
+    <string name="privacy_public">Публичный профиль</string>
+    <string name="privacy_public_subtitle">Показывать вас другим студентам</string>
+    <string name="privacy_public_footer">Другие студенты смогут найти вас в разделе «Пользователи» и открыть профиль: имя, фотографию, статус и текст о себе. Группа, курс и факультет видны, только если включить их в «Учебных сведениях»; оценки и расписание не видны никому. Имя пользователя есть только у публичного профиля.</string>
+
+    <string name="privacy_hide_title">Скрыть профиль?</string>
+    <string name="privacy_hide_body">Имя пользователя есть только у публичного профиля. Ссылка на %1$s перестанет работать, а имя сможет занять другой.</string>
+    <string name="privacy_hide_confirm">Скрыть и удалить %1$s</string>
+
+    <string name="privacy_section_leaderboards">Рейтинги</string>
+    <string name="privacy_leaderboards">Показывать в рейтингах</string>
+    <string name="privacy_leaderboards_subtitle">Имя и фото в топе прогульщиков</string>
+    <string name="privacy_leaderboards_footer">Если выключить, строка останется в рейтинге, но станет анонимной — без имени и фотографии. Убрать себя из подсчёта нельзя.</string>
+
+    <string name="privacy_empty_title">Настройки не загрузились</string>
+    <string name="privacy_empty_body">Потяните экран вниз, чтобы попробовать снова.</string>
+
+    <string name="settings_section_appearance">Оформление</string>
+    <string name="settings_section_version">Версия</string>
+    <string name="settings_section_info">Информация</string>
+
+    <string name="settings_theme">Тема</string>
+    <string name="settings_theme_system">Система</string>
+    <string name="settings_theme_light">Светлая</string>
+    <string name="settings_theme_dark">Тёмная</string>
+
+    <string name="settings_app_icon">Значок приложения</string>
+    <string name="settings_app_icon_hint">Значок меняется только здесь и сам по себе не переключается. Рабочему столу иногда нужно несколько секунд, чтобы его перерисовать.</string>
+    <string name="settings_app_icon_light">Светлая</string>
+    <string name="settings_app_icon_dark">Тёмная</string>
+    <string name="settings_app_icon_waves">Волны</string>
+    <string name="settings_app_icon_pill">Плашка</string>
+    <string name="settings_app_icon_ring">Кольцо</string>
+    <string name="settings_app_icon_swoosh">Росчерк</string>
+
+    <string name="settings_haptics">Вибрация</string>
+    <string name="settings_haptics_subtitle">Отклик на действия и жесты</string>
+
+    <string name="settings_installed_version">Установленная версия</string>
+
+    <string name="suggestion_title">Предложить улучшение</string>
+    <string name="suggestion_subtitle">Идеи и сообщения об ошибках</string>
+    <string name="suggestion_idea_header">Ваша идея</string>
+    <string name="suggestion_idea_label">Что добавить или починить</string>
+    <string name="suggestion_counter">%1$d из %2$d</string>
+    <string name="suggestion_images_header">Скриншоты — %1$d из %2$d</string>
+    <string name="suggestion_images_footer">Снимок экрана помогает понять, о каком месте приложения речь.</string>
+    <string name="suggestion_add_image">Добавить скриншот</string>
+    <string name="suggestion_remove_image">Убрать скриншот</string>
+    <string name="suggestion_media_header">Фото %1$d из %2$d · видео %3$d из %4$d</string>
+    <string name="suggestion_media_footer">Покажите, как воспроизвести проблему: запись экрана часто объясняет лучше слов.</string>
+    <string name="suggestion_media_overflow">Можно приложить до пяти фото и трёх видео — лишнее не добавлено.</string>
+    <string name="suggestion_remove_video">Убрать видео</string>
+    <string name="suggestion_retry_video">Повторить загрузку видео</string>
+    <string name="suggestion_waiting_videos">Загружаем видео · %1$d%%</string>
+    <string name="suggestion_error_video">Видео не загрузилось — нажмите на него, чтобы повторить</string>
+    <string name="suggestion_video_description">Видео к обращению</string>
+    <string name="suggestion_send">Отправить</string>
+    <string name="suggestion_hint_too_short">Опишите идею хотя бы в паре предложений</string>
+    <string name="suggestion_hint_too_long">Текст слишком длинный — сократите его</string>
+    <string name="suggestion_hint_too_many_images">Можно приложить не больше пяти скриншотов</string>
+    <string name="suggestion_sent_title">Спасибо!</string>
+    <string name="suggestion_sent_body">Предложение отправлено разработчику. Следить за его судьбой можно в «Моих предложениях» — там же появится ответ.</string>
+    <string name="suggestion_sent_open_mine">Мои предложения</string>
+    <string name="suggestion_sent_done">Готово</string>
+    <string name="suggestion_error_network">Нет соединения — предложение не отправлено</string>
+    <string name="suggestion_error_unknown">Не удалось отправить предложение</string>
+
+    <string name="my_suggestions_title">Мои предложения</string>
+    <string name="my_suggestions_subtitle">Что стало с вашими идеями</string>
+    <string name="my_suggestions_header">Ваши обращения</string>
+    <string name="my_suggestions_footer">Этап меняет разработчик вручную. Когда он это сделает, придёт уведомление — если оно включено в настройках.</string>
+    <string name="my_suggestions_empty_title">Пока пусто</string>
+    <string name="my_suggestions_empty_body">Здесь появятся отправленные вами идеи и их этапы</string>
+
+    <string name="roadmap_title">Дорожная карта</string>
+    <string name="roadmap_subtitle">Что в планах, что в работе и что уже вышло</string>
+    <string name="roadmap_in_progress">в работе · %1$d%%</string>
+    <string name="roadmap_current">текущая</string>
+    <string name="roadmap_progress">Готово примерно на %1$d%%</string>
+    <string name="roadmap_show_all">Показать всё</string>
+    <string name="roadmap_collapse">Свернуть</string>
+    <string name="suggestion_status_new">На рассмотрении</string>
+    <string name="suggestion_status_accepted">Принято</string>
+    <string name="suggestion_status_in_progress">В работе</string>
+    <string name="suggestion_status_done">Выполнено</string>
+    <string name="suggestion_status_rejected">Отклонено</string>
+    <string name="suggestion_status_deferred">Отложено</string>
+    <string name="suggestion_stage_new">Новое</string>
+    <string name="suggestion_stage_accepted">Принято</string>
+    <string name="suggestion_stage_in_progress">В работе</string>
+    <string name="suggestion_stage_done">Готово</string>
+    <string name="suggestion_stage_rejected">Отклонено</string>
+    <string name="suggestion_stage_deferred">Отложено</string>
+    <string name="suggestion_detail_title">Обращение №%1$d</string>
+    <string name="suggestion_detail_stage_header">Текущий этап</string>
+    <string name="suggestion_detail_idea_header">Ваша идея</string>
+    <string name="suggestion_detail_sent">Отправлено %1$s</string>
+    <string name="suggestion_detail_images_header">Вложения</string>
+    <string name="suggestion_detail_history_header">История</string>
+    <string name="suggestion_detail_history_empty">Пока без изменений</string>
+    <string name="suggestion_detail_missing_title">Обращение не найдено</string>
+    <string name="suggestion_detail_missing_body">Возможно, оно было удалено</string>
+    <string name="suggestion_image_description">Скриншот к обращению</string>
+
+    <string name="terms_title">Условия использования</string>
+    <string name="terms_subtitle">Правила и ответственность</string>
+    <string name="terms_updated">Обновлено 16 августа 2026</string>
+    <string name="terms_intro">Пользуясь Bonch Hub, вы соглашаетесь с условиями ниже. Они описывают, что делает приложение, за что отвечаете вы и что происходит с вашими данными.</string>
+
+    <string name="terms_1_title">1. Назначение приложения</string>
+    <string name="terms_1_body">Bonch Hub помогает студентам и сотрудникам СПбГУТ работать с расписанием, учебными данными, профилем и другими сервисами университета. Приложение — вспомогательный инструмент и не заменяет официальные распоряжения и объявления университета.</string>
+
+    <string name="terms_2_title">2. Аккаунт и вход</string>
+    <string name="terms_2_body">Личные разделы открываются после входа с логином и паролем от личного кабинета СПбГУТ. При входе они передаются на %1$s. Приложение хранит их на устройстве в зашифрованном виде, чтобы обращаться к личному кабинету напрямую, и удаляет при выходе. Используйте только сборки и серверы, которым доверяете.</string>
+
+    <string name="terms_3_title">3. Пользовательский контент</string>
+    <string name="terms_3_body">В приложении есть функции с пользовательским контентом: профиль, статус, отзывы о преподавателях, жалобы, фотографии и другие материалы, которые вы создаёте, отправляете или публикуете. Вы отвечаете за свой контент и подтверждаете, что имеете право его размещать.</string>
+
+    <string name="terms_4_title">4. Недопустимый контент</string>
+    <string name="terms_4_body">Запрещено публиковать оскорбительный, дискриминационный, угрожающий, сексуализированный, спамный, незаконный, вводящий в заблуждение или нарушающий права других лиц контент. Также запрещены травля, домогательства, выдача себя за другого человека, попытки обойти модерацию и любые формы злоупотребления сервисом.</string>
+
+    <string name="terms_5_title">5. Фильтрация и модерация</string>
+    <string name="terms_5_body">Мы применяем автоматическую и ручную проверку нежелательного контента, включая тексты, изображения, жалобы пользователей и признаки злоупотребления. Контент, нарушающий эти условия, может быть скрыт, удалён или ограничен без предварительного уведомления.</string>
+
+    <string name="terms_6_title">6. Жалобы</string>
+    <string name="terms_6_body">Нежелательный контент можно отметить через доступный в приложении механизм жалобы. Жалоба передаётся разработчику для проверки. Мы рассматриваем такие сообщения в течение 24 часов и принимаем меры, включая удаление контента и блокировку разместившего его пользователя.</string>
+
+    <string name="terms_7_title">7. Блокировка нарушителей</string>
+    <string name="terms_7_body">Вы можете заблокировать другого пользователя. После блокировки его контент немедленно перестаёт показываться вам, а разработчик получает уведомление для проверки и принятия дополнительных мер.</string>
+
+    <string name="terms_8_title">8. Данные и конфиденциальность</string>
+    <string name="terms_8_body">Приложение обрабатывает данные, необходимые для работы функций: профиль, расписание, настройки и сведения, которые вы сами добавляете или подтверждаете. Мы не продаём персональные данные. Разрешения можно изменить в настройках Android, а аккаунт — удалить в настройках профиля.</string>
+
+    <string name="terms_9_title">9. Учебная информация</string>
+    <string name="terms_9_body">Расписание, аудитории, оценки и другие учебные данные приходят из систем университета и могут обновляться с задержкой или содержать неточности. Перед важными действиями сверяйтесь с официальными источниками университета.</string>
+
+    <string name="terms_10_title">10. Уведомления</string>
+    <string name="terms_10_body">Приложение может отправлять уведомления о занятиях и связанных событиях только с вашего разрешения. Разрешение отключается в системных настройках Android или внутри приложения, если такая настройка доступна.</string>
+
+    <string name="terms_11_title">11. Обновления</string>
+    <string name="terms_11_body">Обновления этой сборки выпускает её автор. Старые версии со временем могут перестать корректно работать с сервером.</string>
+
+    <string name="terms_12_title">12. Ограничение ответственности</string>
+    <string name="terms_12_body">Сервис предоставляется по принципу «как есть». Мы стремимся поддерживать стабильную работу приложения, но не гарантируем отсутствие ошибок, перерывов в доступности или точность данных из внешних систем.</string>
+
+    <string name="terms_13_title">13. Изменение условий и поддержка</string>
+    <string name="terms_13_body">Мы можем обновлять эти условия при изменении функций приложения, требований закона или правил платформы. Продолжение использования означает согласие с новой редакцией. По вопросам работы приложения, удаления аккаунта или обработки данных напишите через «Предложить улучшение» или автору сборки.</string>
+
+    <string name="about_title">О приложении</string>
+    <string name="about_subtitle">Исходный код и правовая информация</string>
+    <string name="about_section_developer">Проект</string>
+    <string name="about_source_code">GitHub</string>
+    <string name="about_source_code_subtitle">Исходный код и обсуждение</string>
+    <string name="about_section_legal">Правовая информация</string>
+
+    <string name="notifications_empty_title">Настройки недоступны</string>
+    <string name="notifications_empty_body">Войдите в личный кабинет, чтобы выбрать, о чём приложение предупреждает.</string>
+
+    <string name="notifications_master">Все уведомления</string>
+    <string name="notifications_master_subtitle">Главный выключатель</string>
+    <string name="notifications_master_footer">Выключит всё сразу — и то, что присылает сервер, и напоминания, которые приложение показывает само.</string>
+
+    <string name="notifications_permission_title">Android не пропускает уведомления</string>
+    <string name="notifications_permission_body">Приложению не разрешено их показывать, поэтому настройки ниже пока ни на что не влияют.</string>
+    <string name="notifications_permission_action">Разрешить</string>
+
+    <string name="notifications_remote_unavailable">В этой сборке не настроен сервис доставки, поэтому уведомления с сервера не приходят. Напоминания о парах и сводки работают — их показывает само приложение.</string>
+
+    <string name="notifications_section_lessons">Занятия</string>
+    <string name="notifications_lesson_reminder">Напоминание о паре</string>
+    <string name="notifications_lesson_reminder_subtitle">Перед началом занятия</string>
+    <string name="notifications_lesson_reminder_offset">Предупреждать</string>
+    <string name="notifications_schedule_changes">Изменения расписания</string>
+    <string name="notifications_schedule_changes_subtitle">Когда вуз обновил неделю</string>
+    <string name="notifications_lessons_footer">Напоминание составляется на этом устройстве из загруженного расписания выбранной группы, поэтому работает и без интернета. Об изменениях сообщает сервер.</string>
+
+    <string name="notifications_section_cabinet">Личный кабинет</string>
+    <string name="notifications_cabinet_messages">От преподавателей</string>
+    <string name="notifications_cabinet_messages_subtitle">Новое письмо в кабинете</string>
+    <string name="notifications_new_grades">Новые оценки</string>
+    <string name="notifications_new_grades_subtitle">Появилась запись в зачётке</string>
+    <string name="notifications_attestations">Аттестация</string>
+    <string name="notifications_attestations_subtitle">Обновились результаты</string>
+    <string name="notifications_group_files">Файлы группы</string>
+    <string name="notifications_group_files_subtitle">Выложили новый файл</string>
+    <string name="notifications_auto_attendance">Автопосещение</string>
+    <string name="notifications_auto_attendance_subtitle">Приложение отметило вас на паре</string>
+    <string name="notifications_cabinet_footer">Сервер сам заходит в личный кабинет и сравнивает с тем, что видел в прошлый раз, — поэтому уведомление приходит, даже когда приложение закрыто. Выключить сами отметки посещаемости можно в разделе «Университет»: этот тумблер убирает только сообщения о них.</string>
+
+    <string name="notifications_section_messages">Сообщения</string>
+    <string name="notifications_messenger">Мессенджер</string>
+    <string name="notifications_messenger_subtitle">Личные сообщения в приложении</string>
+    <string name="notifications_show_text">Показывать текст</string>
+    <string name="notifications_show_text_subtitle">В самом уведомлении</string>
+    <string name="notifications_messages_footer">Когда показ текста выключен, уведомление сообщает только о том, что сообщение пришло. Это относится и к письмам из личного кабинета.</string>
+
+    <string name="notifications_section_reviews">Отзывы и предложения</string>
+    <string name="notifications_review_replies">Ответы на мои отзывы</string>
+    <string name="notifications_suggestion_status">Ответы на предложения</string>
+    <string name="notifications_suggestion_status_subtitle">Когда идею приняли, взяли в работу или отклонили</string>
+    <string name="notifications_review_replies_subtitle">Комментарии других студентов</string>
+
+    <string name="notifications_section_summaries">Сводки</string>
+    <string name="notifications_day_summary">Сводка на день</string>
+    <string name="notifications_day_summary_subtitle">Утром — что сегодня</string>
+    <string name="notifications_day_summary_time">Время</string>
+    <string name="notifications_week_summary">Сводка на неделю</string>
+    <string name="notifications_week_summary_subtitle">Что ждёт на следующей неделе</string>
+    <string name="notifications_week_summary_when">День и время</string>
+    <string name="notifications_week_summary_value">%1$s, %2$s</string>
+    <string name="notifications_week_summary_footer">Сводка описывает неделю, которая начнётся после неё. По умолчанию — суббота: занятия идут с понедельника по субботу, так что вечер субботы приходится не на середину учебной недели.</string>
+    <string name="notifications_summaries_footer">Сводки собираются на этом устройстве из загруженного расписания. Если занятий нет, уведомление не приходит.</string>
+
+    <string name="notifications_section_quiet">Не беспокоить</string>
+    <string name="notifications_quiet">Тихие часы</string>
+    <string name="notifications_quiet_subtitle">Без звука в выбранное время</string>
+    <string name="notifications_quiet_window">Промежуток</string>
+    <string name="notifications_quiet_window_value">с %1$s до %2$s</string>
+    <string name="notifications_quiet_from">С какого времени</string>
+    <string name="notifications_quiet_until">До какого времени</string>
+    <string name="notifications_quiet_footer">В это время уведомления приходят молча, а не пропадают: оценка, появившаяся ночью, останется в шторке до утра.</string>
+
+    <string name="notifications_reminder_starts_at">Начало в %1$s</string>
+    <string name="notifications_day_summary_title">Расписание на сегодня</string>
+    <string name="notifications_week_summary_title">Расписание на неделю</string>
+    <string name="notifications_summary_first_at">%1$s в %2$s</string>
+
+    <string name="notifications_channel_lessons">Напоминания о парах</string>
+    <string name="notifications_channel_lessons_description">Перед началом занятия</string>
+    <string name="notifications_channel_schedule_changes">Изменения расписания</string>
+    <string name="notifications_channel_schedule_changes_description">Когда вуз обновил неделю</string>
+    <string name="notifications_channel_cabinet_messages">Сообщения от преподавателей</string>
+    <string name="notifications_channel_cabinet_messages_description">Новые письма в личном кабинете</string>
+    <string name="notifications_channel_grades">Оценки</string>
+    <string name="notifications_channel_grades_description">Новые записи в зачётке</string>
+    <string name="notifications_channel_attestations">Аттестация</string>
+    <string name="notifications_channel_attestations_description">Результаты аттестации</string>
+    <string name="notifications_channel_group_files">Файлы группы</string>
+    <string name="notifications_channel_group_files_description">Новые файлы для вашей группы</string>
+    <string name="notifications_channel_auto_attendance">Автопосещение</string>
+    <string name="notifications_channel_auto_attendance_description">Подтверждение, что приложение отметило вас на занятии</string>
+    <string name="notifications_channel_messenger">Мессенджер</string>
+    <string name="notifications_channel_messenger_description">Личные сообщения в приложении</string>
+    <string name="notifications_channel_reviews">Отзывы</string>
+    <string name="notifications_channel_reviews_description">Ответы на ваши отзывы о преподавателях</string>
+    <string name="notifications_channel_summaries">Сводки</string>
+    <string name="notifications_channel_summaries_description">Расписание на день и на неделю</string>
+    <string name="notifications_channel_suggestions">Предложения</string>
+    <string name="notifications_channel_suggestions_description">Что стало с вашими идеями и сообщениями об ошибках</string>
+    <string name="notifications_channel_dating">Знакомства</string>
+    <string name="notifications_channel_dating_description">Лайки вашей анкете и взаимные симпатии</string>
+    <string name="notifications_section_dating">Знакомства</string>
+    <string name="notifications_dating">Лайки</string>
+    <string name="notifications_dating_subtitle">Новые лайки и взаимность</string>
+    <string name="notifications_channel_announcements">Объявления</string>
+    <string name="notifications_channel_announcements_description">Сообщения от разработчика</string>
+
+    <string name="announcement_eyebrow">Объявление</string>
+    <string name="announcement_dismiss">Скрыть объявление</string>
+    <string name="announcement_more">Подробнее</string>
+    <string name="announcement_follow">Перейти</string>
+    <string name="announcement_open_site">Открыть %1$s</string>
+    <string name="announcement_done">Прочитано</string>
+
+    <plurals name="notifications_minutes_before">
+        <item quantity="one">за %1$d минуту</item>
+        <item quantity="few">за %1$d минуты</item>
+        <item quantity="many">за %1$d минут</item>
+        <item quantity="other">за %1$d минуты</item>
+    </plurals>
+    <plurals name="notifications_summary_count">
+        <item quantity="one">%1$d занятие</item>
+        <item quantity="few">%1$d занятия</item>
+        <item quantity="many">%1$d занятий</item>
+        <item quantity="other">%1$d занятия</item>
+    </plurals>
+
+    <string name="messages_section_users">Пользователи</string>
+    <string name="messages_section_teachers">Преподаватели</string>
+    <string name="messages_new_chat">Написать</string>
+    <string name="messages_new_chat_title">Кому написать</string>
+    <string name="messages_signed_out_title">Войдите, чтобы переписываться</string>
+    <string name="messages_signed_out_body">Сообщения привязаны к аккаунту: без входа в личный кабинет их негде хранить и некому доставлять.</string>
+    <string name="messages_sign_in">Войти</string>
+    <string name="messages_empty_title">Пока нет переписок</string>
+    <string name="messages_empty_body">Найдите однокурсника в списке студентов и напишите первым.</string>
+    <string name="messages_preview_own">Вы: %1$s</string>
+    <string name="messages_unread_badge">Непрочитанные сообщения</string>
+
+    <string name="chat_title_fallback">Чат</string>
+    <string name="chat_actions">Действия с чатом</string>
+    <string name="chat_connecting">Подключение…</string>
+    <string name="chat_composer_placeholder">Сообщение…</string>
+    <string name="chat_composer_counter">%1$d из %2$d</string>
+    <string name="chat_editing">Изменение сообщения</string>
+    <string name="chat_message_deleted">Сообщение удалено</string>
+    <string name="chat_message_empty">Пустое сообщение</string>
+    <string name="chat_message_edited">изменено</string>
+    <string name="chat_day_today">Сегодня</string>
+    <string name="chat_day_yesterday">Вчера</string>
+    <string name="chat_jump_to_newest">К последним сообщениям</string>
+    <string name="chat_empty_title">Здесь пока пусто</string>
+    <string name="chat_empty_body">Напишите первое сообщение — %1$s увидит его сразу.</string>
+    <string name="chat_blocked_notice">Вы заблокировали этого пользователя</string>
+    <string name="chat_peer_deleted_notice">Аккаунт удалён — писать больше некому</string>
+
+    <string name="chat_action_send">Отправить</string>
+    <string name="chat_action_save">Сохранить</string>
+    <string name="chat_action_cancel_edit">Отменить изменение</string>
+    <string name="chat_action_cancel_reply">Отменить ответ</string>
+    <string name="chat_action_reply">Ответить</string>
+    <string name="chat_quote_not_found">Исходное сообщение не найдено</string>
+    <string name="chat_unseen_reaction_text">Реакция %1$s на «%2$s»</string>
+    <string name="chat_unseen_reaction_message">Реакция %1$s на ваше сообщение</string>
+    <string name="chat_unseen_reaction_photo">Реакция %1$s на ваше фото</string>
+    <string name="chat_unseen_reaction_video">Реакция %1$s на ваше видео</string>
+    <string name="chat_unseen_reaction_album">Реакция %1$s на ваш альбом</string>
+    <string name="chat_unseen_reaction_badge">Новая реакция</string>
+    <string name="chat_action_copy">Копировать</string>
+    <string name="message_action_select_text">Выделить текст</string>
+    <string name="message_action_copy_link">Копировать ссылку</string>
+    <string name="message_action_copy_links">Копировать ссылки</string>
+    <string name="message_action_copy_text">Скопировать текст сообщения</string>
+    <string name="chat_action_edit">Изменить</string>
+    <string name="chat_action_delete">Удалить</string>
+    <string name="chat_action_open_profile">Профиль</string>
+    <string name="chat_action_mute">Отключить уведомления</string>
+    <string name="chat_action_unmute">Включить уведомления</string>
+    <string name="chat_action_block">Заблокировать</string>
+    <string name="chat_action_unblock">Разблокировать</string>
+    <string name="chat_action_delete_chat">Удалить чат</string>
+    <string name="chat_delete_confirm_title">Удалить переписку?</string>
+    <string name="chat_delete_confirm_body">Сообщения исчезнут с этого устройства. Если вам напишут снова, переписка появится заново.</string>
+    <string name="chat_block_confirm_title">Заблокировать собеседника?</string>
+    <string name="chat_block_confirm_body">Вы перестанете получать сообщения от этого человека, а он не сможет вам написать. Разблокировать можно в любой момент.</string>
+
+    <string name="chat_state_sent">Отправлено</string>
+    <string name="chat_state_delivered">Доставлено</string>
+    <string name="chat_state_read">Прочитано</string>
+    <string name="chat_state_failed">Не отправлено — нажмите, чтобы повторить</string>
+
+    <string name="chat_photo">Фото</string>
+    <string name="chat_editing_caption">Редактирование подписи</string>
+    <string name="chat_action_attach">Прикрепить фото</string>
+    <string name="chat_action_retry">Повторить</string>
+    <string name="chat_attach_gallery">Фото или видео</string>
+    <string name="chat_attach_camera">Снять фото</string>
+    <string name="chat_attach_video_camera">Снять видео</string>
+    <string name="chat_photo_preparing">Подготовка…</string>
+    <string name="chat_photo_caption_placeholder">Подпись…</string>
+    <string name="chat_photo_remove">Убрать фото</string>
+    <string name="chat_photo_cancel">Отменить отправку</string>
+    <string name="chat_photo_add">Добавить фото</string>
+    <string name="chat_photo_limit">В одном сообщении — не больше 10 фото.</string>
+    <string name="chat_photo_read_failed">Не удалось прочитать фото. Попробуйте другое.</string>
+    <string name="chat_photo_move_earlier">Переместить раньше</string>
+    <string name="chat_photo_move_later">Переместить позже</string>
+    <string name="chat_viewer_you">Вы</string>
+    <string name="chat_viewer_subtitle">%1$s · %2$s</string>
+    <string name="chat_viewer_save">Сохранить в галерею</string>
+    <string name="chat_viewer_saved">Сохранено в галерею</string>
+    <string name="chat_viewer_save_failed">Не удалось сохранить фото</string>
+    <string name="chat_viewer_delete">Удалить сообщение</string>
+    <string name="chat_album_delete_title">Удалить сообщение?</string>
+    <string name="chat_album_delete_body_album">Сообщение с альбомом исчезнет у обоих.</string>
+    <string name="chat_album_delete_body_photo">Сообщение с фото исчезнет у обоих.</string>
+    <string name="chat_album_delete_body_album_group">Сообщение с альбомом исчезнет у всех участников группы.</string>
+    <string name="chat_album_delete_body_photo_group">Сообщение с фото исчезнет у всех участников группы.</string>
+    <string name="chat_album_delete_body_video">Сообщение с видео исчезнет у обоих.</string>
+    <string name="chat_album_delete_body_video_group">Сообщение с видео исчезнет у всех участников группы.</string>
+    <string name="chat_video">Видео</string>
+    <string name="chat_video_remove">Убрать видео</string>
+    <string name="chat_video_save_failed">Не удалось сохранить видео</string>
+
+    <string name="teacher_chats_empty_title">Писем нет</string>
+    <string name="teacher_chats_empty_body">Здесь появятся сообщения из личного кабинета — и те, что вы отправили преподавателям.</string>
+    <string name="teacher_chats_signed_out_title">Нужен личный кабинет</string>
+    <string name="teacher_chats_signed_out_body">Письма приходят из ЛК СПбГУТ, поэтому раздел работает только после входа.</string>
+    <string name="teacher_chats_group_files">Файлы группы</string>
+    <string name="teacher_chats_compose">Написать преподавателю</string>
+    <string name="teacher_chats_no_reply">Этому адресату личный кабинет не разрешает писать</string>
+    <string name="teacher_chats_open_teacher">Открыть карточку преподавателя</string>
+    <string name="teacher_chats_loading_body">Загружаем текст письма…</string>
+    <string name="teacher_chats_body_unavailable">Личный кабинет не отдал текст письма</string>
+    <string name="teacher_chats_attachment">Вложение</string>
+    <string name="teacher_chats_attachment_unavailable">Ссылка недоступна</string>
+    <string name="teacher_chats_sent">Письмо отправлено преподавателю %1$s</string>
+    <string name="teacher_chats_reply">Ответить</string>
+
+    <string name="teacher_compose_title">Новое письмо</string>
+    <string name="teacher_compose_recipient">Кому</string>
+    <string name="teacher_compose_recipient_title">Выберите адресата</string>
+    <string name="teacher_compose_letter_header">Письмо</string>
+    <string name="teacher_compose_attachments_header">Вложения</string>
+    <string name="teacher_compose_sent_title">Письмо ушло</string>
+    <string name="teacher_compose_error_recipient">Выберите, кому написать</string>
+    <string name="teacher_compose_recipient_hint">Выберите преподавателя</string>
+    <string name="teacher_compose_subject">Тема</string>
+    <string name="teacher_compose_text">Текст письма</string>
+    <string name="teacher_compose_attach">Прикрепить файл</string>
+    <string name="teacher_compose_send">Отправить</string>
+    <string name="teacher_compose_remove_attachment">Убрать вложение</string>
+    <string name="teacher_compose_rules">Не больше 5 МБ на файл. Допустимые форматы: doc, docx, rtf, txt, pdf, xls, xlsx, jpg, png.</string>
+    <string name="teacher_compose_error_subject">Тема письма обязательна</string>
+    <string name="teacher_compose_error_empty">Нужен текст письма или хотя бы один файл</string>
+    <string name="teacher_compose_error_extension">%1$s: такой формат личный кабинет не примет</string>
+    <string name="teacher_compose_error_size">%1$s: файл больше 5 МБ</string>
+    <string name="teacher_compose_error_send">Не удалось отправить письмо</string>
+    <string name="teacher_compose_maybe_sent">ЛК не ответил вовремя — письмо могло уйти. Проверьте «Отправленные», прежде чем отправлять ещё раз</string>
+    <string name="teacher_compose_error_read">Не удалось прочитать выбранные файлы. Выберите их заново.</string>
+    <string name="teacher_compose_no_recipients">Личный кабинет не предложил ни одного адресата</string>
+
+    <string name="group_files_title">Файлы группы</string>
+    <string name="group_files_empty_title">Файлов пока нет</string>
+    <string name="group_files_empty_body">Здесь появятся материалы, которые преподаватели присылают вашей группе.</string>
+    <string name="group_files_search">Поиск по файлам</string>
+    <string name="group_files_display">Сортировка и группировка</string>
+    <string name="group_files_sort">Сортировка</string>
+    <string name="group_files_sort_newest">Сначала новые</string>
+    <string name="group_files_sort_oldest">Сначала старые</string>
+    <string name="group_files_sort_name">По имени файла</string>
+    <string name="group_files_sort_sender">По преподавателю</string>
+    <string name="group_files_grouping">Группировка</string>
+    <string name="group_files_grouping_date">По дате</string>
+    <string name="group_files_grouping_subject">По теме</string>
+    <string name="group_files_grouping_sender">По преподавателю</string>
+    <string name="group_files_grouping_none">Без группировки</string>
+    <string name="group_files_kind_all">Все</string>
+    <string name="group_files_kind_pdf">PDF</string>
+    <string name="group_files_kind_document">Документы</string>
+    <string name="group_files_kind_spreadsheet">Таблицы</string>
+    <string name="group_files_kind_presentation">Презентации</string>
+    <string name="group_files_kind_image">Изображения</string>
+    <string name="group_files_kind_media">Медиа</string>
+    <string name="group_files_kind_archive">Архивы</string>
+    <string name="group_files_kind_text">Текст</string>
+    <string name="group_files_kind_other">Прочее</string>
+    <string name="group_files_kind_link">Ссылки</string>
+    <string name="group_files_message_more">ещё</string>
+    <string name="group_files_message_collapse">Свернуть</string>
+    <string name="group_files_message_expand_label">Показать сообщение полностью</string>
+    <string name="group_files_message_collapse_label">Свернуть сообщение</string>
+    <string name="group_files_links_copied">Ссылки скопированы</string>
+    <string name="group_files_heading_today">Сегодня</string>
+    <string name="group_files_heading_yesterday">Вчера</string>
+    <string name="group_files_heading_undated">Без даты</string>
+    <string name="group_files_heading_no_subject">Без темы</string>
+    <string name="group_files_heading_no_sender">Отправитель не указан</string>
+    <string name="group_files_stamp_yesterday">Вчера</string>
+    <string name="group_files_nothing_found">Ничего не найдено</string>
+    <string name="group_files_nothing_found_body">Файлов по запросу «%1$s» нет.</string>
+    <string name="group_files_nothing_found_in_kind">Среди файлов «%2$s» по запросу «%1$s» ничего нет.</string>
+    <string name="group_files_search_all_kinds">Искать среди всех</string>
+    <string name="group_files_nothing_fits">Ничего не подошло</string>
+    <string name="group_files_nothing_in_kind">Файлов выбранного типа в списке нет.</string>
+    <string name="group_files_teachers">Преподаватели</string>
+    <string name="group_files_sender_clear">Убрать фильтр «%1$s»</string>
+    <string name="group_files_sender_missed">Этот преподаватель ещё не присылал файлы вашей группе.</string>
+    <string name="group_files_show_all">Все файлы группы</string>
+    <string name="group_files_summary">%1$s · обновлено %2$s</string>
+    <string name="group_files_open">Открыть файл</string>
+    <string name="group_files_action_open">Открыть</string>
+    <string name="group_files_action_share">Поделиться файлом</string>
+    <string name="group_files_action_copy_link">Скопировать ссылку</string>
+    <string name="group_files_action_browser">Открыть в браузере</string>
+    <string name="group_files_fetch_failed">Не удалось скачать файл. Проверьте подключение и попробуйте снова.</string>
+    <string name="group_files_no_viewer">На телефоне нет приложения, которое открывает такие файлы</string>
+    <string name="group_files_link_copied">Ссылка скопирована</string>
+    <string name="group_files_text_copied">Текст скопирован</string>
+    <string name="group_files_select">Выбрать файлы</string>
+    <string name="group_files_select_all">Выбрать все</string>
+    <string name="group_files_select_prompt">Выберите файлы</string>
+    <string name="group_files_selected">Выбрано: %1$d</string>
+    <string name="group_files_action_select">Выбрать несколько</string>
+    <string name="group_files_action_save">Скачать на телефон</string>
+    <string name="group_files_action_save_detail">В «%1$s»</string>
+    <string name="group_files_save">Скачать</string>
+    <string name="group_files_save_nothing_new">Уже на телефоне</string>
+    <string name="group_files_saved">Скачано</string>
+    <string name="group_files_queued">В очереди на скачивание</string>
+    <string name="group_files_folder_to">Сохранить в «%1$s»</string>
+    <string name="group_files_folder_change">Изменить</string>
+    <string name="group_files_folder_title">Куда сохранять файлы</string>
+    <string name="group_files_folder_body">Скачанные файлы видны в «Файлах» и любых других приложениях, даже без интернета.</string>
+    <string name="group_files_folder_downloads">Загрузки</string>
+    <string name="group_files_folder_picked">Выбранная папка</string>
+    <string name="group_files_folder_pick">Выбрать другую папку</string>
+    <string name="group_files_folder_refused">Эта папка не разрешает сохранять в неё файлы. Выберите другую.</string>
+    <string name="group_files_folder_unavailable">Папка для сохранения больше недоступна. Выберите другую.</string>
+    <string name="group_files_folder_unavailable_action">Выбрать</string>
+    <string name="group_files_saving_cancel">Отменить</string>
+    <string name="group_files_saving_progress">Скачивание: %1$d из %2$d</string>
+    <string name="group_files_saved_partly">Сохранено %1$d из %2$d.</string>
+    <string name="group_files_saved_one">Файл сохранён в «%1$s»</string>
+
+    <string name="navigator_loading">Загружаем схему корпуса</string>
+    <string name="navigator_unavailable_title">Схема недоступна</string>
+    <string name="navigator_unavailable_body">Не удалось прочитать схему корпуса. Она поставляется вместе с приложением — попробуйте обновить его.</string>
+    <string name="navigator_close">Закрыть</string>
+
+    <string name="navigator_campus_title">Здание</string>
+    <string name="navigator_campus_university">Университет</string>
+    <string name="navigator_campus_university_address">пр. Большевиков, 22</string>
+    <string name="navigator_campus_college">Колледж</string>
+    <string name="navigator_campus_college_address">наб. реки Мойки, 61</string>
+
+    <string name="navigator_search_hint">Аудитория, кафедра, буфет</string>
+    <string name="navigator_no_results_title">Ничего не нашлось</string>
+    <string name="navigator_no_results_body">По запросу «%1$s» нет мест. Попробуйте номер аудитории, «деканат» или фамилию.</string>
+
+    <string name="navigator_section_favorites">Избранное</string>
+    <string name="navigator_section_recents">Недавние</string>
+    <string name="navigator_clear_recents">Очистить</string>
+    <string name="navigator_section_popular">Популярные места</string>
+    <string name="navigator_section_floor">На %1$d этаже</string>
+    <string name="navigator_section_places">Места</string>
+    <string name="navigator_section_people">Сотрудники</string>
+    <string name="navigator_floor_directory">Все помещения %1$d этажа</string>
+    <string name="navigator_floor_directory_title">%1$d этаж: все помещения</string>
+    <plurals name="navigator_places_count">
+        <item quantity="one">%1$d место</item>
+        <item quantity="few">%1$d места</item>
+        <item quantity="many">%1$d мест</item>
+        <item quantity="other">%1$d места</item>
+    </plurals>
+    <string name="navigator_list_empty">Ничего не найдено</string>
+    <string name="navigator_next_lesson">Следующая пара в %1$s</string>
+
+    <string name="navigator_origin">Откуда</string>
+    <string name="navigator_destination">Куда</string>
+    <string name="navigator_origin_subtitle">Откуда начинается маршрут</string>
+    <string name="navigator_destination_subtitle">Куда ведёт маршрут</string>
+    <string name="navigator_origin_placeholder">Выберите начало</string>
+    <string name="navigator_destination_placeholder">Выберите место</string>
+    <string name="navigator_pick_on_map">Указать на карте</string>
+    <string name="navigator_pick_on_map_hint">Коснитесь плана в нужном месте</string>
+    <string name="navigator_lesson_room">Аудитория пары</string>
+    <string name="navigator_lesson_room_fallback">Идущая сейчас пара</string>
+    <string name="navigator_endpoint_default">По умолчанию · %1$s</string>
+    <string name="navigator_endpoint_lesson">Ваша пара · %1$s</string>
+    <string name="navigator_swap">Поменять начало и конец местами</string>
+
+    <string name="navigator_picking_origin_title">Где вы?</string>
+    <string name="navigator_picking_destination_title">Куда идём?</string>
+    <string name="navigator_picking_body">Коснитесь помещения или коридора на карте</string>
+    <string name="navigator_nothing_here">Здесь нет прохода. Коснитесь коридора или помещения.</string>
+
+    <string name="navigator_shortcut_elevators">Лифты</string>
+    <string name="navigator_group_food">Еда</string>
+    <string name="navigator_group_restroom">Туалет</string>
+    <string name="navigator_group_coworking">Коворкинг</string>
+    <string name="navigator_group_library">Библиотека</string>
+    <string name="navigator_group_classroom">Учебная аудитория</string>
+    <string name="navigator_group_transit">Лестница или лифт</string>
+    <string name="navigator_group_sport">Спорт</string>
+    <string name="navigator_group_student">Студенческая организация</string>
+    <string name="navigator_group_student_office">Служба для студентов</string>
+    <string name="navigator_group_lab">Лаборатория</string>
+    <string name="navigator_group_museum">Музей</string>
+    <string name="navigator_group_department">Кафедра</string>
+    <string name="navigator_group_deanery">Деканат</string>
+    <string name="navigator_group_administration">Администрация</string>
+    <string name="navigator_group_entrance">Вход</string>
+    <string name="navigator_group_other">Помещение</string>
+    <string name="navigator_groups_food">Поесть</string>
+    <string name="navigator_groups_restroom">Туалеты</string>
+    <string name="navigator_groups_coworking">Коворкинги</string>
+    <string name="navigator_groups_library">Библиотеки</string>
+    <string name="navigator_groups_classroom">Аудитории</string>
+    <string name="navigator_groups_transit">Лестницы и лифты</string>
+    <string name="navigator_groups_sport">Спорт</string>
+    <string name="navigator_groups_student">Студжизнь</string>
+    <string name="navigator_groups_student_office">Для студентов</string>
+    <string name="navigator_groups_lab">Лаборатории</string>
+    <string name="navigator_groups_museum">Музей</string>
+    <string name="navigator_groups_department">Кафедры</string>
+    <string name="navigator_groups_deanery">Деканаты</string>
+    <string name="navigator_groups_administration">Администрация</string>
+    <string name="navigator_groups_entrance">Вход</string>
+    <string name="navigator_groups_other">Помещения</string>
+
+    <string name="navigator_place_room">Ауд. %1$s</string>
+    <string name="navigator_place_restroom">Туалет</string>
+    <string name="navigator_place_restroom_man">Мужской туалет</string>
+    <string name="navigator_place_restroom_woman">Женский туалет</string>
+    <string name="navigator_place_restroom_inv">Туалет для маломобильных</string>
+    <string name="navigator_place_elevator">Лифт №%1$s</string>
+    <string name="navigator_place_elevator_plain">Лифт</string>
+    <string name="navigator_place_stairs">Лестница</string>
+    <string name="navigator_place_entrance">Главный вход</string>
+    <string name="navigator_place_poi">Помещение</string>
+    <string name="navigator_place_point">Точка на карте</string>
+    <string name="navigator_floor">%1$d этаж</string>
+    <string name="navigator_floor_short">%1$d</string>
+    <string name="navigator_wing">корпус %1$d</string>
+    <string name="navigator_near_room">рядом с ауд. %1$s</string>
+    <string name="navigator_share_text">%1$s, %2$s, %3$s</string>
+
+    <string name="navigator_route_action">Маршрут</string>
+    <string name="navigator_favorite_add">Добавить в избранное</string>
+    <string name="navigator_favorite_remove">Убрать из избранного</string>
+    <string name="navigator_more">Ещё</string>
+    <string name="navigator_route_from">Маршрут отсюда</string>
+    <string name="navigator_share">Поделиться</string>
+    <string name="navigator_fact_room">Аудитория</string>
+    <string name="navigator_fact_floor">Этаж</string>
+    <string name="navigator_fact_wing">Корпус</string>
+    <string name="navigator_fact_state">Состояние</string>
+    <string name="navigator_fact_open">Открыто</string>
+    <string name="navigator_fact_break">Перерыв</string>
+    <string name="navigator_fact_closed">Закрыто</string>
+    <string name="navigator_fact_until">до %1$s</string>
+    <string name="navigator_fact_opens_at">откроется в %1$s</string>
+    <string name="navigator_fact_closed_today">сегодня</string>
+    <string name="navigator_status_out_of_order">Не работает</string>
+    <string name="navigator_status_closed">Закрыто</string>
+    <string name="navigator_section_nearby">Рядом</string>
+    <string name="navigator_section_photos">Фотографии</string>
+    <string name="navigator_aliases">Также</string>
+    <string name="navigator_section_hours">Часы работы</string>
+    <string name="navigator_section_contacts">Контакты</string>
+    <string name="navigator_section_people_here">Кто здесь</string>
+    <string name="navigator_hours_workdays">Пн–Пт</string>
+    <string name="navigator_hours_workdays_saturday">Пн–Сб</string>
+    <string name="navigator_hours_every_day">Ежедневно</string>
+    <string name="navigator_hours_open">Открыто</string>
+    <string name="navigator_hours_reception">Приём студентов</string>
+    <string name="navigator_hours_break">Перерыв</string>
+    <string name="navigator_contact_phone">Телефон</string>
+    <string name="navigator_contact_email">Почта</string>
+    <string name="navigator_contact_telegram">Телеграм</string>
+    <string name="navigator_contact_website">Страница на сайте СПбГУТ</string>
+    <string name="navigator_person_hours">Приём: %1$s</string>
+    <string name="navigator_person_call">Позвонить: %1$s</string>
+    <string name="navigator_person_write">Написать: %1$s</string>
+    <string name="navigator_person_page">Страница на сайте</string>
+    <string name="navigator_nearby_meters">%1$d м</string>
+
+    <string name="navigator_route_title">Маршрут</string>
+    <string name="navigator_route_summary">≈ %1$d мин · %2$d м</string>
+    <string name="navigator_route_to">До «%1$s»</string>
+    <string name="navigator_route_need_destination">Выберите, куда идти</string>
+    <string name="navigator_route_need_origin">Выберите, откуда идти</string>
+    <string name="navigator_step_position">Шаг %1$d из %2$d · %3$s</string>
+    <string name="navigator_step_previous">Предыдущий шаг</string>
+    <string name="navigator_step_next">Следующий шаг</string>
+    <string name="navigator_section_how">Как идти</string>
+    <string name="navigator_mode_optimal">Оптимальный</string>
+    <string name="navigator_mode_stairs">Лестницы</string>
+    <string name="navigator_mode_elevator">Лифт</string>
+    <string name="navigator_mode_optimal_summary">И лестницы, и лифты</string>
+    <string name="navigator_mode_stairs_summary">Без ожидания лифта</string>
+    <string name="navigator_mode_elevator_summary">Без ступенек</string>
+    <string name="navigator_mode_minutes">≈ %1$d мин</string>
+    <string name="navigator_mode_no_path">нет пути</string>
+    <string name="navigator_avoid_outdoor">Не через двор</string>
+    <string name="navigator_avoid_outdoor_subtitle">Только по коридорам</string>
+    <string name="navigator_section_steps">По шагам</string>
+    <string name="navigator_steps_footer">Время и расстояние — ориентировочные.</string>
+    <string name="navigator_route_failed">Маршрут не построен</string>
+    <string name="navigator_step_walk">Дойдите до %1$s</string>
+    <string name="navigator_step_walk_courtyard">Дойдите через внутренний двор до %1$s</string>
+    <string name="navigator_target_stairs_up">лестницы и поднимитесь на %1$d этаж</string>
+    <string name="navigator_target_stairs_down">лестницы и спуститесь на %1$d этаж</string>
+    <string name="navigator_target_elevator_up">лифта №%1$s и поднимитесь на %2$d этаж</string>
+    <string name="navigator_target_elevator_down">лифта №%1$s и спуститесь на %2$d этаж</string>
+    <string name="navigator_target_elevator_plain_up">лифта и поднимитесь на %1$d этаж</string>
+    <string name="navigator_target_elevator_plain_down">лифта и спуститесь на %1$d этаж</string>
+    <string name="navigator_target_arrival">«%1$s»</string>
+    <string name="navigator_step_distance">≈ %1$d м</string>
+    <string name="navigator_route_failed_same">Начало и конец маршрута совпадают.</string>
+    <string name="navigator_route_failed_unknown">Не удалось найти точку на схеме. Попробуйте выбрать её заново.</string>
+    <string name="navigator_route_failed_unreachable">Сюда не добраться. Попробуйте другой режим маршрута.</string>
+    <string name="navigator_route_failed_unreachable_limited">Сюда не добраться %1$s. Попробуйте другой режим маршрута.</string>
+    <string name="navigator_limit_stairs">только по лестницам</string>
+    <string name="navigator_limit_elevator">только на лифте</string>
+    <string name="navigator_limit_outdoor">не выходя во двор</string>
+    <string name="navigator_limit_join">%1$s и %2$s</string>
+
+    <string name="navigator_locate_unset">Отметить, где вы</string>
+    <string name="navigator_locate_set">Показать начало маршрута</string>
+    <string name="navigator_fit">Показать весь этаж</string>
+    <string name="navigator_fit_route">Показать участок маршрута</string>
+
+    <string name="schedule_changes_action">Изменения расписания</string>
+    <string name="schedule_changes_title">Изменения расписания</string>
+    <plurals name="schedule_changes_badge">
+        <item quantity="one">%1$d новое изменение</item>
+        <item quantity="few">%1$d новых изменения</item>
+        <item quantity="many">%1$d новых изменений</item>
+        <item quantity="other">%1$d новых изменения</item>
+    </plurals>
+    <string name="schedule_changes_empty_title">Изменений нет</string>
+    <string name="schedule_changes_empty_body">Когда вуз поправит расписание вашей группы, здесь появится, что именно изменилось</string>
+    <string name="schedule_changes_no_group_title">Группа не выбрана</string>
+    <string name="schedule_changes_no_group_body">Выберите группу на вкладке расписания, и её изменения появятся здесь</string>
+    <string name="schedule_changes_note">Сервер сам сверяет расписание группы с сайтом вуза и хранит найденные изменения 30 дней. Уведомления о них можно отключить в профиле, в настройках уведомлений.</string>
+    <string name="schedule_changes_new">Новое</string>
+    <string name="schedule_changes_kind_added">Новая пара</string>
+    <string name="schedule_changes_kind_removed">Пара отменена</string>
+    <string name="schedule_changes_kind_replaced">Замена пары</string>
+    <string name="schedule_changes_kind_moved">Перенос пары</string>
+    <string name="schedule_changes_kind_changed">Изменение</string>
+    <string name="schedule_changes_pair">%1$s пара</string>
+    <string name="schedule_changes_room">ауд. %1$s</string>
+    <string name="schedule_changes_field_subject">Предмет</string>
+    <string name="schedule_changes_field_teacher">Преподаватель</string>
+    <string name="schedule_changes_field_room">Аудитория</string>
+    <string name="schedule_changes_field_type">Вид занятия</string>
+    <string name="schedule_changes_field_missing">не указано</string>
+    <string name="schedule_changes_day_today">Сегодня, %1$s</string>
+    <string name="schedule_changes_day_tomorrow">Завтра, %1$s</string>
+    <string name="schedule_changes_day_yesterday">Вчера, %1$s</string>
+    <string name="schedule_changes_day_undated">Без даты</string>
+    <string name="schedule_changes_unknown_subject">Занятие</string>
+
+    <string name="widget_next_lesson_label">Следующая пара</string>
+    <string name="widget_next_lesson_description">Ближайшее занятие с обратным отсчётом</string>
+    <string name="widget_today_label">Расписание на день</string>
+    <string name="widget_today_description">Пары на сегодня, а вечером — на завтра</string>
+    <string name="widget_before_start">До начала</string>
+    <string name="widget_before_end">До конца</string>
+    <string name="widget_day_today">Сегодня</string>
+    <string name="widget_day_tomorrow">Завтра</string>
+    <string name="widget_no_lessons">Пар нет</string>
+    <string name="widget_no_lessons_hint">Можно выдохнуть</string>
+    <string name="widget_no_group">Группа не выбрана</string>
+    <string name="widget_no_group_hint">Откройте приложение и выберите группу</string>
+    <string name="widget_no_data">Расписание ещё не загружено</string>
+    <string name="widget_no_data_hint">Откройте приложение, чтобы обновить</string>
+    <string name="widget_pair_number">%1$s пара</string>
+    <string name="widget_pair_mark">№%1$s</string>
+    <string name="widget_lesson_running">Идёт сейчас</string>
+    <string name="widget_until">до %1$s</string>
+    <string name="widget_attendance_marked">Отмечено</string>
+    <string name="widget_attendance_automatic">Автоотметка</string>
+    <string name="widget_attendance_open">Можно отметиться</string>
+    <string name="widget_attendance_open_short">Отметьтесь</string>
+    <string name="widget_day_line">%1$s · %2$s</string>
+    <string name="widget_lessons_more_until">%1$s · до %2$s</string>
+
+    <string name="widget_config_title">Настройка виджета</string>
+    <string name="widget_config_live_hint">Изменения сразу появляются на рабочем столе</string>
+    <string name="widget_config_done">Готово</string>
+    <string name="widget_config_section_look">Оформление</string>
+    <string name="widget_config_section_content">Что показывать</string>
+    <string name="widget_config_background">Фон</string>
+    <string name="widget_config_background_solid">Обычный</string>
+    <string name="widget_config_background_translucent">Полупрозрачный</string>
+    <string name="widget_config_background_transparent">Прозрачный</string>
+    <string name="widget_config_theme">Цвета</string>
+    <string name="widget_config_theme_app">Авто</string>
+    <string name="widget_config_theme_light">Светлые</string>
+    <string name="widget_config_theme_dark">Тёмные</string>
+    <string name="widget_config_theme_hint">«Авто» — как тема приложения, а на прозрачном фоне — под цвет обоев.</string>
+    <string name="widget_config_teacher">Преподаватель</string>
+    <string name="widget_config_teacher_hint">Если хватает ширины</string>
+    <string name="widget_config_attendance">Отметки о посещении</string>
+    <string name="widget_config_attendance_hint">«Отмечено», «Автоотметка» и открытая отметка</string>
+    <string name="widget_config_countdown">Обратный отсчёт</string>
+    <string name="widget_config_countdown_hint">За час до начала и до конца пары</string>
+    <string name="widget_config_following">Следующие пары</string>
+    <string name="widget_config_following_hint">Под карточкой, если хватает высоты</string>
+    <string name="widget_config_ended">Прошедшие пары</string>
+    <string name="widget_config_ended_hint">Приглушённо над остальными</string>
+    <string name="widget_config_compact">Компактные строки</string>
+    <string name="widget_config_compact_hint">Каждая пара в одну строку — больше пар на небольшом виджете</string>
+    <string name="widget_config_size_hint">Размер меняется на рабочем столе: удерживайте виджет и потяните за рамку. Всё, что не помещается по высоте, виджет сворачивает сам — листать его не нужно.</string>
+
+    <string name="settings_widgets">Виджеты</string>
+    <string name="settings_widgets_none">Не добавлены</string>
+    <string name="settings_widgets_hint">Каждый виджет настраивается отдельно — здесь или долгим нажатием на нём самом.</string>
+    <string name="settings_widgets_placed">На рабочем столе</string>
+    <string name="settings_widgets_add">Добавить на рабочий стол</string>
+    <string name="settings_widgets_add_manual">Удерживайте палец на пустом месте рабочего стола, выберите «Виджеты» и найдите Bonch Hub.</string>
+    <string name="settings_widgets_summary">%1$s · %2$s</string>
+
+    <string name="lk_direct_section">Личный кабинет</string>
+    <string name="lk_direct_switch">Запросы к ЛК с телефона</string>
+    <string name="lk_direct_switch_subtitle">Телефон спрашивает ЛК первым</string>
+    <string name="lk_direct_password">Пароль от ЛК</string>
+    <string name="lk_direct_password_stored">На телефоне</string>
+    <string name="lk_direct_password_missing">Не сохранён</string>
+    <string name="lk_direct_password_rejected">Не подходит — введите новый</string>
+    <string name="lk_direct_degraded">Сервер сейчас не достаёт до ЛК — данные берутся с телефона</string>
+    <string name="lk_direct_footer">Если сервер приложения не может достучаться до ЛК, телефон обращается к ЛК сам — оценки, письма, файлы группы и отметка на паре продолжают работать. С переключателем телефон всегда спрашивает ЛК первым. Пароль хранится только на этом устройстве.</string>
+    <string name="lk_direct_last_success">%1$s Последний ответ ЛК телефону — в %2$s.</string>
+    <string name="lk_direct_last_failure">%1$s Последняя попытка: %2$s</string>
+    <string name="lk_direct_sheet_title">Пароль от ЛК</string>
+    <string name="lk_direct_sheet_subtitle">Данные от личного кабинета</string>
+    <string name="lk_direct_sheet_footer">Телефон войдёт в ЛК, чтобы проверить пароль. Он хранится только на этом устройстве и нужен, чтобы приложение работало, когда сервер не может достучаться до ЛК.</string>
+    <string name="lk_direct_sheet_submit">Проверить и сохранить</string>
+    <string name="lk_direct_error_credentials">Личный кабинет не принял логин или пароль.</string>
+    <string name="lk_direct_error_stored_credentials">Личный кабинет не принял сохранённый на телефоне пароль. Обновите его в строке «Пароль от ЛК».</string>
+    <string name="lk_direct_error_no_credentials">Пароль от личного кабинета на этом телефоне не сохранён.</string>
+    <string name="lk_direct_error_offline">Нет подключения к интернету.</string>
+    <string name="lk_direct_error_blocked">Личный кабинет отклонил запрос с телефона — так бывает с включённым VPN.</string>
+    <string name="lk_direct_error_unreachable">Личный кабинет не отвечает.</string>
+    <string name="lk_direct_error_status">Личный кабинет ответил ошибкой %1$d.</string>
+    <string name="lk_direct_error_unknown">Не удалось связаться с личным кабинетом.</string>
+    <string name="widget_preview_group">ИСТ-2522</string>
+    <string name="widget_preview_day">Сегодня</string>
+    <string name="widget_preview_date">вт, 15 сент.</string>
+    <string name="widget_preview_eyebrow">Сегодня, вт 15 сент.</string>
+    <string name="widget_preview_subject">Теория вероятностей</string>
+    <string name="widget_preview_subject_two">Схемотехника</string>
+    <string name="widget_preview_subject_three">Цифровая обработка сигналов</string>
+    <string name="widget_preview_teacher">Иванова М. А.</string>
+    <string name="widget_preview_room">501/2</string>
+    <string name="widget_preview_room_two">320</string>
+    <string name="widget_preview_room_three">412</string>
+    <string name="widget_preview_type_after">· Лекция</string>
+    <string name="widget_preview_meta">Лекция · Иванова М. А.</string>
+    <string name="widget_preview_meta_two">Практика · Петров С. В.</string>
+    <string name="widget_preview_meta_three">Лабораторная · Орлова Н. П.</string>
+    <string name="widget_preview_time" translatable="false">10:00</string>
+    <string name="widget_preview_time_tail" translatable="false">–11:35</string>
+    <string name="widget_preview_time_end" translatable="false">11:35</string>
+    <string name="widget_preview_time_two" translatable="false">11:45</string>
+    <string name="widget_preview_time_two_end" translatable="false">13:20</string>
+    <string name="widget_preview_time_three" translatable="false">13:30</string>
+    <string name="widget_preview_time_three_end" translatable="false">15:05</string>
+
+    <string name="teacher_contact_write">Написать</string>
+    <string name="teacher_contact_files">Файлы</string>
+    <string name="teacher_contact_checking">Проверяем в личном кабинете</string>
+    <string name="teacher_contact_unavailable">Личный кабинет не даёт написать этому преподавателю.</string>
+    <string name="teacher_contact_check_failed">Не удалось связаться с личным кабинетом</string>
+    <string name="teacher_contact_sign_in_title">Нужен вход</string>
+    <string name="teacher_contact_sign_in_body">Переписка с преподавателями и файлы группы берутся из личного кабинета университета. Войдите, чтобы ими пользоваться.</string>
+    <string name="teacher_contact_sign_in">Войти</string>
+    <string name="teacher_contact_not_now">Не сейчас</string>
+
+    <string name="profile_calendar">Календарь</string>
+    <string name="profile_calendar_subtitle">Пары группы в календаре</string>
+    <string name="profile_calendar_on">Вкл.</string>
+    <string name="profile_calendar_off">Выкл.</string>
+    <string name="calendar_sync_title">Календарь</string>
+    <string name="calendar_sync_hero_title">Расписание в календаре</string>
+    <string name="calendar_sync_hero_body">Пары встанут рядом с вашими делами — в любом календаре на телефоне, с переносами и отменами.</string>
+    <string name="calendar_sync_sample_subject">Высшая математика</string>
+    <string name="calendar_sync_sample_detail">10:45–12:20 · 345/2</string>
+    <string name="calendar_sync_sample_description">Пример события: %1$s, %2$s</string>
+    <string name="calendar_sync_toggle">Пары в календаре</string>
+    <string name="calendar_sync_needs_group">Сначала выберите группу в расписании.</string>
+    <string name="calendar_sync_removed_externally">Календарь удалили в приложении календаря — синхронизация выключена.</string>
+    <string name="calendar_sync_permission_action">Открыть настройки</string>
+    <string name="calendar_sync_permission_footer">Доступ к календарю выключен.</string>
+    <string name="calendar_sync_section_calendar">Календарь</string>
+    <string name="calendar_sync_source">На телефоне · Bonch Hub</string>
+    <string name="calendar_sync_open">Открыть календарь</string>
+    <string name="calendar_sync_now">Обновить сейчас</string>
+    <string name="calendar_sync_section_events">События</string>
+    <string name="calendar_sync_reminder">Напоминание</string>
+    <string name="calendar_sync_reminder_none">Нет</string>
+    <string name="calendar_sync_reminder_hour">За 1 час</string>
+    <string name="calendar_sync_reminder_minutes">За %1$d мин</string>
+    <string name="calendar_sync_notes">Мои заметки к парам</string>
+    <string name="calendar_sync_disable_title">Выключить синхронизацию?</string>
+    <string name="calendar_sync_disable_remove">Удалить календарь</string>
+    <string name="calendar_sync_disable_keep">Оставить календарь</string>
+    <string name="calendar_sync_failed_permission">Нет доступа к календарю</string>
+    <string name="calendar_sync_failed_group">Сначала выберите группу в расписании</string>
+    <string name="calendar_sync_failed_create">Не удалось создать календарь</string>
+    <string name="calendar_sync_failed_write">Не удалось обновить календарь</string>
+    <string name="calendar_sync_google_hint">В Google Календаре пары появятся, когда вы включите аккаунт «Bonch Hub»: Настройки → Управление аккаунтами.</string>
+    <string name="calendar_sync_no_app">На телефоне нет приложения календаря</string>
+    <plurals name="calendar_sync_lessons">
+        <item quantity="one">%1$d пара</item>
+        <item quantity="few">%1$d пары</item>
+        <item quantity="many">%1$d пар</item>
+        <item quantity="other">%1$d пары</item>
+    </plurals>
+    <string name="calendar_sync_calendar_prefix">Пары</string>
+    <string name="calendar_sync_event_pair">%1$s-я пара</string>
+    <string name="calendar_sync_event_teacher">Преподаватель: %1$s</string>
+    <string name="calendar_sync_event_teachers">Преподаватели: %1$s</string>
+    <string name="calendar_sync_event_group">Группа: %1$s</string>
+    <string name="calendar_sync_event_note">Заметка: %1$s</string>
+    <string name="calendar_sync_event_footer">Календарь ведёт Bonch Hub: перенос и отмена пары появятся здесь сами.</string>
+
+    <string name="spotlight_form_submit">Отправить</string>
+    <string name="spotlight_form_sending">Отправляется</string>
+    <string name="spotlight_form_success">Спасибо!</string>
+    <string name="spotlight_form_done">Готово</string>
+    <string name="spotlight_form_checked">Отмечено</string>
+    <string name="spotlight_form_unchecked">Не отмечено</string>
+    <string name="spotlight_form_problem_consent">Без этого не получится отправить.</string>
+    <string name="spotlight_form_problem_choice">Выберите вариант.</string>
+    <string name="spotlight_form_problem_email_required">Впишите почту.</string>
+    <string name="spotlight_form_problem_phone_required">Впишите номер.</string>
+    <string name="spotlight_form_problem_required">Заполните это поле.</string>
+    <plurals name="spotlight_form_problem_too_long">
+        <item quantity="one">Не длиннее %1$d символа.</item>
+        <item quantity="few">Не длиннее %1$d символов.</item>
+        <item quantity="many">Не длиннее %1$d символов.</item>
+        <item quantity="other">Не длиннее %1$d символа.</item>
+    </plurals>
+    <string name="spotlight_form_problem_email_typo">Похоже, в адресе опечатка.</string>
+    <string name="spotlight_form_problem_phone_typo">Похоже, в номере опечатка.</string>
+    <string name="spotlight_form_refusal_closed">Эта форма больше не принимает ответы.</string>
+    <string name="spotlight_form_refusal_server">Сервер не ответил. Попробуйте ещё раз чуть позже.</string>
+    <string name="spotlight_form_refusal_signed_out">Войдите в аккаунт и попробуйте ещё раз.</string>
+    <string name="spotlight_form_refusal_offline">Нет связи. Проверьте интернет и попробуйте ещё раз.</string>
+    <string name="spotlight_form_refusal_failed">Не отправилось. Попробуйте ещё раз.</string>
+
+    <string name="search_field_placeholder">Поиск</string>
+    <string name="search_field_hint">Разделы, настройки, люди и сообщения</string>
+    <string name="search_close">Закрыть поиск</string>
+    <string name="search_clear">Стереть</string>
+    <string name="search_loading">Поиск…</string>
+    <string name="search_recents">Недавние</string>
+    <string name="search_recents_clear">Очистить</string>
+    <string name="search_recent_remove">Убрать из недавних</string>
+    <string name="search_examples">Например</string>
+    <string name="search_example_notifications">уведомления</string>
+    <string name="search_example_record_book">зачётка</string>
+    <string name="search_example_haptics">вибрация</string>
+    <string name="search_top_hit">Лучшее совпадение</string>
+    <string name="search_show_all">Показать все</string>
+    <string name="search_show_all_count">Показать все (%1$d)</string>
+    <string name="search_correction">Показаны результаты для «%1$s»</string>
+    <string name="search_notice_offline">Нет сети — только разделы и настройки.</string>
+    <string name="search_notice_unavailable">Люди и сообщения сейчас не ищутся.</string>
+    <string name="search_partial">Не загрузилось: %1$s.</string>
+    <string name="search_partial_settings">настройки</string>
+    <string name="search_partial_actions">действия</string>
+    <string name="search_partial_people">люди</string>
+    <string name="search_partial_tasks">задачи</string>
+    <string name="search_partial_teachers">преподаватели</string>
+    <string name="search_partial_group">публикации группы</string>
+    <string name="search_partial_messages">сообщения</string>
+    <string name="search_nothing_found">Ничего не нашлось</string>
+    <string name="search_nothing_found_hint">Не хватает раздела или настройки — расскажите, что искали.</string>
+    <string name="search_suggest">Предложить улучшение</string>
+    <string name="search_section_error_offline">Нет соединения. Проверьте интернет и попробуйте ещё раз.</string>
+    <string name="search_section_error">Не удалось загрузить. Попробуйте ещё раз.</string>
+    <string name="search_locked">Нужен вход</string>
+</resources>

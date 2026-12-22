@@ -1,0 +1,13 @@
+[
+  {
+    "faculty_name": "ИКСС",
+    "groups": [
+      { "group_name": "ИКПИ-15", "group_id": 55210 },
+      { "group_name": "ИКТК-11", "group_id": 55211 }
+    ]
+  },
+  {
+    "faculty_name": "ИСиТ",
+    "groups": [{ "group_name": "ИСТ-2522", "group_id": 54873 }]
+  }
+]

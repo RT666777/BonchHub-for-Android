@@ -1,0 +1,211 @@
+{
+    "revision": 2,
+    "updatedAt": "2026-10-25T21:05:51Z",
+    "milestones": [
+        {
+            "id": "v1-9",
+            "title": "Версия 1.9",
+            "stage": "in_progress",
+            "progress": 70,
+            "date": "Когда нибудь",
+            "items": [
+                {
+                    "id": "tasks",
+                    "symbol": "checklist",
+                    "topic": "schedule",
+                    "title": "Задачи к парам",
+                    "details": "Домашка прямо у пары, напоминание и виджет.",
+                    "link": "bonchhub://menu/tasks"
+                },
+                {
+                    "id": "group-compare",
+                    "symbol": "person.2",
+                    "topic": "schedule",
+                    "title": "Сравнение с другой группой",
+                    "details": "Общие перерывы и когда можно уйти домой вместе.",
+                    "link": null
+                },
+                {
+                    "id": "college-moika",
+                    "symbol": "building.2",
+                    "topic": "navigator",
+                    "title": "Колледж на Мойке",
+                    "details": "Второе здание в навигаторе и выбор здания в заголовке.",
+                    "link": "bonchhub://menu/navigator"
+                },
+                {
+                    "id": "teacher-now",
+                    "symbol": "person.crop.rectangle",
+                    "topic": "teachers",
+                    "title": "Где сейчас преподаватель",
+                    "details": "Пометка «на паре» в списке и фильтр по кафедре.",
+                    "link": "bonchhub://menu/teachers"
+                },
+                {
+                    "id": "week-number",
+                    "symbol": "number",
+                    "topic": "schedule",
+                    "title": "Номер учебной недели",
+                    "details": "В шапке расписания.",
+                    "link": null
+                }
+            ]
+        },
+        {
+            "id": "v1-8",
+            "title": "Версия 1.8",
+            "stage": "released",
+            "progress": null,
+            "date": "1 октября",
+            "items": [
+                {
+                    "id": "study-plan",
+                    "symbol": "graduationcap",
+                    "topic": "study",
+                    "title": "Учебный план",
+                    "details": "Предметы по курсам, экзамены и зачёты.",
+                    "link": "bonchhub://menu/study-plan"
+                },
+                {
+                    "id": "review-photos",
+                    "symbol": "photo",
+                    "topic": "teachers",
+                    "title": "Фото в отзывах",
+                    "details": "До 4 фото над текстом отзыва.",
+                    "link": null
+                },
+                {
+                    "id": "map-rotation",
+                    "symbol": "safari",
+                    "topic": "navigator",
+                    "title": "Поворот карты",
+                    "details": "Двумя пальцами, а компас выпрямит её.",
+                    "link": null
+                },
+                {
+                    "id": "profile-wall",
+                    "symbol": "text.bubble",
+                    "topic": "profile",
+                    "title": "Стена в профиле",
+                    "details": "Записи с фото, реакциями и комментариями.",
+                    "link": null
+                },
+                {
+                    "id": "week-view",
+                    "symbol": "calendar",
+                    "topic": "schedule",
+                    "title": "Вся неделя сразу",
+                    "details": "Все дни расписания на одном экране.",
+                    "link": null
+                }
+            ]
+        },
+        {
+            "id": "v1-7",
+            "title": "Версия 1.7",
+            "stage": "released",
+            "progress": null,
+            "date": "16 сентября",
+            "items": [
+                {
+                    "id": "navigator",
+                    "symbol": "map",
+                    "topic": "navigator",
+                    "title": "Навигатор по корпусу",
+                    "details": "Карта этажей и маршрут до аудитории.",
+                    "link": null
+                },
+                {
+                    "id": "semester-progress",
+                    "symbol": "chart.bar.doc.horizontal",
+                    "topic": "study",
+                    "title": "Ход семестра",
+                    "details": "«Лекция 3 из 10» на карточке пары.",
+                    "link": "bonchhub://menu/semester-progress"
+                },
+                {
+                    "id": "awards",
+                    "symbol": "rosette",
+                    "topic": "profile",
+                    "title": "Награды",
+                    "details": "Анимированные медали в профиле.",
+                    "link": null
+                },
+                {
+                    "id": "teacher-tags",
+                    "symbol": "tag",
+                    "topic": "teachers",
+                    "title": "Теги преподавателей",
+                    "details": "Голоса за и против, свои теги.",
+                    "link": null
+                }
+            ]
+        },
+        {
+            "id": "v1-6",
+            "title": "Версия 1.6",
+            "stage": "released",
+            "progress": null,
+            "date": "11 сентября",
+            "items": [
+                {
+                    "id": "wifi",
+                    "symbol": "wifi",
+                    "topic": "other",
+                    "title": "Wi-Fi вуза",
+                    "details": "Подключение одной кнопкой из меню.",
+                    "link": "bonchhub://menu/wifi"
+                },
+                {
+                    "id": "favorite-groups",
+                    "symbol": "star",
+                    "topic": "schedule",
+                    "title": "Избранные группы",
+                    "details": "Быстрый выбор чужого расписания.",
+                    "link": null
+                },
+                {
+                    "id": "online-rail",
+                    "symbol": "circle.fill",
+                    "topic": "messenger",
+                    "title": "Кто сейчас в сети",
+                    "details": "Полка над каталогом профилей.",
+                    "link": null
+                }
+            ]
+        },
+        {
+            "id": "v1-5",
+            "title": "Версия 1.5",
+            "stage": "released",
+            "progress": null,
+            "date": "4 сентября",
+            "items": [
+                {
+                    "id": "schedule-changes",
+                    "symbol": "calendar.badge.clock",
+                    "topic": "schedule",
+                    "title": "Изменения расписания",
+                    "details": "Карточки «было → стало».",
+                    "link": null
+                },
+                {
+                    "id": "room-on-map",
+                    "symbol": "mappin.and.ellipse",
+                    "topic": "navigator",
+                    "title": "Аудитория на карте",
+                    "details": "Из карточки пары — сразу с маршрутом.",
+                    "link": null
+                },
+                {
+                    "id": "group-files",
+                    "symbol": "folder",
+                    "topic": "messenger",
+                    "title": "Файлы группы",
+                    "details": "Открываются кнопкой-папкой в сообщениях.",
+                    "link": "bonchhub://messages/files"
+                }
+            ]
+        }
+    ]
+}

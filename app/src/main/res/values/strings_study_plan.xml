@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="study_plan_search">Дисциплина или код</string>
+    <string name="study_plan_course_all">Все</string>
+    <string name="study_plan_course">%d курс</string>
+    <string name="study_plan_course_semester">%d семестр</string>
+
+    <string name="study_plan_control_filter">Форма контроля</string>
+    <string name="study_plan_control_any">Все формы контроля</string>
+    <string name="study_plan_control_exam">Экзамены</string>
+    <string name="study_plan_control_credit">Зачёты</string>
+    <string name="study_plan_control_coursework">Курсовые</string>
+
+    <string name="study_plan_summary_all">Весь план</string>
+    <string name="study_plan_summary_scoped">%1$s · %2$s</string>
+
+    <plurals name="study_plan_metric_disciplines">
+        <item quantity="one">дисциплина</item>
+        <item quantity="few">дисциплины</item>
+        <item quantity="many">дисциплин</item>
+        <item quantity="other">дисциплины</item>
+    </plurals>
+    <plurals name="study_plan_metric_exams">
+        <item quantity="one">экзамен</item>
+        <item quantity="few">экзамена</item>
+        <item quantity="many">экзаменов</item>
+        <item quantity="other">экзамена</item>
+    </plurals>
+    <plurals name="study_plan_metric_credits">
+        <item quantity="one">зачёт</item>
+        <item quantity="few">зачёта</item>
+        <item quantity="many">зачётов</item>
+        <item quantity="other">зачёта</item>
+    </plurals>
+    <plurals name="study_plan_metric_courseworks">
+        <item quantity="one">курсовая</item>
+        <item quantity="few">курсовые</item>
+        <item quantity="many">курсовых</item>
+        <item quantity="other">курсовой</item>
+    </plurals>
+
+    <plurals name="study_plan_load_exams">
+        <item quantity="one">%d экзамен</item>
+        <item quantity="few">%d экзамена</item>
+        <item quantity="many">%d экзаменов</item>
+        <item quantity="other">%d экзамена</item>
+    </plurals>
+    <plurals name="study_plan_load_credits">
+        <item quantity="one">%d зачёт</item>
+        <item quantity="few">%d зачёта</item>
+        <item quantity="many">%d зачётов</item>
+        <item quantity="other">%d зачёта</item>
+    </plurals>
+    <plurals name="study_plan_load_courseworks">
+        <item quantity="one">%d курсовая</item>
+        <item quantity="few">%d курсовые</item>
+        <item quantity="many">%d курсовых</item>
+        <item quantity="other">%d курсовой</item>
+    </plurals>
+    <string name="study_plan_load_hours">%d ч</string>
+
+    <string name="study_plan_progress_finished">Пройден полностью</string>
+    <string name="study_plan_progress_ahead">Ещё впереди</string>
+    <string name="study_plan_progress_current">Идёт %1$d-й семестр из %2$d</string>
+    <string name="study_plan_progress_passed">Пройдено %1$d из %2$d</string>
+    <string name="study_plan_progress_percent">%d%%</string>
+
+    <string name="study_plan_stage_current">Сейчас</string>
+    <string name="study_plan_stage_past">Пройден</string>
+
+    <string name="study_plan_nothing_found">Ничего не найдено</string>
+    <string name="study_plan_nothing_found_control">В выбранном курсе нет дисциплин с такой формой контроля.</string>
+    <string name="study_plan_nothing_found_query">По запросу «%s» в выбранном отборе ничего нет.</string>
+    <string name="study_plan_widen_course">Искать во всех курсах</string>
+    <string name="study_plan_reset_control">Любая форма контроля</string>
+</resources>

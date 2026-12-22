@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="teacher_tags_title">Как проходят пары</string>
+    <string name="teacher_tags_empty">Подскажите, как проходят пары: отмечает ли преподаватель, проверяет ли задания.</string>
+    <string name="teacher_tags_hint">Нажмите на тег, если согласны. Удерживайте — если это не так.</string>
+    <string name="teacher_tags_mark">Отметить</string>
+    <string name="teacher_tags_mark_description">Отметить теги</string>
+    <string name="teacher_tags_add">Добавить тег</string>
+    <string name="teacher_tags_all">Все теги</string>
+    <string name="teacher_tags_list_footer">Если тег неверен или устарел, удерживайте его и выберите «Это не так». Голоса анонимны: никто не видит, кто какой тег отметил.</string>
+    <string name="teacher_tags_pending">На проверке</string>
+
+    <string name="teacher_tags_category_attendance">Посещаемость</string>
+    <string name="teacher_tags_category_assignments">Задания</string>
+    <string name="teacher_tags_category_assessment">Зачёт и экзамен</string>
+    <string name="teacher_tags_category_classroom">На паре</string>
+    <string name="teacher_tags_category_custom">Свои</string>
+
+    <plurals name="teacher_tags_agree">
+        <item quantity="one">%d согласен</item>
+        <item quantity="few">%d согласны</item>
+        <item quantity="many">%d согласны</item>
+        <item quantity="other">%d согласны</item>
+    </plurals>
+    <string name="teacher_tags_votes_with_against">%1$s · %2$d против</string>
+    <plurals name="teacher_tags_people_against">
+        <item quantity="one">%d человек против</item>
+        <item quantity="few">%d человека против</item>
+        <item quantity="many">%d человек против</item>
+        <item quantity="other">%d человека против</item>
+    </plurals>
+
+    <plurals name="teacher_tags_people_agree">
+        <item quantity="one">%d человек согласен</item>
+        <item quantity="few">%d человека согласны</item>
+        <item quantity="many">%d человек согласны</item>
+        <item quantity="other">%d человека согласны</item>
+    </plurals>
+    <string name="teacher_tags_state_mine">%1$s, включая вас</string>
+    <string name="teacher_tags_state_disputed">%1$s, вы отметили, что это не так</string>
+    <string name="teacher_tags_state_pending">На проверке, видно только вам</string>
+    <string name="teacher_tags_action_more">Другие действия</string>
+
+    <string name="teacher_tags_agree_action">Согласен</string>
+    <string name="teacher_tags_unmark_action">Снять отметку</string>
+    <string name="teacher_tags_disagree_action">Это не так</string>
+    <string name="teacher_tags_undisagree_action">Снять «Это не так»</string>
+    <string name="teacher_tags_report_action">Пожаловаться</string>
+    <string name="teacher_tags_delete_action">Удалить тег</string>
+    <string name="teacher_tags_pending_subtitle">Видно только вам, пока тег на проверке</string>
+
+    <string name="teacher_tags_report_title">Пожаловаться на тег «%1$s»</string>
+    <string name="teacher_tags_report_body">Тег сразу пропадёт у вас, а модераторы его проверят. Если тег просто неверен, выберите «Это не так».</string>
+    <string name="teacher_tags_report_offensive">Оскорбительный</string>
+    <string name="teacher_tags_report_personal_data">Личные данные</string>
+    <string name="teacher_tags_report_not_about_classes">Не о том, как проходят пары</string>
+    <string name="teacher_tags_report_spam">Бессмыслица или реклама</string>
+    <string name="teacher_tags_reported">Жалоба отправлена. Тег скрыт для вас, модераторы его проверят.</string>
+
+    <plurals name="teacher_tags_limit_agree_title">
+        <item quantity="one">Не больше %d тега</item>
+        <item quantity="few">Не больше %d тегов</item>
+        <item quantity="many">Не больше %d тегов</item>
+        <item quantity="other">Не больше %d тега</item>
+    </plurals>
+    <plurals name="teacher_tags_limit_disagree_title">
+        <item quantity="one">Оспорить — не больше %d тега</item>
+        <item quantity="few">Оспорить — не больше %d тегов</item>
+        <item quantity="many">Оспорить — не больше %d тегов</item>
+        <item quantity="other">Оспорить — не больше %d тега</item>
+    </plurals>
+    <plurals name="teacher_tags_limit_custom_title">
+        <item quantity="one">Своих — не больше %d тега</item>
+        <item quantity="few">Своих — не больше %d тегов</item>
+        <item quantity="many">Своих — не больше %d тегов</item>
+        <item quantity="other">Своих — не больше %d тега</item>
+    </plurals>
+    <string name="teacher_tags_limit_agree_body">У одного преподавателя можно отметить только главное. Снимите отметку с другого тега, чтобы отметить этот.</string>
+    <string name="teacher_tags_limit_disagree_body">Снимите «Это не так» с другого тега этого преподавателя.</string>
+    <string name="teacher_tags_limit_custom_body">Свои теги у одного преподавателя — только самое важное. Удалите свой тег на проверке, чтобы предложить другой.</string>
+    <string name="teacher_tags_limit_edit">Изменить отметки</string>
+    <string name="teacher_tags_ok">Понятно</string>
+
+    <string name="teacher_tags_sign_in_title">Нужен вход в аккаунт</string>
+    <string name="teacher_tags_sign_in_body">Голос привязан к аккаунту, а не к телефону. Чтобы отмечать теги, войдите через личный кабинет.</string>
+    <string name="teacher_tags_sign_in">Войти</string>
+    <string name="teacher_tags_not_now">Не сейчас</string>
+
+    <string name="teacher_tags_refused_not_found">Тег уже удалён или скрыт.</string>
+    <string name="teacher_tags_refused_duplicate">Тег с такой формулировкой уже есть.</string>
+    <string name="teacher_tags_refused_blocked">Тег «%1$s» у этого преподавателя уже не прошёл проверку.</string>
+    <string name="teacher_tags_refused_sign_in">Войдите в профиль, чтобы отмечать теги.</string>
+    <string name="teacher_tags_refused_unavailable">Не удалось связаться с сервером. Проверьте подключение и попробуйте ещё раз.</string>
+    <string name="teacher_tags_refused_limit">%1$s. %2$s</string>
+
+    <string name="teacher_tags_title_too_short">Слишком коротко</string>
+    <string name="teacher_tags_title_too_long">Не длиннее %1$d символов</string>
+    <string name="teacher_tags_title_no_letters">Нужны буквы</string>
+    <string name="teacher_tags_title_unsupported">Только буквы, цифры и знаки препинания</string>
+
+    <string name="teacher_tags_picker_title">Теги</string>
+    <string name="teacher_tags_picker_search">Найти или создать тег</string>
+    <string name="teacher_tags_picker_counter">Отмечено %1$d из %2$d</string>
+    <string name="teacher_tags_picker_counter_full">Отмечено %1$d из %2$d — это максимум</string>
+    <string name="teacher_tags_picker_saving">Сохраняется</string>
+    <string name="teacher_tags_picker_custom_empty">Не нашли нужного? Начните вводить в поиске — тег можно будет создать.</string>
+    <plurals name="teacher_tags_picker_custom_footer">
+        <item quantity="one">Свой тег сразу виден вам, остальным — после проверки. Своих у преподавателя — не больше %d тега.</item>
+        <item quantity="few">Свой тег сразу виден вам, остальным — после проверки. Своих у преподавателя — не больше %d тегов.</item>
+        <item quantity="many">Свой тег сразу виден вам, остальным — после проверки. Своих у преподавателя — не больше %d тегов.</item>
+        <item quantity="other">Свой тег сразу виден вам, остальным — после проверки. Своих у преподавателя — не больше %d тега.</item>
+    </plurals>
+    <string name="teacher_tags_picker_similar">Похожие</string>
+    <string name="teacher_tags_picker_create_named">Создать «%1$s»</string>
+    <string name="teacher_tags_picker_create">Создать тег</string>
+    <string name="teacher_tags_picker_create_hint">Свой тег сразу виден вам, остальным — после проверки. Только о том, как проходят пары: без имён и оценок.</string>
+    <string name="teacher_tags_picker_create_limit_custom">%1$s. Снимите отметку со своего тега на проверке, чтобы предложить другой.</string>
+    <string name="teacher_tags_picker_create_limit_agree">%1$s у преподавателя. Снимите отметку с другого тега, чтобы создать свой.</string>
+    <string name="teacher_tags_picker_length">%1$d/%2$d</string>
+    <string name="teacher_tags_picker_length_description">%1$d из %2$d символов</string>
+    <string name="teacher_tags_picker_draft">Свой тег, на проверке</string>
+    <string name="teacher_tags_discard_title">Отменить изменения?</string>
+    <string name="teacher_tags_discard_body">Отмеченные теги и новые формулировки не сохранятся.</string>
+    <string name="teacher_tags_discard">Не сохранять</string>
+</resources>

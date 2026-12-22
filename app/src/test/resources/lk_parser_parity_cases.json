@@ -1,0 +1,1683 @@
+[
+ {
+  "kind": "attestations",
+  "html": "\n        <h2>Итоги промежуточной аттестации</h2>\n        <form method='post' id='frm'>\n            Cеместр/уч.год:\n            <select name='semestr' style=\"height: 25px;\">\n                <option value=0>...</option>\n                <option value=\"2025/2026_0\">2 Аттестация 2025/2026</option>\n                <option selected value=\"2025/2026_1\">1 Аттестация 2025/2026</option>\n            </select>\n        </form>\n        <table class='simple-little-table' style='width: 98%;'>\n            <tr>\n                <th>№ п/п</th>\n                <th>Дисциплина</th>\n                <th style=\"width: 150px;\">Оценка</th>\n                <th>Причина неаттестации</th>\n                <th>Преподаватель</th>\n            </tr>\n            <tr><td colspan=\"5\" style=\"background: #b3b3b3;\">2 семестр 2025/2026 (1 курс 2 семестр)</td></tr>\n            <tr>\n                <td>1</td>\n                <td align=\"left\">Высшая математика</td>\n                <td>аттестован</td>\n                <td align=\"left\"></td>\n                <td align=\"left\"></td>\n            </tr>\n            <tr>\n                <td>2</td>\n                <td align=\"left\">Элективные дисциплины по физической культуре и спорту</td>\n                <td>неаттестован</td>\n                <td align=\"left\">посещаемость</td>\n                <td align=\"left\">Иванов И.И.</td>\n            </tr>\n            <tr><td colspan=\"5\" style=\"background: #b3b3b3;\">1 семестр 2025/2026 (1 курс 1 семестр)</td></tr>\n            <tr>\n                <td>1</td>\n                <td align=\"left\">Введение в профессию</td>\n                <td>аттестован</td>\n                <td align=\"left\"></td>\n                <td align=\"left\"></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "terms": [
+    {
+     "value": "2025/2026_0",
+     "label": "2 Аттестация 2025/2026",
+     "is_selected": false
+    },
+    {
+     "value": "2025/2026_1",
+     "label": "1 Аттестация 2025/2026",
+     "is_selected": true
+    }
+   ],
+   "attestations": [
+    {
+     "title": "2 семестр 2025/2026 (1 курс 2 семестр)",
+     "entries": [
+      {
+       "index": "1",
+       "discipline": "Высшая математика",
+       "grade": "аттестован",
+       "reason": "",
+       "teacher": ""
+      },
+      {
+       "index": "2",
+       "discipline": "Элективные дисциплины по физической культуре и спорту",
+       "grade": "неаттестован",
+       "reason": "посещаемость",
+       "teacher": "Иванов И.И."
+      }
+     ]
+    },
+    {
+     "title": "1 семестр 2025/2026 (1 курс 1 семестр)",
+     "entries": [
+      {
+       "index": "1",
+       "discipline": "Введение в профессию",
+       "grade": "аттестован",
+       "reason": "",
+       "teacher": ""
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "kind": "attestations",
+  "html": " <h2>Итоги промежуточной аттестации</h2>Ход образовательного процесса</h2><br /> <p>Записей не найдено</p>",
+  "expected": {
+   "terms": [],
+   "attestations": []
+  }
+ },
+ {
+  "kind": "attestations",
+  "html": "<h2>Итоги промежуточной аттестации</h2>",
+  "expected": {
+   "error": true
+  }
+ },
+ {
+  "kind": "zachetka",
+  "html": "\n<h2>Зачетка</h2>    Ход образовательного процесса: промежуточная аттестация<br /><br />\n<table class='simple-little-table'><tbody>\n    <tr><th align=\"center\" rowspan=\"2\">Курс</th>\n        <th align=\"center\" rowspan=\"2\">Семестр</th>\n        <th align=\"center\" rowspan=\"2\">Наименование учебных дисциплин и практик</th>\n        <th align=\"center\" rowspan=\"2\">Кол-во часов по уч.плану</th>\n        <th align=\"center\" colspan=\"2\">Оценка</th>\n        <th align=\"center\" rowspan=\"2\">ФИО преподавателя, дата сдачи экзамена (зачета)</th>\n    </tr>\n    <tr style=\"font-size: 10px;\">\n        <th align=\"center\">Экз./КР/КП</th>\n        <th align=\"center\">Зачет</th>\n    </tr>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-06-26</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Дискретная математика</td>\n         <td >108</td>\n                  <td ></td>\n         <td ><i>зачтено</i></td>\n         <td >Лесная Т.С.<br/><span style='font-size:10px'>2026-06-09</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Иностранный язык</td>\n         <td >108</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Синицына А.А., Солнцева Ю.М.<br/><span style='font-size:10px'>2026-06-17</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>История России</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i>4</i></td>\n         <td >Воронов И.И.<br/><span style='font-size:10px'>2026-06-11</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >3</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-01-13</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Физическая культура и спорт</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i></i></td>\n         <td >Асеев В.В.</td>\n</tbody></table>\n",
+  "expected": [
+   {
+    "course": 1,
+    "semester": 2,
+    "name": "Высшая математика",
+    "hours": 216,
+    "control": "exam",
+    "grade": "4",
+    "grade_value": 4,
+    "teachers": [
+     "Алексеев А.Б."
+    ],
+    "date": "2026-06-26"
+   },
+   {
+    "course": 1,
+    "semester": 2,
+    "name": "Дискретная математика",
+    "hours": 108,
+    "control": "zachet",
+    "grade": "зачтено",
+    "grade_value": null,
+    "teachers": [
+     "Лесная Т.С."
+    ],
+    "date": "2026-06-09"
+   },
+   {
+    "course": 1,
+    "semester": 2,
+    "name": "Иностранный язык",
+    "hours": 108,
+    "control": "exam",
+    "grade": "4",
+    "grade_value": 4,
+    "teachers": [
+     "Синицына А.А.",
+     "Солнцева Ю.М."
+    ],
+    "date": "2026-06-17"
+   },
+   {
+    "course": 1,
+    "semester": 2,
+    "name": "История России",
+    "hours": 72,
+    "control": "zachet",
+    "grade": "4",
+    "grade_value": 4,
+    "teachers": [
+     "Воронов И.И."
+    ],
+    "date": "2026-06-11"
+   },
+   {
+    "course": 1,
+    "semester": 1,
+    "name": "Высшая математика",
+    "hours": 216,
+    "control": "exam",
+    "grade": "3",
+    "grade_value": 3,
+    "teachers": [
+     "Алексеев А.Б."
+    ],
+    "date": "2026-01-13"
+   },
+   {
+    "course": 1,
+    "semester": 1,
+    "name": "Физическая культура и спорт",
+    "hours": 72,
+    "control": "unknown",
+    "grade": "",
+    "grade_value": null,
+    "teachers": [
+     "Асеев В.В."
+    ],
+    "date": null
+   }
+  ]
+ },
+ {
+  "kind": "service_access",
+  "html": "«Доступы к сервисам» (WiFi) и документы снимка ЛК, на которых они живут.\n\nПроверяется:\n\n* **разбор страницы** по разметке, снятой с прода 11.09.2026 (личные значения\n  заменены), — и отказ записывать «сетей нет», когда разметка сменилась;\n* **документный ресурс**: пишет только изменившееся, под своим субъектом;\n* **сверка при входе**: суточный срок годности не держит у только что\n  вошедшего студента вчерашний пароль от WiFi — и не заставляет перекачивать\n  то, что сверилось уже после входа;\n* **`revisions`** находит отметку файлов группы под группой КАБИНЕТА — раньше\n  не находил никогда и толкал джобу на каждый вызов;\n* **ручка** отдаёт сохранённый документ, не касаясь ЛК.\n",
+  "expected": {
+   "error": true
+  }
+ },
+ {
+  "kind": "service_access",
+  "html": "\n<div class=\"container-fluid\">\n<h2>Доступ к информационным сервисам СПбГУТ</h2>\n    <br />\n<div class=\"alert alert-info\" role=\"alert\"><svg width=\"1em\" height=\"1em\"></svg><b>Система дистанционного обучения (СДО) </b></div>\n         Очная форма обучения - <a href='http://lms.spbgut.ru/' target='_blank'> http://lms.spbgut.ru/</a> <br />\n         Кодовое слово - <em style=\"font-weight: normal; font-style: normal\">XXX-0000</em><br />\n         Тех.поддержка СДО: <b><!--lms@spbgut.ru-->helpdesk@sut.ru</b></p>\n     <br />\n <div class=\"alert alert-info\" role=\"alert\"><svg width=\"1em\" height=\"1em\"></svg><b>WiFi и КИМ</b></div>\n<p align='left'>На данный момент, используя ваш индивидуальный логин и пароль, вы можете:</p>\n     <ul line-height='150%'>\n        <li align='left'>получить доступ к сети Интернет СПбГУТ через WiFi</li>\n     </ul><br />\n     <p>Сеть WiFi с web-аутентификацией: <b>Bonch Lite</b> (Ключ сети: <b>Test1234</b>)</p>\n     <p>Основная сеть WiFi: <b>Bonch</b>. Тип безопасности: <b>WPA2-Enterprise</b> (<b>EAP-PEAP</b>, <b>MS-CHAPv2</b>, без проверки сертификата сервера)\n\t <p>Ваш логин: <b>ivanov.ii</b></p>\n    <p>Вы можете создать или восстановить свой <b style='color:red;'>пароль</b>&nbsp;&nbsp;\n            для сервисного логина.</p>\n<form method=\"get\" action=\"https://acc.sut.ru/pubexecuter\" target=\"_blank\">\n    <input id=\"inp3\" type=\"hidden\" name=\"contract\" value=\"ivanov.ii\" />\n</form>\n</small></div><br>\n</div>\n",
+  "expected": {
+   "wifi_networks": [
+    {
+     "ssid": "Bonch Lite",
+     "label": "Сеть WiFi с web-аутентификацией",
+     "password": "Test1234",
+     "security": null,
+     "eap_methods": [],
+     "web_auth": true,
+     "validate_server_certificate": null
+    },
+    {
+     "ssid": "Bonch",
+     "label": "Основная сеть WiFi",
+     "password": null,
+     "security": "WPA2-Enterprise",
+     "eap_methods": [
+      "EAP-PEAP",
+      "MS-CHAPv2"
+     ],
+     "web_auth": false,
+     "validate_server_certificate": false
+    }
+   ],
+   "service_login": "ivanov.ii"
+  }
+ },
+ {
+  "kind": "attendance",
+  "html": "\n<h3> Расписание занятий на неделю № 5 (28-09-2026 / 04-10-2026)  </h3>\n<table class='simple-little-table' style=\"width: 98%; \">\n<tbody style=\"text-shadow:none;\">\n  <tr style=\"background: #b3b3b3; !important; \" >\n       <td colspan=\"6\"><b>Четверг</b><small><br />01.10.2026</small></td></tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">1 (9:00-10:35)</small></td>\n     <td align=\"left\"><b>Управление данными<br /></b><small>Лекция <br /> занятие началось 08:59</small></td>\n     <td></td>\n     <td>116; Б22/1</td>\n     <td align=\"left\">Морской С.А.</td>\n     <td align=\"left\"><br /><br /></td>\n  </tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">2 (10:45-12:20)</small></td>\n     <td align=\"left\"><b>Культурология<br /></b><small>Лекция</small></td>\n     <td></td>\n     <td>116; Б22/1</td>\n     <td align=\"left\">Озёрная Е.Г.</td>\n     <td align=\"left\"><br /><br />10:35</span></td>\n  </tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">3 (13:00-14:35)</small></td>\n     <td align=\"left\"><b>Вычислительные машины и системы<br /></b><small>Практические занятия</small></td>\n     <td></td>\n     <td>405; Б22/1</td>\n     <td align=\"left\">Шишкин А.П.</td>\n     <td align=\"left\"><br /><br /><span id=\"knop1114013\"><a onclick=\"update_zan(1114013);\">Кнопка появится в 12:50. Обновить.</a></span></td>\n  </tr>\n</tbody>\n</table>\n",
+  "expected": [
+   {
+    "state": "marked",
+    "rasp_id": null,
+    "week_id": "5",
+    "subject": "Культурология",
+    "type": "Лекция",
+    "time": "2 (10:45-12:20)",
+    "date": "2026-10-01",
+    "marked_time": "10:35",
+    "opens_at": null
+   },
+   {
+    "state": "pending",
+    "rasp_id": "1114013",
+    "week_id": "5",
+    "subject": "Вычислительные машины и системы",
+    "type": "Практические занятия",
+    "time": "3 (13:00-14:35)",
+    "date": "2026-10-01",
+    "marked_time": null,
+    "opens_at": "12:50"
+   }
+  ]
+ },
+ {
+  "kind": "attendance",
+  "html": "\n<h3> Расписание занятий на неделю № 2 (07-09-2026 / 13-09-2026)  </h3>\n<table class='simple-little-table' style=\"width: 98%; \">\n<tbody style=\"text-shadow:none;\">\n  <tr style=\"background: #b3b3b3; !important; \" >\n       <td colspan=\"6\"><b>Четверг</b><small><br />10.09.2026</small></td></tr>\n  <tr >\n     <td><small style=\"font-size: 12px;\">1 (9:00-10:35)</small></td>\n     <td align=\"left\"><b>Теория вероятностей и математическая статистика<br /></b><small>Практические занятия</small></td>\n     <td></td>\n     <td>536; Б22/2</td>\n     <td align=\"left\">Речная Т.Е.</td>\n     <td align=\"left\"><br /><br /></td>\n  </tr>\n  <tr style=\"background: #b3b3b3; !important; \" >\n       <td colspan=\"6\"><b>Пятница</b><small><br />11.09.2026</small></td></tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">1 (9:00-10:35)</small></td>\n     <td align=\"left\"><b>Элективные дисциплины по физической культуре и спорту<br /></b><small>Практические занятия <br /> занятие началось 08:51</small></td>\n     <td></td>\n     <td>Динамит; Ч13В</td>\n     <td align=\"left\">Семенова С.С.</td>\n     <td align=\"left\"><br /><br /></td>\n  </tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">3 (13:00-14:35)</small></td>\n     <td align=\"left\"><b>Эргономика и дизайн графических интерфейсов<br /></b><small>Практические занятия <br /> занятие началось 13:01</small></td>\n     <td></td>\n     <td>302; Б22/2</td>\n     <td align=\"left\">Мостовая Т.В.</td>\n     <td align=\"left\"><br /><br /></td>\n  </tr>\n</tbody>\n</table>\n",
+  "expected": []
+ },
+ {
+  "kind": "attendance",
+  "html": "\n<h3> Расписание занятий на неделю № 2 (07-09-2026 / 13-09-2026)  </h3>\n<table class='simple-little-table' style=\"width: 98%; \">\n<tbody style=\"text-shadow:none;\">\n  <tr style=\"background: #b3b3b3; !important; \" >\n       <td colspan=\"6\"><b>Четверг</b><small><br />10.09.2026</small></td></tr>\n  <tr >\n     <td><small style=\"font-size: 12px;\">1 (9:00-10:35)</small></td>\n     <td align=\"left\"><b>Теория вероятностей и математическая статистика<br /></b><small>Практические занятия</small></td>\n     <td></td>\n     <td>536; Б22/2</td>\n     <td align=\"left\">Речная Т.Е.</td>\n     <td align=\"left\"><br /><br /></td>\n  </tr>\n  <tr style=\"background: #b3b3b3; !important; \" >\n       <td colspan=\"6\"><b>Пятница</b><small><br />11.09.2026</small></td></tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">1 (9:00-10:35)</small></td>\n     <td align=\"left\"><b>Элективные дисциплины по физической культуре и спорту<br /></b><small>Практические занятия <br /> занятие началось 08:51</small></td>\n     <td></td>\n     <td>Динамит; Ч13В</td>\n     <td align=\"left\">Семенова С.С.</td>\n     <td align=\"left\"><br /><br />{friday_first}</td>\n  </tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">3 (13:00-14:35)</small></td>\n     <td align=\"left\"><b>Эргономика и дизайн графических интерфейсов<br /></b><small>Практические занятия <br /> занятие началось 13:01</small></td>\n     <td></td>\n     <td>302; Б22/2</td>\n     <td align=\"left\">Мостовая Т.В.</td>\n     <td align=\"left\"><br /><br />{friday_third}</td>\n  </tr>\n</tbody>\n</table>\n",
+  "expected": [
+   {
+    "state": "unknown",
+    "rasp_id": null,
+    "week_id": "2",
+    "subject": "Элективные дисциплины по физической культуре и спорту",
+    "type": "Практические занятия",
+    "time": "1 (9:00-10:35)",
+    "date": "2026-09-11",
+    "marked_time": null,
+    "opens_at": null
+   },
+   {
+    "state": "unknown",
+    "rasp_id": null,
+    "week_id": "2",
+    "subject": "Эргономика и дизайн графических интерфейсов",
+    "type": "Практические занятия",
+    "time": "3 (13:00-14:35)",
+    "date": "2026-09-11",
+    "marked_time": null,
+    "opens_at": null
+   }
+  ]
+ },
+ {
+  "kind": "attendance",
+  "html": "\n<h3> Расписание занятий на неделю № 5 (28-09-2026 / 04-10-2026)  </h3>\n<table class='simple-little-table' style=\"width: 98%; \">\n<tbody style=\"text-shadow:none;\">\n  <tr style=\"background: #b3b3b3; !important; \" >\n       <td colspan=\"6\"><b>Четверг</b><small><br />01.10.2026</small></td></tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">1 (9:00-10:35)</small></td>\n     <td align=\"left\"><b>Управление данными<br /></b><small>Лекция <br /> занятие началось 08:59</small></td>\n     <td></td>\n     <td>116; Б22/1</td>\n     <td align=\"left\">Морской С.А.</td>\n     <td align=\"left\"><br /><br /></td>\n  </tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">2 (10:45-12:20)</small></td>\n     <td align=\"left\"><b>Культурология<br /></b><small>Лекция</small></td>\n     <td></td>\n     <td>116; Б22/1</td>\n     <td align=\"left\">Озёрная Е.Г.</td>\n     <td align=\"left\"><br /><br />10:35</span></td>\n  </tr>\n  <tr  style=\"background: #FF9933 !important \" >\n     <td><small style=\"font-size: 12px;\">3 (13:00-14:35)</small></td>\n     <td align=\"left\"><b>Вычислительные машины и системы<br /></b><small>Практические занятия</small></td>\n     <td></td>\n     <td>405; Б22/1</td>\n     <td align=\"left\">Шишкин А.П.</td>\n     <td align=\"left\"><br /><br /><span id=\"knop1114013\"><a onclick=\"update_zan(1114013);\">Кнопка появится в 12:50. Обновить.</a></span></td>\n  </tr>\n</tbody>\n</table>\n",
+  "expected": [
+   {
+    "state": "marked",
+    "rasp_id": null,
+    "week_id": "5",
+    "subject": "Культурология",
+    "type": "Лекция",
+    "time": "2 (10:45-12:20)",
+    "date": "2026-10-01",
+    "marked_time": "10:35",
+    "opens_at": null
+   },
+   {
+    "state": "pending",
+    "rasp_id": "1114013",
+    "week_id": "5",
+    "subject": "Вычислительные машины и системы",
+    "type": "Практические занятия",
+    "time": "3 (13:00-14:35)",
+    "date": "2026-10-01",
+    "marked_time": null,
+    "opens_at": "12:50"
+   }
+  ]
+ },
+ {
+  "kind": "pager",
+  "html": "<br /><center><small>1-20 из 93</small>&nbsp;&nbsp;&nbsp;<b>1</b> |\n<a onclick='openpage(\"message.php?page=2&type=in\")'>2</a> |\n<a onclick='openpage(\"message.php?page=3&type=in\")'>3</a>\n<a onclick=\"openpage('message.php?page=2&type=in')\">Следующая</a>\n<a onclick=\"openpage('message.php?page=5&type=in')\"> >> </a></center>",
+  "expected": {
+   "last_page": 5,
+   "total": 93,
+   "found": true
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<br /><center><small>1-20 из 93</small>&nbsp;&nbsp;&nbsp;<b>1</b> |\n<a onclick='openpage(\"message.php?page=2&type=in\")'>2</a> |\n<a onclick='openpage(\"message.php?page=3&type=in\")'>3</a>\n<a onclick=\"openpage('message.php?page=2&type=in')\">Следующая</a>\n<a onclick=\"openpage('message.php?page=5&type=in')\"> >> </a></center>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<br /><center><small>1-20 из 93</small>&nbsp;&nbsp;&nbsp;<b>1</b> |\n<a onclick='openpage(\"message.php?page=2&type=in\")'>2</a> |\n<a onclick='openpage(\"message.php?page=3&type=in\")'>3</a>\n<a onclick=\"openpage('message.php?page=2&type=in')\">Следующая</a>\n<a onclick=\"openpage('message.php?page=5&type=in')\"> >> </a></center>",
+  "expected": {
+   "plain": "1-20 из 93 1 |\n2 |\n3\nСледующая\n>>",
+   "markdown": "1-20 из 93 **1** |\n2 |\n3\nСледующая\n\\>\\>"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<center><small>81-93 из 93</small>&nbsp;&nbsp;&nbsp;\n<a onclick=\"openpage('message.php?page=1&type=in')\"> << </a>\n<a onclick=\"openpage('message.php?page=4&type=in')\">Предыдущая</a>\n<a onclick='openpage(\"message.php?page=3&type=in\")'>3</a> |\n<a onclick='openpage(\"message.php?page=4&type=in\")'>4</a> | <b>5</b></center>",
+  "expected": {
+   "last_page": null,
+   "total": 93,
+   "found": true
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<center><small>81-93 из 93</small>&nbsp;&nbsp;&nbsp;\n<a onclick=\"openpage('message.php?page=1&type=in')\"> << </a>\n<a onclick=\"openpage('message.php?page=4&type=in')\">Предыдущая</a>\n<a onclick='openpage(\"message.php?page=3&type=in\")'>3</a> |\n<a onclick='openpage(\"message.php?page=4&type=in\")'>4</a> | <b>5</b></center>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<center><small>81-93 из 93</small>&nbsp;&nbsp;&nbsp;\n<a onclick=\"openpage('message.php?page=1&type=in')\"> << </a>\n<a onclick=\"openpage('message.php?page=4&type=in')\">Предыдущая</a>\n<a onclick='openpage(\"message.php?page=3&type=in\")'>3</a> |\n<a onclick='openpage(\"message.php?page=4&type=in\")'>4</a> | <b>5</b></center>",
+  "expected": {
+   "plain": "81-93 из 93\n<<\nПредыдущая\n3 |\n4 | 5",
+   "markdown": "81-93 из 93\n\\<\\<\nПредыдущая\n3 |\n4 | **5**"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<center><small>101-93 из 93</small>&nbsp;&nbsp;&nbsp;\n<a onclick=\"openpage('message.php?page=1&type=in')\"> << </a>\n<a onclick=\"openpage('message.php?page=5&type=in')\">Предыдущая</a>\n<a onclick='openpage(\"message.php?page=4&type=in\")'>4</a> |\n<a onclick='openpage(\"message.php?page=5&type=in\")'>5</a> | <b>6</b>\n<a onclick=\"openpage('message.php?page=7&type=in')\">Следующая</a>\n<a onclick=\"openpage('message.php?page=5&type=in')\"> >> </a></center>",
+  "expected": {
+   "last_page": 5,
+   "total": 93,
+   "found": true
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<center><small>101-93 из 93</small>&nbsp;&nbsp;&nbsp;\n<a onclick=\"openpage('message.php?page=1&type=in')\"> << </a>\n<a onclick=\"openpage('message.php?page=5&type=in')\">Предыдущая</a>\n<a onclick='openpage(\"message.php?page=4&type=in\")'>4</a> |\n<a onclick='openpage(\"message.php?page=5&type=in\")'>5</a> | <b>6</b>\n<a onclick=\"openpage('message.php?page=7&type=in')\">Следующая</a>\n<a onclick=\"openpage('message.php?page=5&type=in')\"> >> </a></center>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<center><small>101-93 из 93</small>&nbsp;&nbsp;&nbsp;\n<a onclick=\"openpage('message.php?page=1&type=in')\"> << </a>\n<a onclick=\"openpage('message.php?page=5&type=in')\">Предыдущая</a>\n<a onclick='openpage(\"message.php?page=4&type=in\")'>4</a> |\n<a onclick='openpage(\"message.php?page=5&type=in\")'>5</a> | <b>6</b>\n<a onclick=\"openpage('message.php?page=7&type=in')\">Следующая</a>\n<a onclick=\"openpage('message.php?page=5&type=in')\"> >> </a></center>",
+  "expected": {
+   "plain": "101-93 из 93\n<<\nПредыдущая\n4 |\n5 | 6\nСледующая\n>>",
+   "markdown": "101-93 из 93\n\\<\\<\nПредыдущая\n4 |\n5 | **6**\nСледующая\n\\>\\>"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<iframe id=\"hiddenframe\"></iframe>  <br /><center></center>  </span>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<iframe id=\"hiddenframe\"></iframe>  <br /><center></center>  </span>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<iframe id=\"hiddenframe\"></iframe>  <br /><center></center>  </span>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": {
+   "last_page": 3,
+   "total": null,
+   "found": true
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": false
+ },
+ {
+  "kind": "messages",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": [
+   {
+    "id": "3848194",
+    "date": "",
+    "time": "",
+    "subject": "Преподаватель",
+    "sender": "ОИТ",
+    "fileName": null,
+    "fileLink": null,
+    "files": [],
+    "content": ""
+   }
+  ]
+ },
+ {
+  "kind": "group_files",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": {
+   "group_name": "ИСТ-2522",
+   "entries": [
+    {
+     "id": "3848194",
+     "sender": "Преподаватель",
+     "date": "07-09-2026",
+     "time": "13:24:39",
+     "subject": "ОИТ",
+     "message": "Лабораторная работа 1",
+     "message_markdown": "Лабораторная работа 1",
+     "is_read": false,
+     "files": [
+      {
+       "file_name": "lab1.pdf",
+       "file_url": "https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ {
+  "kind": "starosta",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": []
+ },
+ {
+  "kind": "study_plan",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "<h2>Файлы группы</h2><br/><h2>Группа ИСТ-2522</h2>\n<div id=\"block_content\">\n<div class ='mesout mesmenu'><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n<div class ='mesin mesmenu'><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n</div>\n<br /><b>1</b> | <a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> |\n<a onclick='openpage(\"files_group_pr.php?page=3\")'>3</a>\n<a onclick=\"openpage('files_group_pr.php?page=2')\"> Следующая </a>\n<a onclick=\"openpage('files_group_pr.php?page=3')\"> >> </a><br />\n<table class='simple-little-table' id='mytable'>\n<thead><tr><th></th><th>Отправитель</th><th>Дата</th><th>Тема</th><th>Сообщение</th><th>Файлы</th></tr></thead>\n<tbody>\n<tr id='tr_3848194' style=\"font-weight: bold;\" onclick=\"tr_click(3848194);\">\n   <td>21</td>\n   <td>Преподаватель</td>\n   <td width=\"80px\">07-09-2026 <small>13:24:39</small></td>\n   <td>ОИТ</td>\n   <td>Лабораторная работа 1</td>\n   <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf' target=\"_blank\">lab1.pdf</a><br/></td>\n</tr>\n</tbody></table>",
+  "expected": {
+   "plain": "Файлы группы\n\nГруппа ИСТ-2522\nППС\nСтароста\n\n1 | 2 |\n3\nСледующая\n>>\nОтправительДатаТемаСообщениеФайлы\n21\nПреподаватель\n07-09-2026 13:24:39\nОИТ\nЛабораторная работа 1\nlab1.pdf",
+   "markdown": "Файлы группы\n\nГруппа ИСТ-2522\nППС\nСтароста\n\n**1** | 2 |\n3\nСледующая\n\\>\\>\nОтправительДатаТемаСообщениеФайлы\n21\nПреподаватель\n07-09-2026 13:24:39\nОИТ\nЛабораторная работа 1\n[lab1.pdf](<https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3848194/lab1.pdf>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<br /> <a onclick='openpage(\"files_group_pr.php?page=1\")'>1</a> |\n<a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> | <b>3</b><br />",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": true
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<br /> <a onclick='openpage(\"files_group_pr.php?page=1\")'>1</a> |\n<a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> | <b>3</b><br />",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<br /> <a onclick='openpage(\"files_group_pr.php?page=1\")'>1</a> |\n<a onclick='openpage(\"files_group_pr.php?page=2\")'>2</a> | <b>3</b><br />",
+  "expected": {
+   "plain": "1 |\n2 | 3",
+   "markdown": "1 |\n2 | **3**"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n<tr id='tr_{id}' >\n    <td onclick=\"tr_click({id});\">24-09-2026 <small>16:05:15</small></td>\n    <td onclick=\"tr_click({id});\">Тема {id}</td>\n    <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf' target=\"_blank\">f.pdf</a></td>\n    <td onclick=\"tr_click({id});\">Преподаватель</td>\n    <td><input type=\"checkbox\" name='id_del[]' value=\"{id}\"></td>\n</tr>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n<tr id='tr_{id}' >\n    <td onclick=\"tr_click({id});\">24-09-2026 <small>16:05:15</small></td>\n    <td onclick=\"tr_click({id});\">Тема {id}</td>\n    <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf' target=\"_blank\">f.pdf</a></td>\n    <td onclick=\"tr_click({id});\">Преподаватель</td>\n    <td><input type=\"checkbox\" name='id_del[]' value=\"{id}\"></td>\n</tr>",
+  "expected": false
+ },
+ {
+  "kind": "messages",
+  "html": "\n<tr id='tr_{id}' >\n    <td onclick=\"tr_click({id});\">24-09-2026 <small>16:05:15</small></td>\n    <td onclick=\"tr_click({id});\">Тема {id}</td>\n    <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf' target=\"_blank\">f.pdf</a></td>\n    <td onclick=\"tr_click({id});\">Преподаватель</td>\n    <td><input type=\"checkbox\" name='id_del[]' value=\"{id}\"></td>\n</tr>",
+  "expected": []
+ },
+ {
+  "kind": "group_files",
+  "html": "\n<tr id='tr_{id}' >\n    <td onclick=\"tr_click({id});\">24-09-2026 <small>16:05:15</small></td>\n    <td onclick=\"tr_click({id});\">Тема {id}</td>\n    <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf' target=\"_blank\">f.pdf</a></td>\n    <td onclick=\"tr_click({id});\">Преподаватель</td>\n    <td><input type=\"checkbox\" name='id_del[]' value=\"{id}\"></td>\n</tr>",
+  "expected": {
+   "group_name": null,
+   "entries": []
+  }
+ },
+ {
+  "kind": "study_plan",
+  "html": "\n<tr id='tr_{id}' >\n    <td onclick=\"tr_click({id});\">24-09-2026 <small>16:05:15</small></td>\n    <td onclick=\"tr_click({id});\">Тема {id}</td>\n    <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf' target=\"_blank\">f.pdf</a></td>\n    <td onclick=\"tr_click({id});\">Преподаватель</td>\n    <td><input type=\"checkbox\" name='id_del[]' value=\"{id}\"></td>\n</tr>",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "\n<tr id='tr_{id}' >\n    <td onclick=\"tr_click({id});\">24-09-2026 <small>16:05:15</small></td>\n    <td onclick=\"tr_click({id});\">Тема {id}</td>\n    <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf' target=\"_blank\">f.pdf</a></td>\n    <td onclick=\"tr_click({id});\">Преподаватель</td>\n    <td><input type=\"checkbox\" name='id_del[]' value=\"{id}\"></td>\n</tr>",
+  "expected": {
+   "plain": "24-09-2026 16:05:15\nТема {id}\nf.pdf\nПреподаватель",
+   "markdown": "24-09-2026 16:05:15\nТема {id}\n[f.pdf](<https://lk.sut.ru/cabinet/ini/subconto/sendto/101/{id}/f.pdf>)\nПреподаватель"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n  <br/><h2>Группа ИСТ-2522</h2>\n<table class=\"simple-little-table\">\n <tr id='1'><td>17-09-2026 15:44:16</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf'>zadanie5_25.pdf</a> </td>\n\t </tr>\n  <tr id='1'><td>17-09-2026 15:44:13</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf'>zadanie4_25.pdf</a> </td>\n\t </tr>\n </table>\n",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n  <br/><h2>Группа ИСТ-2522</h2>\n<table class=\"simple-little-table\">\n <tr id='1'><td>17-09-2026 15:44:16</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf'>zadanie5_25.pdf</a> </td>\n\t </tr>\n  <tr id='1'><td>17-09-2026 15:44:13</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf'>zadanie4_25.pdf</a> </td>\n\t </tr>\n </table>\n",
+  "expected": false
+ },
+ {
+  "kind": "starosta",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n  <br/><h2>Группа ИСТ-2522</h2>\n<table class=\"simple-little-table\">\n <tr id='1'><td>17-09-2026 15:44:16</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf'>zadanie5_25.pdf</a> </td>\n\t </tr>\n  <tr id='1'><td>17-09-2026 15:44:13</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf'>zadanie4_25.pdf</a> </td>\n\t </tr>\n </table>\n",
+  "expected": [
+   {
+    "id": "starosta-1cf321fbade6435d",
+    "sender": "Староста группы",
+    "date": "17-09-2026",
+    "time": "15:44:16",
+    "subject": "",
+    "message": "",
+    "message_markdown": "",
+    "is_read": null,
+    "files": [
+     {
+      "file_name": "zadanie5_25.pdf",
+      "file_url": "https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf"
+     }
+    ]
+   },
+   {
+    "id": "starosta-a64fdd16accf5a49",
+    "sender": "Староста группы",
+    "date": "17-09-2026",
+    "time": "15:44:13",
+    "subject": "",
+    "message": "",
+    "message_markdown": "",
+    "is_read": null,
+    "files": [
+     {
+      "file_name": "zadanie4_25.pdf",
+      "file_url": "https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "kind": "study_plan",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n  <br/><h2>Группа ИСТ-2522</h2>\n<table class=\"simple-little-table\">\n <tr id='1'><td>17-09-2026 15:44:16</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf'>zadanie5_25.pdf</a> </td>\n\t </tr>\n  <tr id='1'><td>17-09-2026 15:44:13</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf'>zadanie4_25.pdf</a> </td>\n\t </tr>\n </table>\n",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n  <br/><h2>Группа ИСТ-2522</h2>\n<table class=\"simple-little-table\">\n <tr id='1'><td>17-09-2026 15:44:16</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf'>zadanie5_25.pdf</a> </td>\n\t </tr>\n  <tr id='1'><td>17-09-2026 15:44:13</td>\n    <td><a target=\"_blank\" href='https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf'>zadanie4_25.pdf</a> </td>\n\t </tr>\n </table>\n",
+  "expected": {
+   "plain": "Главная / Учеба / Файлы группы\n\nФайлы группы\nППС\nСтароста\n\nНа этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.\n\nГруппа ИСТ-2522\n17-09-2026 15:44:16\nzadanie5_25.pdf\n17-09-2026 15:44:13\nzadanie4_25.pdf",
+   "markdown": "[Главная](<https://lk.sut.ru/cabinet/>) / Учеба / Файлы группы\n\nФайлы группы\nППС\nСтароста\n\nНа этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.\n\nГруппа ИСТ-2522\n17-09-2026 15:44:16\n[zadanie5\\_25.pdf](<https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie5_25.pdf>)\n17-09-2026 15:44:13\n[zadanie4\\_25.pdf](<https://lk.sut.ru/cabinet/ini/subconto/groups/101/56634/zadanie4_25.pdf>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n\n  <br/><h2>Группа ИСТ-2521</h2>\n   <p><br />Вы имеете право загружать файлы для одногруппников.  </p>\n<table class=\"simple-little-table\">\n</table>\n\n   <p>Допустимые форматы файлов<small>(doc,docx,rtf,jpg,jpeg,png,pdf,xls,xlsx,txt), не болee 2 Mб</small></p>\n   <form target=\"putFile\" action=\"https://lk.sut.ru/cabinet//lib/file_load.php?key=56633&subconto=groups\" method='post' id='frm' enctype=\"multipart/form-data\">\n        <p> <input type=\"file\" name=\"userfile\" onchange=\"frm.submit();\" id='userfile' title=\"Загрузить файл\"/></p>\n   </form>\n   <iframe frameborder=\"0\" id=\"putFile\" style=\"width:300px;height:50;\" name=\"putFile\"></iframe>\n",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n\n  <br/><h2>Группа ИСТ-2521</h2>\n   <p><br />Вы имеете право загружать файлы для одногруппников.  </p>\n<table class=\"simple-little-table\">\n</table>\n\n   <p>Допустимые форматы файлов<small>(doc,docx,rtf,jpg,jpeg,png,pdf,xls,xlsx,txt), не болee 2 Mб</small></p>\n   <form target=\"putFile\" action=\"https://lk.sut.ru/cabinet//lib/file_load.php?key=56633&subconto=groups\" method='post' id='frm' enctype=\"multipart/form-data\">\n        <p> <input type=\"file\" name=\"userfile\" onchange=\"frm.submit();\" id='userfile' title=\"Загрузить файл\"/></p>\n   </form>\n   <iframe frameborder=\"0\" id=\"putFile\" style=\"width:300px;height:50;\" name=\"putFile\"></iframe>\n",
+  "expected": false
+ },
+ {
+  "kind": "starosta",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n\n  <br/><h2>Группа ИСТ-2521</h2>\n   <p><br />Вы имеете право загружать файлы для одногруппников.  </p>\n<table class=\"simple-little-table\">\n</table>\n\n   <p>Допустимые форматы файлов<small>(doc,docx,rtf,jpg,jpeg,png,pdf,xls,xlsx,txt), не болee 2 Mб</small></p>\n   <form target=\"putFile\" action=\"https://lk.sut.ru/cabinet//lib/file_load.php?key=56633&subconto=groups\" method='post' id='frm' enctype=\"multipart/form-data\">\n        <p> <input type=\"file\" name=\"userfile\" onchange=\"frm.submit();\" id='userfile' title=\"Загрузить файл\"/></p>\n   </form>\n   <iframe frameborder=\"0\" id=\"putFile\" style=\"width:300px;height:50;\" name=\"putFile\"></iframe>\n",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "\n<div class=\"breadcrumbs\"><small><span style=\"font: 13px Tahoma,Arial;\">\n<a href=\"https://lk.sut.ru/cabinet/\">Главная</a> / <a>Учеба</a> / <a onclick=\"$('#rightpanel').load('https://lk.sut.ru/cabinet/project/cabinet/forms/files_group.php');\">Файлы группы</a></span></small></div> <br/>\n<h2>Файлы группы</h2>\n    <div id=\"block_content\">\n    <div class ='mesin mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group_pr.php')\">ППС</a></div>\n    <div class ='mesout mesmenu' style=\"width: 45%; text-align: center;\"><a onclick=\"openpage('files_group.php?star')\">Староста</a></div>\n    <br /><br /><br /> </div>\n\n<p>На этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.</p>\n  <h4 style=\"color: red;\"></h4>\n\n  <br/><h2>Группа ИСТ-2521</h2>\n   <p><br />Вы имеете право загружать файлы для одногруппников.  </p>\n<table class=\"simple-little-table\">\n</table>\n\n   <p>Допустимые форматы файлов<small>(doc,docx,rtf,jpg,jpeg,png,pdf,xls,xlsx,txt), не болee 2 Mб</small></p>\n   <form target=\"putFile\" action=\"https://lk.sut.ru/cabinet//lib/file_load.php?key=56633&subconto=groups\" method='post' id='frm' enctype=\"multipart/form-data\">\n        <p> <input type=\"file\" name=\"userfile\" onchange=\"frm.submit();\" id='userfile' title=\"Загрузить файл\"/></p>\n   </form>\n   <iframe frameborder=\"0\" id=\"putFile\" style=\"width:300px;height:50;\" name=\"putFile\"></iframe>\n",
+  "expected": {
+   "plain": "Главная / Учеба / Файлы группы\n\nФайлы группы\nППС\nСтароста\n\nНа этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.\n\nГруппа ИСТ-2521\n\nВы имеете право загружать файлы для одногруппников.\nДопустимые форматы файлов(doc,docx,rtf,jpg,jpeg,png,pdf,xls,xlsx,txt), не болee 2 Mб",
+   "markdown": "[Главная](<https://lk.sut.ru/cabinet/>) / Учеба / Файлы группы\n\nФайлы группы\nППС\nСтароста\n\nНа этой странице отображаются файлы, которые загружает староста группы. Вы можете просматривать список загруженных файлов.\n\nГруппа ИСТ-2521\n\nВы имеете право загружать файлы для одногруппников.\nДопустимые форматы файлов(doc,docx,rtf,jpg,jpeg,png,pdf,xls,xlsx,txt), не болee 2 Mб"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<table class='simple-little-table'></table>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<table class='simple-little-table'></table>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<table class='simple-little-table'></table>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "zadanie5_25.pdf</a> </td><td><a href='#' onclick=\"dell(1,'zadanie5_25.pdf')\">Удалить</a></td>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "zadanie5_25.pdf</a> </td><td><a href='#' onclick=\"dell(1,'zadanie5_25.pdf')\">Удалить</a></td>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "zadanie5_25.pdf</a> </td><td><a href='#' onclick=\"dell(1,'zadanie5_25.pdf')\">Удалить</a></td>",
+  "expected": {
+   "plain": "zadanie5_25.pdf Удалить",
+   "markdown": "zadanie5\\_25.pdf Удалить"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<table class='simple-little-table'></table>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<table class='simple-little-table'></table>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<table class='simple-little-table'></table>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<html><body>Ошибка</body></html>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<html><body>Ошибка</body></html>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<html><body>Ошибка</body></html>",
+  "expected": {
+   "plain": "Ошибка",
+   "markdown": "Ошибка"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<html><body>Ошибка</body></html>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<html><body>Ошибка</body></html>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<html><body>Ошибка</body></html>",
+  "expected": {
+   "plain": "Ошибка",
+   "markdown": "Ошибка"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<a href=\"ini/one.pdf\">Один.pdf</a><br>\n<a href=\"/cabinet/ini/two.pdf?a=1&amp;b=2\"><b>Одинаковое имя.pdf</b></a><br>\n<a href=\"https://lk.sut.ru/cabinet/ini/three.pdf\">Одинаковое имя.pdf</a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<a href=\"ini/one.pdf\">Один.pdf</a><br>\n<a href=\"/cabinet/ini/two.pdf?a=1&amp;b=2\"><b>Одинаковое имя.pdf</b></a><br>\n<a href=\"https://lk.sut.ru/cabinet/ini/three.pdf\">Одинаковое имя.pdf</a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<a href=\"ini/one.pdf\">Один.pdf</a><br>\n<a href=\"/cabinet/ini/two.pdf?a=1&amp;b=2\"><b>Одинаковое имя.pdf</b></a><br>\n<a href=\"https://lk.sut.ru/cabinet/ini/three.pdf\">Одинаковое имя.pdf</a>",
+  "expected": {
+   "plain": "Один.pdf\nОдинаковое имя.pdf\nОдинаковое имя.pdf",
+   "markdown": "[Один.pdf](<https://lk.sut.ru/cabinet/ini/one.pdf>)\n[**Одинаковое имя.pdf**](<https://lk.sut.ru/cabinet/ini/two.pdf?a=1&b=2>)\n[Одинаковое имя.pdf](<https://lk.sut.ru/cabinet/ini/three.pdf>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td>",
+  "expected": false
+ },
+ {
+  "kind": "messages",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td>",
+  "expected": []
+ },
+ {
+  "kind": "group_files",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td>",
+  "expected": {
+   "group_name": null,
+   "entries": []
+  }
+ },
+ {
+  "kind": "study_plan",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td>",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td>",
+  "expected": {
+   "plain": "04-11-2026 14:00:00Тема",
+   "markdown": "04-11-2026 14:00:00Тема"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "</td><td>Преподаватель</td><td></td></tr></table>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "</td><td>Преподаватель</td><td></td></tr></table>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "</td><td>Преподаватель</td><td></td></tr></table>",
+  "expected": {
+   "plain": "Преподаватель",
+   "markdown": "Преподаватель"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<a href=\"ini/%D0%A4%D0%B0%D0%B9%D0%BB.pdf\"></a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<a href=\"ini/%D0%A4%D0%B0%D0%B9%D0%BB.pdf\"></a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<a href=\"ini/%D0%A4%D0%B0%D0%B9%D0%BB.pdf\"></a>",
+  "expected": {
+   "plain": "https://lk.sut.ru/cabinet/ini/%D0%A4%D0%B0%D0%B9%D0%BB.pdf",
+   "markdown": "[https://lk.sut.ru/cabinet/ini/%D0%A4%D0%B0%D0%B9%D0%BB.pdf](<https://lk.sut.ru/cabinet/ini/%D0%A4%D0%B0%D0%B9%D0%BB.pdf>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<a href=\" \">пусто</a><a href=\"javascript:noop()\">кнопка</a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<a href=\" \">пусто</a><a href=\"javascript:noop()\">кнопка</a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<a href=\" \">пусто</a><a href=\"javascript:noop()\">кнопка</a>",
+  "expected": {
+   "plain": "пустокнопка",
+   "markdown": "пустокнопка"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n        <table>\n            <tr id='tr_3768767'>\n                <td onclick=\"tr_click(3768767);\">27-03-2026 <small>14:56:26</small></td>\n                <td onclick=\"tr_click(3768767);\">Практическая работа №1</td>\n                <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx' target=\"_blank\">Prakticheskayarabota1.docx</a></td>\n                <td onclick=\"tr_click(3768767);\">Шишкин Александр Павлович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3768767\"></td>\n            </tr>\n            <tr id='show_3768767' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3768767\">Текст <strong>сообщения</strong></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n        <table>\n            <tr id='tr_3768767'>\n                <td onclick=\"tr_click(3768767);\">27-03-2026 <small>14:56:26</small></td>\n                <td onclick=\"tr_click(3768767);\">Практическая работа №1</td>\n                <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx' target=\"_blank\">Prakticheskayarabota1.docx</a></td>\n                <td onclick=\"tr_click(3768767);\">Шишкин Александр Павлович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3768767\"></td>\n            </tr>\n            <tr id='show_3768767' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3768767\">Текст <strong>сообщения</strong></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": false
+ },
+ {
+  "kind": "messages",
+  "html": "\n        <table>\n            <tr id='tr_3768767'>\n                <td onclick=\"tr_click(3768767);\">27-03-2026 <small>14:56:26</small></td>\n                <td onclick=\"tr_click(3768767);\">Практическая работа №1</td>\n                <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx' target=\"_blank\">Prakticheskayarabota1.docx</a></td>\n                <td onclick=\"tr_click(3768767);\">Шишкин Александр Павлович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3768767\"></td>\n            </tr>\n            <tr id='show_3768767' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3768767\">Текст <strong>сообщения</strong></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": [
+   {
+    "id": "3768767",
+    "date": "27-03-2026",
+    "time": "14:56:26",
+    "subject": "Практическая работа №1",
+    "sender": "Шишкин Александр Павлович",
+    "fileName": "Prakticheskayarabota1.docx",
+    "fileLink": "https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx",
+    "files": [
+     {
+      "file_name": "Prakticheskayarabota1.docx",
+      "file_url": "https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx"
+     }
+    ],
+    "content": "Текст сообщения"
+   }
+  ]
+ },
+ {
+  "kind": "group_files",
+  "html": "\n        <table>\n            <tr id='tr_3768767'>\n                <td onclick=\"tr_click(3768767);\">27-03-2026 <small>14:56:26</small></td>\n                <td onclick=\"tr_click(3768767);\">Практическая работа №1</td>\n                <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx' target=\"_blank\">Prakticheskayarabota1.docx</a></td>\n                <td onclick=\"tr_click(3768767);\">Шишкин Александр Павлович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3768767\"></td>\n            </tr>\n            <tr id='show_3768767' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3768767\">Текст <strong>сообщения</strong></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "group_name": null,
+   "entries": []
+  }
+ },
+ {
+  "kind": "study_plan",
+  "html": "\n        <table>\n            <tr id='tr_3768767'>\n                <td onclick=\"tr_click(3768767);\">27-03-2026 <small>14:56:26</small></td>\n                <td onclick=\"tr_click(3768767);\">Практическая работа №1</td>\n                <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx' target=\"_blank\">Prakticheskayarabota1.docx</a></td>\n                <td onclick=\"tr_click(3768767);\">Шишкин Александр Павлович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3768767\"></td>\n            </tr>\n            <tr id='show_3768767' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3768767\">Текст <strong>сообщения</strong></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "\n        <table>\n            <tr id='tr_3768767'>\n                <td onclick=\"tr_click(3768767);\">27-03-2026 <small>14:56:26</small></td>\n                <td onclick=\"tr_click(3768767);\">Практическая работа №1</td>\n                <td><a href='https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx' target=\"_blank\">Prakticheskayarabota1.docx</a></td>\n                <td onclick=\"tr_click(3768767);\">Шишкин Александр Павлович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3768767\"></td>\n            </tr>\n            <tr id='show_3768767' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3768767\">Текст <strong>сообщения</strong></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "plain": "27-03-2026 14:56:26\nПрактическая работа №1\nPrakticheskayarabota1.docx\nШишкин Александр Павлович\n\nТекст сообщения",
+   "markdown": "27-03-2026 14:56:26\nПрактическая работа №1\n[Prakticheskayarabota1.docx](<https://lk.sut.ru/cabinet/ini/subconto/sendto/101/3768767/Prakticheskayarabota1.docx>)\nШишкин Александр Павлович\n\nТекст **сообщения**"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n        <table>\n            <tr id='tr_3619896'>\n                <td onclick=\"tr_click(3619896);\">26-09-2025 <small>16:50:33</small></td>\n                <td onclick=\"tr_click(3619896);\">Ссылка на гугл диск</td>\n                <td></td>\n                <td onclick=\"tr_click(3619896);\">Метелёв Максим Владиславович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3619896\"></td>\n            </tr>\n            <tr id='show_3619896' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3619896\"></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n        <table>\n            <tr id='tr_3619896'>\n                <td onclick=\"tr_click(3619896);\">26-09-2025 <small>16:50:33</small></td>\n                <td onclick=\"tr_click(3619896);\">Ссылка на гугл диск</td>\n                <td></td>\n                <td onclick=\"tr_click(3619896);\">Метелёв Максим Владиславович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3619896\"></td>\n            </tr>\n            <tr id='show_3619896' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3619896\"></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": false
+ },
+ {
+  "kind": "messages",
+  "html": "\n        <table>\n            <tr id='tr_3619896'>\n                <td onclick=\"tr_click(3619896);\">26-09-2025 <small>16:50:33</small></td>\n                <td onclick=\"tr_click(3619896);\">Ссылка на гугл диск</td>\n                <td></td>\n                <td onclick=\"tr_click(3619896);\">Метелёв Максим Владиславович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3619896\"></td>\n            </tr>\n            <tr id='show_3619896' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3619896\"></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": [
+   {
+    "id": "3619896",
+    "date": "26-09-2025",
+    "time": "16:50:33",
+    "subject": "Ссылка на гугл диск",
+    "sender": "Метелёв Максим Владиславович",
+    "fileName": null,
+    "fileLink": null,
+    "files": [],
+    "content": ""
+   }
+  ]
+ },
+ {
+  "kind": "group_files",
+  "html": "\n        <table>\n            <tr id='tr_3619896'>\n                <td onclick=\"tr_click(3619896);\">26-09-2025 <small>16:50:33</small></td>\n                <td onclick=\"tr_click(3619896);\">Ссылка на гугл диск</td>\n                <td></td>\n                <td onclick=\"tr_click(3619896);\">Метелёв Максим Владиславович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3619896\"></td>\n            </tr>\n            <tr id='show_3619896' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3619896\"></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "group_name": null,
+   "entries": []
+  }
+ },
+ {
+  "kind": "study_plan",
+  "html": "\n        <table>\n            <tr id='tr_3619896'>\n                <td onclick=\"tr_click(3619896);\">26-09-2025 <small>16:50:33</small></td>\n                <td onclick=\"tr_click(3619896);\">Ссылка на гугл диск</td>\n                <td></td>\n                <td onclick=\"tr_click(3619896);\">Метелёв Максим Владиславович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3619896\"></td>\n            </tr>\n            <tr id='show_3619896' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3619896\"></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "\n        <table>\n            <tr id='tr_3619896'>\n                <td onclick=\"tr_click(3619896);\">26-09-2025 <small>16:50:33</small></td>\n                <td onclick=\"tr_click(3619896);\">Ссылка на гугл диск</td>\n                <td></td>\n                <td onclick=\"tr_click(3619896);\">Метелёв Максим Владиславович</td>\n                <td><input type=\"checkbox\" name='id_del[]' value=\"3619896\"></td>\n            </tr>\n            <tr id='show_3619896' style=\"display: none;\">\n                <td></td>\n                <td colspan=\"5\"><span id=\"annotation_3619896\"></span></td>\n            </tr>\n        </table>\n        ",
+  "expected": {
+   "plain": "26-09-2025 16:50:33\nСсылка на гугл диск\n\nМетелёв Максим Владиславович",
+   "markdown": "26-09-2025 16:50:33\nСсылка на гугл диск\n\nМетелёв Максим Владиславович"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n        <select name=\"adresat\">\n            <option value=0>...</option>\n            <option value=123>Иванов Иван Иванович</option>\n            <option value=\"456\">Петров Петр Петрович</option>\n        </select>\n        ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n        <select name=\"adresat\">\n            <option value=0>...</option>\n            <option value=123>Иванов Иван Иванович</option>\n            <option value=\"456\">Петров Петр Петрович</option>\n        </select>\n        ",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "\n        <select name=\"adresat\">\n            <option value=0>...</option>\n            <option value=123>Иванов Иван Иванович</option>\n            <option value=\"456\">Петров Петр Петрович</option>\n        </select>\n        ",
+  "expected": {
+   "plain": "...\nИванов Иван Иванович\nПетров Петр Петрович",
+   "markdown": "...\nИванов Иван Иванович\nПетров Петр Петрович"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \"\";\n            data.iditem = \"0\";\n            data.idinfo = \"3768440\";\n            data.name = \"document.pdf\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \"\";\n            data.iditem = \"0\";\n            data.idinfo = \"3768440\";\n            data.name = \"document.pdf\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \"\";\n            data.iditem = \"0\";\n            data.idinfo = \"3768440\";\n            data.name = \"document.pdf\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \" Файл <strong>bad.exe</strong> имеет недопустимое расширение. <br>\";\n            data.iditem = \"0\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \" Файл <strong>bad.exe</strong> имеет недопустимое расширение. <br>\";\n            data.iditem = \"0\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \" Файл <strong>bad.exe</strong> имеет недопустимое расширение. <br>\";\n            data.iditem = \"0\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \"\";\n            data.iditem = \"0\";\n            data.idinfo = \"3768440\";\n            data.name = \"Привет.docx\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \"\";\n            data.iditem = \"0\";\n            data.idinfo = \"3768440\";\n            data.name = \"Привет.docx\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "\n        <Script Language=\"JavaScript\">\n            var data = new Object;\n            data.errors = \"\";\n            data.iditem = \"0\";\n            data.idinfo = \"3768440\";\n            data.name = \"Привет.docx\";\n            window.parent.handleResponse(data);\n        </Script>\n        ",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<script type=\"text/javascript\">\n<!--\nparent.location='index.php?login=no';\n//-->\n</script>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<script type=\"text/javascript\">\n<!--\nparent.location='index.php?login=no';\n//-->\n</script>",
+  "expected": true
+ },
+ {
+  "kind": "render",
+  "html": "<script type=\"text/javascript\">\n<!--\nparent.location='index.php?login=no';\n//-->\n</script>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Высылаю первую лабораторную работу. <br>Основная задача: <b>Сделать блок-схему работы команды</b> <i>choice /c</i><br>Всё оформить в виде распечатанного отчёта.<br><b>Бригады до 3-4 человек.</b><br>Успехов, А.П. =)",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Высылаю первую лабораторную работу. <br>Основная задача: <b>Сделать блок-схему работы команды</b> <i>choice /c</i><br>Всё оформить в виде распечатанного отчёта.<br><b>Бригады до 3-4 человек.</b><br>Успехов, А.П. =)",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Высылаю первую лабораторную работу. <br>Основная задача: <b>Сделать блок-схему работы команды</b> <i>choice /c</i><br>Всё оформить в виде распечатанного отчёта.<br><b>Бригады до 3-4 человек.</b><br>Успехов, А.П. =)",
+  "expected": {
+   "plain": "Высылаю первую лабораторную работу.\nОсновная задача: Сделать блок-схему работы команды choice /c\nВсё оформить в виде распечатанного отчёта.\nБригады до 3-4 человек.\nУспехов, А.П. =)",
+   "markdown": "Высылаю первую лабораторную работу.\nОсновная задача: **Сделать блок-схему работы команды** *choice /c*\nВсё оформить в виде распечатанного отчёта.\n**Бригады до 3-4 человек.**\nУспехов, А.П. =)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Направляю 2-ю лабораторную работу и 3-ю практическую.<br/>\n<b>Что требуется для отчётности обязательно:</b><br/>\nСхемы по типу 6-й страницы из практики для трёх программ.",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Направляю 2-ю лабораторную работу и 3-ю практическую.<br/>\n<b>Что требуется для отчётности обязательно:</b><br/>\nСхемы по типу 6-й страницы из практики для трёх программ.",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Направляю 2-ю лабораторную работу и 3-ю практическую.<br/>\n<b>Что требуется для отчётности обязательно:</b><br/>\nСхемы по типу 6-й страницы из практики для трёх программ.",
+  "expected": {
+   "plain": "Направляю 2-ю лабораторную работу и 3-ю практическую.\nЧто требуется для отчётности обязательно:\nСхемы по типу 6-й страницы из практики для трёх программ.",
+   "markdown": "Направляю 2-ю лабораторную работу и 3-ю практическую.\n**Что требуется для отчётности обязательно:**\nСхемы по типу 6-й страницы из практики для трёх программ."
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": {
+   "plain": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\nАктуальный список сданных работ\n\nAssembler для DOS, Windows и Unix",
+   "markdown": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ](<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)\n\n[Assembler для DOS, Windows и Unix](<https://cloud.example.ru/index.php/s/KEY>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<table><tr><td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<table><tr><td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": false
+ },
+ {
+  "kind": "study_plan",
+  "html": "<table><tr><td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "<table><tr><td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": {
+   "plain": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\nАктуальный список сданных работ\n\nAssembler для DOS, Windows и Unix",
+   "markdown": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ](<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)\n\n[Assembler для DOS, Windows и Unix](<https://cloud.example.ru/index.php/s/KEY>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ](<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)\n\n[Assembler для DOS, Windows и Unix](<https://cloud.example.ru/index.php/s/KEY>)",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ](<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)\n\n[Assembler для DOS, Windows и Unix](<https://cloud.example.ru/index.php/s/KEY>)",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ](<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)\n\n[Assembler для DOS, Windows и Unix](<https://cloud.example.ru/index.php/s/KEY>)",
+  "expected": {
+   "plain": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ]()\n\n[Assembler для DOS, Windows и Unix]()",
+   "markdown": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n\\[Актуальный список сданных работ\\]()\n\n\\[Assembler для DOS, Windows и Unix\\]()"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Оценки: 5\\*, \\[допуск\\] \\<нет\\> \\& a\\_b\\_c \\`код\\` \\~",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Оценки: 5\\*, \\[допуск\\] \\<нет\\> \\& a\\_b\\_c \\`код\\` \\~",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Оценки: 5\\*, \\[допуск\\] \\<нет\\> \\& a\\_b\\_c \\`код\\` \\~",
+  "expected": {
+   "plain": "Оценки: 5\\*, \\[допуск\\] \\<нет\\> \\& a\\_b\\_c \\`код\\` \\~",
+   "markdown": "Оценки: 5\\\\\\*, \\\\\\[допуск\\\\\\] \\\\\\<нет\\\\\\> \\\\\\& a\\\\\\_b\\\\\\_c \\\\\\`код\\\\\\` \\\\\\~"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Тут: [https://disk.yandex.ru/d/KEY](<https://disk.yandex.ru/d/KEY>)",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Тут: [https://disk.yandex.ru/d/KEY](<https://disk.yandex.ru/d/KEY>)",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Тут: [https://disk.yandex.ru/d/KEY](<https://disk.yandex.ru/d/KEY>)",
+  "expected": {
+   "plain": "Тут: [https://disk.yandex.ru/d/KEY]()",
+   "markdown": "Тут: \\[https://disk.yandex.ru/d/KEY\\]()"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "[файл](<https://lk.sut.ru/cabinet/ini/file.pdf>) и кнопка",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "[файл](<https://lk.sut.ru/cabinet/ini/file.pdf>) и кнопка",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "[файл](<https://lk.sut.ru/cabinet/ini/file.pdf>) и кнопка",
+  "expected": {
+   "plain": "[файл]() и кнопка",
+   "markdown": "\\[файл\\]() и кнопка"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Пишите: [teacher@example.com](<mailto:teacher@example.com>)",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Пишите: [teacher@example.com](<mailto:teacher@example.com>)",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Пишите: [teacher@example.com](<mailto:teacher@example.com>)",
+  "expected": {
+   "plain": "Пишите: [teacher@example.com]()",
+   "markdown": "Пишите: \\[teacher@example.com\\]()"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<h2>Группа ИСТ-2522</h2><table class='simple-little-table' id='mytable'><tbody>\n        <tr id='tr_3849575' onclick=\"tr_click(3849575);\">\n           <td>21</td><td>Преподаватель</td>\n           <td width=\"80px\">10-09-2026 <small>13:24:39</small></td>\n           <td>ВМС</td>\n           <td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<h2>Группа ИСТ-2522</h2><table class='simple-little-table' id='mytable'><tbody>\n        <tr id='tr_3849575' onclick=\"tr_click(3849575);\">\n           <td>21</td><td>Преподаватель</td>\n           <td width=\"80px\">10-09-2026 <small>13:24:39</small></td>\n           <td>ВМС</td>\n           <td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": false
+ },
+ {
+  "kind": "messages",
+  "html": "<h2>Группа ИСТ-2522</h2><table class='simple-little-table' id='mytable'><tbody>\n        <tr id='tr_3849575' onclick=\"tr_click(3849575);\">\n           <td>21</td><td>Преподаватель</td>\n           <td width=\"80px\">10-09-2026 <small>13:24:39</small></td>\n           <td>ВМС</td>\n           <td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": []
+ },
+ {
+  "kind": "group_files",
+  "html": "<h2>Группа ИСТ-2522</h2><table class='simple-little-table' id='mytable'><tbody>\n        <tr id='tr_3849575' onclick=\"tr_click(3849575);\">\n           <td>21</td><td>Преподаватель</td>\n           <td width=\"80px\">10-09-2026 <small>13:24:39</small></td>\n           <td>ВМС</td>\n           <td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": {
+   "group_name": "ИСТ-2522",
+   "entries": []
+  }
+ },
+ {
+  "kind": "study_plan",
+  "html": "<h2>Группа ИСТ-2522</h2><table class='simple-little-table' id='mytable'><tbody>\n        <tr id='tr_3849575' onclick=\"tr_click(3849575);\">\n           <td>21</td><td>Преподаватель</td>\n           <td width=\"80px\">10-09-2026 <small>13:24:39</small></td>\n           <td>ВМС</td>\n           <td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "<h2>Группа ИСТ-2522</h2><table class='simple-little-table' id='mytable'><tbody>\n        <tr id='tr_3849575' onclick=\"tr_click(3849575);\">\n           <td>21</td><td>Преподаватель</td>\n           <td width=\"80px\">10-09-2026 <small>13:24:39</small></td>\n           <td>ВМС</td>\n           <td style=\"padding-left: 4px;text-align:left; \">",
+  "expected": {
+   "plain": "Группа ИСТ-2522\n21Преподаватель\n10-09-2026 13:24:39\nВМС",
+   "markdown": "Группа ИСТ-2522\n21Преподаватель\n10-09-2026 13:24:39\nВМС"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "</td>\n           <td> </td>\n        </tr></tbody></table>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "</td>\n           <td> </td>\n        </tr></tbody></table>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "</td>\n           <td> </td>\n        </tr></tbody></table>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "(<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "(<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "(<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)",
+  "expected": {
+   "plain": "()",
+   "markdown": "()"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<b>Первая строка<br>вторая строка</b>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<b>Первая строка<br>вторая строка</b>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<b>Первая строка<br>вторая строка</b>",
+  "expected": {
+   "plain": "Первая строка\nвторая строка",
+   "markdown": "**Первая строка**\n**вторая строка**"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Оценки: 5*, [допуск] <нет> & a_b_c `код` ~",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Оценки: 5*, [допуск] <нет> & a_b_c `код` ~",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Оценки: 5*, [допуск] <нет> & a_b_c `код` ~",
+  "expected": {
+   "plain": "Оценки: 5*, [допуск] <нет> & a_b_c `код` ~",
+   "markdown": "Оценки: 5\\*, \\[допуск\\] \\<нет\\> \\& a\\_b\\_c \\`код\\` \\~"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Тут: <a href=\"https://disk.yandex.ru/d/KEY\"></a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Тут: <a href=\"https://disk.yandex.ru/d/KEY\"></a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Тут: <a href=\"https://disk.yandex.ru/d/KEY\"></a>",
+  "expected": {
+   "plain": "Тут: https://disk.yandex.ru/d/KEY",
+   "markdown": "Тут: [https://disk.yandex.ru/d/KEY](<https://disk.yandex.ru/d/KEY>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<a href=\"/cabinet/ini/file.pdf\">файл</a> и <a href=\"javascript:void(0)\">кнопка</a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<a href=\"/cabinet/ini/file.pdf\">файл</a> и <a href=\"javascript:void(0)\">кнопка</a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<a href=\"/cabinet/ini/file.pdf\">файл</a> и <a href=\"javascript:void(0)\">кнопка</a>",
+  "expected": {
+   "plain": "файл и кнопка",
+   "markdown": "[файл](<https://lk.sut.ru/cabinet/ini/file.pdf>) и кнопка"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "Пишите: <a href=\"mailto:teacher@example.com\"></a>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "Пишите: <a href=\"mailto:teacher@example.com\"></a>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "Пишите: <a href=\"mailto:teacher@example.com\"></a>",
+  "expected": {
+   "plain": "Пишите: teacher@example.com",
+   "markdown": "Пишите: [teacher@example.com](<mailto:teacher@example.com>)"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "                <script type=\"text/javascript\">\r\n                  <!--\r\n                  //putsessionvalue(\"users\",\"0\");putsessionvalue(\"parole\",\"0\");\r\n                  parent.location='index.php?login=no';\r\n                  //-->\r\n                </script>    \r\n                ",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "                <script type=\"text/javascript\">\r\n                  <!--\r\n                  //putsessionvalue(\"users\",\"0\");putsessionvalue(\"parole\",\"0\");\r\n                  parent.location='index.php?login=no';\r\n                  //-->\r\n                </script>    \r\n                ",
+  "expected": true
+ },
+ {
+  "kind": "render",
+  "html": "                <script type=\"text/javascript\">\r\n                  <!--\r\n                  //putsessionvalue(\"users\",\"0\");putsessionvalue(\"parole\",\"0\");\r\n                  parent.location='index.php?login=no';\r\n                  //-->\r\n                </script>    \r\n                ",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<td>Ваш логин: ivanov, пароль выдан в деканате</td>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<td>Ваш логин: ivanov, пароль выдан в деканате</td>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<td>Ваш логин: ivanov, пароль выдан в деканате</td>",
+  "expected": {
+   "plain": "Ваш логин: ivanov, пароль выдан в деканате",
+   "markdown": "Ваш логин: ivanov, пароль выдан в деканате"
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<script>$.post(url, function(data) { if (data === 'session_error') { putsessionvalue('users','0'); putsessionvalue('parole','0'); parent.location='index.php?login=no'; } else { $('#rightpanel').html(data); } });</script>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<script>$.post(url, function(data) { if (data === 'session_error') { putsessionvalue('users','0'); putsessionvalue('parole','0'); parent.location='index.php?login=no'; } else { $('#rightpanel').html(data); } });</script>",
+  "expected": false
+ },
+ {
+  "kind": "render",
+  "html": "<script>$.post(url, function(data) { if (data === 'session_error') { putsessionvalue('users','0'); putsessionvalue('parole','0'); parent.location='index.php?login=no'; } else { $('#rightpanel').html(data); } });</script>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<form action='/lib/autentificationok.php'>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<form action='/lib/autentificationok.php'>",
+  "expected": true
+ },
+ {
+  "kind": "render",
+  "html": "<form action='/lib/autentificationok.php'>",
+  "expected": {
+   "plain": "",
+   "markdown": ""
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "<table><tr><td>Здравствуйте! У Вас нет прав доступа к этому курсу, напишите в деканат.</td></tr></table>",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "<table><tr><td>Здравствуйте! У Вас нет прав доступа к этому курсу, напишите в деканат.</td></tr></table>",
+  "expected": true
+ },
+ {
+  "kind": "study_plan",
+  "html": "<table><tr><td>Здравствуйте! У Вас нет прав доступа к этому курсу, напишите в деканат.</td></tr></table>",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "<table><tr><td>Здравствуйте! У Вас нет прав доступа к этому курсу, напишите в деканат.</td></tr></table>",
+  "expected": {
+   "plain": "Здравствуйте! У Вас нет прав доступа к этому курсу, напишите в деканат.",
+   "markdown": "Здравствуйте! У Вас нет прав доступа к этому курсу, напишите в деканат."
+  }
+ },
+ {
+  "kind": "pager",
+  "html": "\n<h2>Зачетка</h2>    Ход образовательного процесса: промежуточная аттестация<br /><br />\n<table class='simple-little-table'><tbody>\n    <tr><th align=\"center\" rowspan=\"2\">Курс</th>\n        <th align=\"center\" rowspan=\"2\">Семестр</th>\n        <th align=\"center\" rowspan=\"2\">Наименование учебных дисциплин и практик</th>\n        <th align=\"center\" rowspan=\"2\">Кол-во часов по уч.плану</th>\n        <th align=\"center\" colspan=\"2\">Оценка</th>\n        <th align=\"center\" rowspan=\"2\">ФИО преподавателя, дата сдачи экзамена (зачета)</th>\n    </tr>\n    <tr style=\"font-size: 10px;\">\n        <th align=\"center\">Экз./КР/КП</th>\n        <th align=\"center\">Зачет</th>\n    </tr>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-06-26</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Дискретная математика</td>\n         <td >108</td>\n                  <td ></td>\n         <td ><i>зачтено</i></td>\n         <td >Лесная Т.С.<br/><span style='font-size:10px'>2026-06-09</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Иностранный язык</td>\n         <td >108</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Синицына А.А., Солнцева Ю.М.<br/><span style='font-size:10px'>2026-06-17</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>История России</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i>4</i></td>\n         <td >Воронов И.И.<br/><span style='font-size:10px'>2026-06-11</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >3</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-01-13</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Физическая культура и спорт</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i></i></td>\n         <td >Асеев В.В.</td>\n</tbody></table>\n",
+  "expected": {
+   "last_page": null,
+   "total": null,
+   "found": false
+  }
+ },
+ {
+  "kind": "login",
+  "html": "\n<h2>Зачетка</h2>    Ход образовательного процесса: промежуточная аттестация<br /><br />\n<table class='simple-little-table'><tbody>\n    <tr><th align=\"center\" rowspan=\"2\">Курс</th>\n        <th align=\"center\" rowspan=\"2\">Семестр</th>\n        <th align=\"center\" rowspan=\"2\">Наименование учебных дисциплин и практик</th>\n        <th align=\"center\" rowspan=\"2\">Кол-во часов по уч.плану</th>\n        <th align=\"center\" colspan=\"2\">Оценка</th>\n        <th align=\"center\" rowspan=\"2\">ФИО преподавателя, дата сдачи экзамена (зачета)</th>\n    </tr>\n    <tr style=\"font-size: 10px;\">\n        <th align=\"center\">Экз./КР/КП</th>\n        <th align=\"center\">Зачет</th>\n    </tr>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-06-26</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Дискретная математика</td>\n         <td >108</td>\n                  <td ></td>\n         <td ><i>зачтено</i></td>\n         <td >Лесная Т.С.<br/><span style='font-size:10px'>2026-06-09</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Иностранный язык</td>\n         <td >108</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Синицына А.А., Солнцева Ю.М.<br/><span style='font-size:10px'>2026-06-17</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>История России</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i>4</i></td>\n         <td >Воронов И.И.<br/><span style='font-size:10px'>2026-06-11</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >3</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-01-13</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Физическая культура и спорт</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i></i></td>\n         <td >Асеев В.В.</td>\n</tbody></table>\n",
+  "expected": false
+ },
+ {
+  "kind": "study_plan",
+  "html": "\n<h2>Зачетка</h2>    Ход образовательного процесса: промежуточная аттестация<br /><br />\n<table class='simple-little-table'><tbody>\n    <tr><th align=\"center\" rowspan=\"2\">Курс</th>\n        <th align=\"center\" rowspan=\"2\">Семестр</th>\n        <th align=\"center\" rowspan=\"2\">Наименование учебных дисциплин и практик</th>\n        <th align=\"center\" rowspan=\"2\">Кол-во часов по уч.плану</th>\n        <th align=\"center\" colspan=\"2\">Оценка</th>\n        <th align=\"center\" rowspan=\"2\">ФИО преподавателя, дата сдачи экзамена (зачета)</th>\n    </tr>\n    <tr style=\"font-size: 10px;\">\n        <th align=\"center\">Экз./КР/КП</th>\n        <th align=\"center\">Зачет</th>\n    </tr>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-06-26</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Дискретная математика</td>\n         <td >108</td>\n                  <td ></td>\n         <td ><i>зачтено</i></td>\n         <td >Лесная Т.С.<br/><span style='font-size:10px'>2026-06-09</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Иностранный язык</td>\n         <td >108</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Синицына А.А., Солнцева Ю.М.<br/><span style='font-size:10px'>2026-06-17</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>История России</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i>4</i></td>\n         <td >Воронов И.И.<br/><span style='font-size:10px'>2026-06-11</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >3</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-01-13</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Физическая культура и спорт</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i></i></td>\n         <td >Асеев В.В.</td>\n</tbody></table>\n",
+  "expected": []
+ },
+ {
+  "kind": "render",
+  "html": "\n<h2>Зачетка</h2>    Ход образовательного процесса: промежуточная аттестация<br /><br />\n<table class='simple-little-table'><tbody>\n    <tr><th align=\"center\" rowspan=\"2\">Курс</th>\n        <th align=\"center\" rowspan=\"2\">Семестр</th>\n        <th align=\"center\" rowspan=\"2\">Наименование учебных дисциплин и практик</th>\n        <th align=\"center\" rowspan=\"2\">Кол-во часов по уч.плану</th>\n        <th align=\"center\" colspan=\"2\">Оценка</th>\n        <th align=\"center\" rowspan=\"2\">ФИО преподавателя, дата сдачи экзамена (зачета)</th>\n    </tr>\n    <tr style=\"font-size: 10px;\">\n        <th align=\"center\">Экз./КР/КП</th>\n        <th align=\"center\">Зачет</th>\n    </tr>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-06-26</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Дискретная математика</td>\n         <td >108</td>\n                  <td ></td>\n         <td ><i>зачтено</i></td>\n         <td >Лесная Т.С.<br/><span style='font-size:10px'>2026-06-09</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>Иностранный язык</td>\n         <td >108</td>\n                  <td >4</td>\n         <td ><i></i></td>\n         <td >Синицына А.А., Солнцева Ю.М.<br/><span style='font-size:10px'>2026-06-17</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>2</td>\n         <td style='text-align:left'>История России</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i>4</i></td>\n         <td >Воронов И.И.<br/><span style='font-size:10px'>2026-06-11</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Высшая математика</td>\n         <td >216</td>\n                  <td >3</td>\n         <td ><i></i></td>\n         <td >Алексеев А.Б.<br/><span style='font-size:10px'>2026-01-13</span></td>\n  <tr><td align='center' width='5%'>1</td>\n         <td align='center' width='5%'>1</td>\n         <td style='text-align:left'>Физическая культура и спорт</td>\n         <td >72</td>\n                  <td ></td>\n         <td ><i></i></td>\n         <td >Асеев В.В.</td>\n</tbody></table>\n",
+  "expected": {
+   "plain": "Зачетка\nХод образовательного процесса: промежуточная аттестация\n\nКурс\nСеместр\nНаименование учебных дисциплин и практик\nКол-во часов по уч.плану\nОценка\nФИО преподавателя, дата сдачи экзамена (зачета)\nЭкз./КР/КП\nЗачет\n1\n2\nВысшая математика\n216\n4\n\nАлексеев А.Б.\n2026-06-26\n1\n2\nДискретная математика\n108\n\nзачтено\nЛесная Т.С.\n2026-06-09\n1\n2\nИностранный язык\n108\n4\n\nСиницына А.А., Солнцева Ю.М.\n2026-06-17\n1\n2\nИстория России\n72\n\n4\nВоронов И.И.\n2026-06-11\n1\n1\nВысшая математика\n216\n3\n\nАлексеев А.Б.\n2026-01-13\n1\n1\nФизическая культура и спорт\n72\n\nАсеев В.В.",
+   "markdown": "Зачетка\nХод образовательного процесса: промежуточная аттестация\n\nКурс\nСеместр\nНаименование учебных дисциплин и практик\nКол-во часов по уч.плану\nОценка\nФИО преподавателя, дата сдачи экзамена (зачета)\nЭкз./КР/КП\nЗачет\n1\n2\nВысшая математика\n216\n4\n\nАлексеев А.Б.\n2026-06-26\n1\n2\nДискретная математика\n108\n\n*зачтено*\nЛесная Т.С.\n2026-06-09\n1\n2\nИностранный язык\n108\n4\n\nСиницына А.А., Солнцева Ю.М.\n2026-06-17\n1\n2\nИстория России\n72\n\n*4*\nВоронов И.И.\n2026-06-11\n1\n1\nВысшая математика\n216\n3\n\nАлексеев А.Б.\n2026-01-13\n1\n1\nФизическая культура и спорт\n72\n\nАсеев В.В."
+  }
+ },
+ {
+  "kind": "render",
+  "html": "Высылаю первую лабораторную работу. <br>Основная задача: <b>Сделать блок-схему работы команды</b> <i>choice /c</i><br>Всё оформить в виде распечатанного отчёта.<br><b>Бригады до 3-4 человек.</b><br>Успехов, А.П. =)",
+  "expected": {
+   "plain": "Высылаю первую лабораторную работу.\nОсновная задача: Сделать блок-схему работы команды choice /c\nВсё оформить в виде распечатанного отчёта.\nБригады до 3-4 человек.\nУспехов, А.П. =)",
+   "markdown": "Высылаю первую лабораторную работу.\nОсновная задача: **Сделать блок-схему работы команды** *choice /c*\nВсё оформить в виде распечатанного отчёта.\n**Бригады до 3-4 человек.**\nУспехов, А.П. =)"
+  }
+ },
+ {
+  "kind": "render",
+  "html": "Направляю 2-ю лабораторную работу и 3-ю практическую.<br/>\n<b>Что требуется для отчётности обязательно:</b><br/>\nСхемы по типу 6-й страницы из практики для трёх программ.",
+  "expected": {
+   "plain": "Направляю 2-ю лабораторную работу и 3-ю практическую.\nЧто требуется для отчётности обязательно:\nСхемы по типу 6-й страницы из практики для трёх программ.",
+   "markdown": "Направляю 2-ю лабораторную работу и 3-ю практическую.\n**Что требуется для отчётности обязательно:**\nСхемы по типу 6-й страницы из практики для трёх программ."
+  }
+ },
+ {
+  "kind": "render",
+  "html": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.<br>\r\n<a href=\"https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing\">Актуальный список сданных работ</a>\r\n<br><br>\r\n<a href=\"https://cloud.example.ru/index.php/s/KEY\">Assembler для DOS, Windows и Unix</a>",
+  "expected": {
+   "plain": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\nАктуальный список сданных работ\n\nAssembler для DOS, Windows и Unix",
+   "markdown": "Прикладываю табличку по ВМС, как было на ОИТ, кто что сдал.\n[Актуальный список сданных работ](<https://docs.google.com/spreadsheets/d/KEY/edit?usp=sharing>)\n\n[Assembler для DOS, Windows и Unix](<https://cloud.example.ru/index.php/s/KEY>)"
+  }
+ },
+ {
+  "kind": "render",
+  "html": "Мы совсем забыли про тесты. повторить лекции 1,1,4 и пройти\r\nТест Лекция 1 Основы Криптографии\r\nhttps://forms.gle/AAAA\r\nТест Лекция 2 Задачи Криптографии\r\nhttps://forms.gle/BBBB",
+  "expected": {
+   "plain": "Мы совсем забыли про тесты. повторить лекции 1,1,4 и пройти\nТест Лекция 1 Основы Криптографии\nhttps://forms.gle/AAAA\nТест Лекция 2 Задачи Криптографии\nhttps://forms.gle/BBBB",
+   "markdown": "Мы совсем забыли про тесты. повторить лекции 1,1,4 и пройти\nТест Лекция 1 Основы Криптографии\nhttps://forms.gle/AAAA\nТест Лекция 2 Задачи Криптографии\nhttps://forms.gle/BBBB"
+  }
+ },
+ {
+  "kind": "render",
+  "html": "Здравствуйте!\nКомментарии к отправленным группам файлам будут даны 3.09. на лекции.\n\nС уважением,\nк.и.н., доцент Петрова Анна Сергеевна",
+  "expected": {
+   "plain": "Здравствуйте!\nКомментарии к отправленным группам файлам будут даны 3.09. на лекции.\n\nС уважением,\nк.и.н., доцент Петрова Анна Сергеевна",
+   "markdown": "Здравствуйте!\nКомментарии к отправленным группам файлам будут даны 3.09. на лекции.\n\nС уважением,\nк.и.н., доцент Петрова Анна Сергеевна"
+  }
+ },
+ {
+  "kind": "messages",
+  "html": "<table><tr id=\"tr_123\">\n    <td>04-11-2026 <small>14:00:00</small></td><td>Тема</td>\n    <td><a href=\"ini/one.pdf\">Один.pdf</a><br>\n<a href=\"/cabinet/ini/two.pdf?a=1&amp;b=2\"><b>Одинаковое имя.pdf</b></a><br>\n<a href=\"https://lk.sut.ru/cabinet/ini/three.pdf\">Одинаковое имя.pdf</a></td><td>Преподаватель</td><td></td></tr></table>",
+  "expected": [
+   {
+    "id": "123",
+    "date": "04-11-2026",
+    "time": "14:00:00",
+    "subject": "Тема",
+    "sender": "Преподаватель",
+    "fileName": "Один.pdf",
+    "fileLink": "https://lk.sut.ru/cabinet/ini/one.pdf",
+    "files": [
+     {
+      "file_name": "Один.pdf",
+      "file_url": "https://lk.sut.ru/cabinet/ini/one.pdf"
+     },
+     {
+      "file_name": "Одинаковое имя.pdf",
+      "file_url": "https://lk.sut.ru/cabinet/ini/two.pdf?a=1&b=2"
+     },
+     {
+      "file_name": "Одинаковое имя.pdf",
+      "file_url": "https://lk.sut.ru/cabinet/ini/three.pdf"
+     }
+    ],
+    "content": ""
+   }
+  ]
+ }
+]

@@ -1,0 +1,17 @@
+{
+  "group_id": 55210,
+  "start_date": "2026-08-17",
+  "end_date": "2026-09-28",
+  "teachers": [
+    {
+      "teacher_id": 1187,
+      "subjects": ["Высшая математика", "Дискретная математика"],
+      "lessons_count": 24
+    },
+    {
+      "teacher_id": 902,
+      "subjects": ["Иностранный язык"],
+      "lessons_count": 8
+    }
+  ]
+}

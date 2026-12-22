@@ -1,0 +1,384 @@
+{
+  "scope": "forYou",
+  "session": "9f2c41aa07be13d2",
+  "items": [
+    {
+      "id": 9,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Кто идёт на первую пару?",
+      "createdAt": "2026-10-30T20:38:12",
+      "editedAt": null,
+      "editableUntil": "2026-10-31T20:38:12",
+      "clientPostId": "7B73665F-3F20-5313-3FC2-B6344A0075BE",
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [
+        {
+          "id": 6,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x1.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x2.webp",
+          "width": 500,
+          "height": 500,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "🌭",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "replyCount": 0,
+      "views": 1,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 8,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Кто-нибудь знает, где аудитория?",
+      "createdAt": "2026-10-30T20:33:33",
+      "editedAt": null,
+      "editableUntil": "2026-10-31T20:33:33",
+      "clientPostId": "16AA227F-023C-0291-A129-8FB3A513AB70",
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 4,
+      "replyCount": 2,
+      "views": 1,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 7,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": null,
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Хорошие новости для всей группы.",
+      "createdAt": "2026-10-30T16:48:56",
+      "editedAt": null,
+      "editableUntil": "2026-10-31T16:48:56",
+      "clientPostId": "979E6AF8-BF66-F1F6-8990-18A0BA502E66",
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "replyCount": 10,
+      "views": 1,
+      "topReply": {
+        "id": 60,
+        "postId": 7,
+        "rootReplyId": null,
+        "author": {
+          "userId": "u2",
+          "name": "Иван Петров",
+          "username": "ivan",
+          "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+        },
+        "body": "Конспект лежит в общей папке.",
+        "createdAt": "2026-10-30T17:14:35",
+        "isDeleted": false,
+        "isMine": false,
+        "replyTo": null,
+        "clientReplyId": "054BD947-988C-8B14-477E-6B49140E7764",
+        "reactions": [
+          {
+            "emoji": "🍌",
+            "count": 2
+          }
+        ],
+        "myReaction": null,
+        "reactionsVersion": 2,
+        "childCount": 0,
+        "reason": "author"
+      },
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 6,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Спасибо, очень помогло.",
+      "createdAt": "2026-10-28T14:53:54",
+      "editedAt": null,
+      "editableUntil": "2026-10-29T14:53:54",
+      "clientPostId": "B8686CF5-792E-AE39-4A22-7F437D8415D1",
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [
+        {
+          "id": 5,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x3.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x4.webp",
+          "width": 1290,
+          "height": 914,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "👍",
+          "count": 3
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 3,
+      "replyCount": 3,
+      "views": 4,
+      "topReply": {
+        "id": 27,
+        "postId": 6,
+        "rootReplyId": null,
+        "author": {
+          "userId": "u2",
+          "name": "Иван Петров",
+          "username": "ivan",
+          "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp"
+        },
+        "body": "Хорошие новости для всей группы.",
+        "createdAt": "2026-10-28T14:54:32",
+        "isDeleted": false,
+        "isMine": false,
+        "replyTo": null,
+        "clientReplyId": "DB4B461B-C669-10F5-3FFD-29C4175922D4",
+        "reactions": [
+          {
+            "emoji": "🍌",
+            "count": 2
+          }
+        ],
+        "myReaction": null,
+        "reactionsVersion": 2,
+        "childCount": 1,
+        "reason": "answered"
+      },
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 1,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": null,
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Проверьте расписание на следующую неделю.",
+      "createdAt": "2026-10-27T21:12:32",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T21:12:32",
+      "clientPostId": "7B122B9B-9BCE-4DE3-A344-1765FD7B2EAA",
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": {
+        "options": [
+          {
+            "id": 1,
+            "title": "Нет",
+            "votes": 0
+          },
+          {
+            "id": 2,
+            "title": "Позже",
+            "votes": 2
+          }
+        ],
+        "totalVotes": 2,
+        "myVote": null,
+        "closesAt": "2026-11-03T21:12:32",
+        "isClosed": false
+      },
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "🍌",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 4,
+      "replyCount": 16,
+      "views": 5,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 4,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Вопрос по лабораторной: что сдавать?",
+      "createdAt": "2026-10-27T23:48:23",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T23:48:23",
+      "clientPostId": "CFC1C43A-E73E-CAA0-5954-2B99C2711607",
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [
+        {
+          "id": 3,
+          "url": "https://api.example/get_media?file_path=media/feed_photos/x5.webp",
+          "previewUrl": "https://api.example/get_media?file_path=media/feed_photos/x6.webp",
+          "width": 1920,
+          "height": 2560,
+          "placeholder": "UklGRhoAAABXRUJQVlA4TA0AAAAvAAAAEAcQERGIiP4HAA=="
+        }
+      ],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "❤",
+          "count": 2
+        }
+      ],
+      "myReaction": null,
+      "reactionsVersion": 2,
+      "replyCount": 1,
+      "views": 5,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    }
+  ],
+  "nextCursor": null,
+  "hasMore": false,
+  "seenBoundaryPostId": null,
+  "newCount": 0,
+  "throttled": false,
+  "refreshAfterSeconds": 10
+}

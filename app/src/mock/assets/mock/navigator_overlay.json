@@ -1,0 +1,184 @@
+{
+ "version": 1,
+ "campus": "b22",
+ "revision": 1,
+ "kinds": [
+  {
+   "key": "cooler",
+   "title": "Кулер",
+   "pluralTitle": "Кулеры",
+   "symbol": "drop.fill",
+   "color": "#2E9BD6",
+   "keywords": [
+    "вода",
+    "попить",
+    "питьевая"
+   ],
+   "featured": true,
+   "sort": 10
+  },
+  {
+   "key": "vending_food",
+   "title": "Вендинг с едой",
+   "pluralTitle": "Автоматы с едой",
+   "symbol": "takeoutbag.and.cup.and.straw.fill",
+   "color": "#E08A2E",
+   "group": "food",
+   "keywords": [
+    "автомат",
+    "снеки",
+    "перекусить"
+   ],
+   "featured": true,
+   "sort": 20
+  },
+  {
+   "key": "vending_coffee",
+   "title": "Кофейный автомат",
+   "pluralTitle": "Кофейные автоматы",
+   "symbol": "cup.and.saucer.fill",
+   "color": "#A8703C",
+   "group": "food",
+   "keywords": [
+    "кофе",
+    "чай"
+   ],
+   "featured": true,
+   "sort": 30
+  },
+  {
+   "key": "printer",
+   "title": "Печать и копирование",
+   "pluralTitle": "Печать и копирование",
+   "symbol": "printer.fill",
+   "color": "#6B7280",
+   "keywords": [
+    "принтер",
+    "распечатать",
+    "ксерокс"
+   ],
+   "featured": true,
+   "sort": 40
+  },
+  {
+   "key": "atm",
+   "title": "Банкомат",
+   "pluralTitle": "Банкоматы",
+   "symbol": "banknote.fill",
+   "color": "#3F9E5A",
+   "keywords": [
+    "наличные",
+    "карта"
+   ],
+   "sort": 50
+  }
+ ],
+ "points": [
+  {
+   "id": 1,
+   "kind": "cooler",
+   "floor": 1,
+   "x": 912,
+   "y": 656
+  },
+  {
+   "id": 2,
+   "kind": "cooler",
+   "floor": 2,
+   "x": 912,
+   "y": 1301.5
+  },
+  {
+   "id": 3,
+   "kind": "cooler",
+   "floor": 4,
+   "x": 192,
+   "y": 659,
+   "status": "outOfOrder",
+   "statusNote": "нет стаканчиков, обещают привезти в среду"
+  },
+  {
+   "id": 4,
+   "kind": "cooler",
+   "floor": 5,
+   "x": 912,
+   "y": 575
+  },
+  {
+   "id": 5,
+   "kind": "vending_food",
+   "floor": 1,
+   "x": 888,
+   "y": 248,
+   "description": "Купюры не принимает, только карта",
+   "hours": [
+    {
+     "kind": "open",
+     "from": "08:00",
+     "to": "20:00",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 6,
+   "kind": "vending_coffee",
+   "floor": 1,
+   "x": 1497,
+   "y": 248,
+   "title": "Кофе у гардероба"
+  },
+  {
+   "id": 7,
+   "kind": "vending_coffee",
+   "floor": 3,
+   "x": 1539,
+   "y": 1447
+  },
+  {
+   "id": 8,
+   "kind": "printer",
+   "floor": 2,
+   "x": 192,
+   "y": 1301.5,
+   "description": "Печать и сканирование, оплата картой",
+   "hours": [
+    {
+     "kind": "open",
+     "from": "09:00",
+     "to": "18:00",
+     "weekdays": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ]
+    }
+   ]
+  },
+  {
+   "id": 9,
+   "kind": "printer",
+   "floor": 6,
+   "x": 1632,
+   "y": 266,
+   "status": "closed",
+   "statusNote": "до конца ремонта этажа"
+  },
+  {
+   "id": 10,
+   "kind": "atm",
+   "floor": 1,
+   "x": 900.2,
+   "y": 668
+  }
+ ],
+ "places": []
+}

@@ -1,0 +1,90 @@
+{
+ "query": "матве",
+ "correction": null,
+ "topHit": null,
+ "sections": [
+  {
+   "id": "people",
+   "title": "Чаты и люди",
+   "items": [
+    {
+     "id": "user:u-nouser",
+     "kind": "person",
+     "title": "Матвей Котов",
+     "titleHighlights": [
+      [
+       0,
+       5
+      ]
+     ],
+     "subtitle": null,
+     "path": [],
+     "icon": "person.crop.circle.fill",
+     "color": "gray",
+     "link": null,
+     "action": null,
+     "locked": null,
+     "userId": "u-nouser",
+     "username": null,
+     "avatarUrl": null,
+     "isFriend": false
+    },
+    {
+     "id": "user:u-anna",
+     "kind": "chat",
+     "title": "Анна Матвеева",
+     "titleHighlights": [
+      [
+       5,
+       10
+      ]
+     ],
+     "subtitle": "@anna_m",
+     "path": [],
+     "icon": "person.crop.circle.fill",
+     "color": "gray",
+     "link": "bonchhub://messages/chat/42?peer=u-anna",
+     "action": null,
+     "locked": null,
+     "userId": "u-anna",
+     "username": "anna_m",
+     "avatarUrl": null,
+     "isFriend": false,
+     "chatId": 42
+    }
+   ],
+   "total": 2,
+   "hasMore": false
+  },
+  {
+   "id": "teachers",
+   "title": "Преподаватели",
+   "items": [
+    {
+     "id": "teacher:301",
+     "kind": "teacher",
+     "title": "Матвеев Пётр Ильич",
+     "titleHighlights": [
+      [
+       0,
+       5
+      ]
+     ],
+     "subtitle": "доцент",
+     "path": [],
+     "icon": "person.text.rectangle.fill",
+     "color": "orange",
+     "link": "bonchhub://menu/teachers",
+     "action": null,
+     "locked": null,
+     "teacherId": 301,
+     "photoUrl": null,
+     "rating": 4.5
+    }
+   ],
+   "total": 1,
+   "hasMore": false
+  }
+ ],
+ "partial": []
+}

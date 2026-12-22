@@ -1,0 +1,37 @@
+{
+  "spotlights": [
+    {
+      "id": 12,
+      "trigger": "launch",
+      "eyebrow": "Бета-тест",
+      "title": "Попробуйте новое первым",
+      "body": "Оставьте почту — пришлём приглашение.",
+      "image": null,
+      "action": null,
+      "form": {
+        "fields": [
+          {"key": "email", "kind": "email", "label": "Почта", "placeholder": "name@example.com", "required": true, "value": "anna@example.com"},
+          {"key": "device", "kind": "choice", "label": "Телефон", "required": false, "options": ["iPhone", "Android"], "value": "Android"},
+          {"key": "wish", "kind": "hologram", "label": "Пожелание", "required": false},
+          {"key": "", "kind": "text", "label": "Без ключа", "required": false},
+          {"key": "agree", "kind": "consent", "label": "Можно написать мне на почту", "required": true, "value": true}
+        ],
+        "submitTitle": "Записаться",
+        "successTitle": "Вы в списке!",
+        "successBody": ""
+      }
+    },
+    {
+      "id": 13,
+      "trigger": "launch",
+      "title": "Только галочка",
+      "body": "",
+      "form": {
+        "fields": [{"key": "agree", "kind": "consent", "label": "Согласен", "required": true}],
+        "submitTitle": "Отправить",
+        "successTitle": "Спасибо!",
+        "successBody": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+[
+  {
+    "type": "feed_post_updated",
+    "topic": "feed-post:118",
+    "post": {
+      "id": 118,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Исправленный текст",
+      "createdAt": "2026-10-27T10:15:00",
+      "editedAt": "2026-10-27T12:30:00",
+      "editableUntil": "2026-10-28T10:15:00",
+      "clientPostId": null,
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": {
+        "options": [
+          {
+            "id": 31,
+            "title": "Иду",
+            "votes": 5
+          },
+          {
+            "id": 32,
+            "title": "Не иду",
+            "votes": 1
+          }
+        ],
+        "totalVotes": 6,
+        "myVote": 31,
+        "closesAt": "2026-10-28T10:15:00",
+        "isClosed": false
+      },
+      "lesson": null,
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "replyCount": 0,
+      "views": 0,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": false,
+        "replyDenial": {
+          "code": "sign_in",
+          "message": "Войдите в профиль, чтобы отвечать."
+        },
+        "canReact": false,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    }
+  },
+  {
+    "type": "feed_post_deleted",
+    "topic": "feed-post:118",
+    "postId": 118
+  },
+  {
+    "type": "feed_post_reactions",
+    "topic": "feed-post:118",
+    "postId": 118,
+    "reactions": [
+      {
+        "emoji": "🔥",
+        "count": 4
+      }
+    ],
+    "reactionsVersion": 5
+  },
+  {
+    "type": "feed_reply_created",
+    "topic": "feed-post:118",
+    "postId": 118,
+    "replyCount": 8,
+    "reply": {
+      "id": 510,
+      "postId": 118,
+      "rootReplyId": 501,
+      "author": {
+        "userId": "u3",
+        "name": "Катя",
+        "username": null,
+        "avatarUrl": null
+      },
+      "body": "Да",
+      "createdAt": "2026-10-27T12:00:00",
+      "isDeleted": false,
+      "isMine": false,
+      "replyTo": null,
+      "clientReplyId": "uuid-9",
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0
+    }
+  },
+  {
+    "type": "feed_reply_deleted",
+    "topic": "feed-post:118",
+    "postId": 118,
+    "replyId": 510,
+    "replyCount": 7
+  },
+  {
+    "type": "feed_reply_reactions",
+    "topic": "feed-post:118",
+    "postId": 118,
+    "replyId": 501,
+    "reactions": [
+      {
+        "emoji": "❤",
+        "count": 1
+      }
+    ],
+    "reactionsVersion": 1
+  },
+  {
+    "type": "feed_poll",
+    "topic": "feed-post:118",
+    "postId": 118,
+    "poll": {
+      "options": [
+        {
+          "id": 31,
+          "title": "Иду",
+          "votes": 5
+        },
+        {
+          "id": 32,
+          "title": "Не иду",
+          "votes": 1
+        }
+      ],
+      "totalVotes": 6,
+      "myVote": null,
+      "closesAt": "2026-10-28T10:15:00",
+      "isClosed": false
+    }
+  },
+  {
+    "type": "feed_post_deleted",
+    "topic": "feed-post:119",
+    "postId": 119
+  },
+  {
+    "type": "feed_something_new",
+    "topic": "feed-post:118",
+    "postId": 118
+  },
+  {
+    "type": "feed_reply_created",
+    "topic": "feed-post:118",
+    "postId": 118,
+    "replyCount": 8
+  },
+  {
+    "type": "feed_reply_deleted",
+    "topic": "feed-post:118",
+    "postId": 118
+  }
+]

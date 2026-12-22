@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="notification_feed_title">Уведомления</string>
+    <string name="notification_feed_bell">Уведомления</string>
+    <string name="notification_feed_bell_all_read">Все прочитаны</string>
+    <string name="notification_feed_more">Ещё</string>
+
+    <string name="notification_feed_today">Сегодня</string>
+    <string name="notification_feed_yesterday">Вчера</string>
+
+    <string name="notification_feed_filter_all">Все</string>
+    <string name="notification_feed_filter_schedule">Расписание</string>
+    <string name="notification_feed_filter_study">Учёба</string>
+    <string name="notification_feed_filter_messages">Сообщения</string>
+    <string name="notification_feed_filter_app">Приложение</string>
+    <string name="notification_feed_filters">Категории</string>
+
+    <string name="notification_feed_mark_all_read">Прочитать все</string>
+    <string name="notification_feed_clear">Очистить</string>
+    <string name="notification_feed_clear_title">Очистить уведомления?</string>
+    <string name="notification_feed_clear_body">Список опустеет на всех ваших устройствах. Сами оценки, файлы и сообщения останутся на месте.</string>
+    <string name="notification_feed_settings">Настройки уведомлений</string>
+
+    <string name="notification_feed_mark_read">Прочитать</string>
+    <string name="notification_feed_delete">Удалить</string>
+    <string name="notification_feed_open">Открыть</string>
+    <string name="notification_feed_row_actions">действия с уведомлением</string>
+
+    <string name="notification_feed_empty_title">Уведомлений нет</string>
+    <string name="notification_feed_empty_body">Здесь появятся изменения в расписании, оценки, файлы группы и всё остальное, о чём мы вам сообщаем.</string>
+    <string name="notification_feed_filter_empty_title">Здесь пусто</string>
+    <string name="notification_feed_filter_empty_body">В этой категории пока нет уведомлений.</string>
+    <string name="notification_feed_signed_out_title">Войдите в аккаунт</string>
+    <string name="notification_feed_signed_out_body">Уведомления приходят на ваш аккаунт — войдите, чтобы увидеть их.</string>
+    <string name="notification_feed_sign_in">Войти</string>
+    <string name="notification_feed_load_more_failed">Не удалось загрузить ещё</string>
+    <string name="notification_feed_refresh_failed">Не удалось обновить уведомления</string>
+
+    <string name="notification_feed_new_message">Новое сообщение</string>
+    <string name="notification_feed_repeats">×%1$d</string>
+    <string name="notification_feed_spoken_unread">Не прочитано.</string>
+    <string name="notification_feed_spoken_read">Прочитано.</string>
+</resources>

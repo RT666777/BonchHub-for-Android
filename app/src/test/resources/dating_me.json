@@ -1,0 +1,29 @@
+{
+  "profile": {
+    "userId": "u-anna",
+    "firstName": "Анна",
+    "content": {
+      "modes": ["relationship", "study", "hiking"],
+      "birthDate": "2005-03-10",
+      "gender": "female",
+      "audience": "men",
+      "photos": [
+        {"id": "17", "url": "https://api.example/dating/photos/17/preview", "fullUrl": "https://api.example/dating/photos/17/full",
+         "width": 1536, "height": 2048, "placeholder": "UklGRiQAAABXRUJQVlA4IBgAAAAwAQCdASoBAAEAAwA0JaQAA3AA/vuUAAA="},
+        {"id": "18", "url": "https://api.example/dating/photos/18/preview",
+         "width": null, "height": null, "placeholder": null}
+      ],
+      "answers": [{"promptId": "spb_place", "answer": "Новая Голландия"}],
+      "interestIds": ["coffee", "books"],
+      "about": "Люблю длинные прогулки по набережным.",
+      "showsAcademic": true,
+      "hidesFromClassmates": false
+    },
+    "status": "hidden",
+    "moderationReason": "На анкету пожаловались несколько человек.",
+    "academic": {"faculty": "ИКСС", "course": 2},
+    "isVerifiedStudent": true,
+    "createdAt": "2026-11-15T09:00:00Z",
+    "lastSeenAt": "2026-11-15T09:10:00Z"
+  }
+}

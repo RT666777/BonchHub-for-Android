@@ -1,0 +1,60 @@
+{
+ "query": "зачетка",
+ "correction": null,
+ "topHit": null,
+ "sections": [
+  {
+   "id": "settings",
+   "title": "Настройки и разделы",
+   "items": [
+    {
+     "id": "catalog:section.zachetka",
+     "kind": "section",
+     "title": "Зачётка",
+     "titleHighlights": [
+      [
+       0,
+       7
+      ]
+     ],
+     "subtitle": "Меню › Учёба",
+     "path": [
+      "Меню",
+      "Учёба"
+     ],
+     "icon": "list.bullet.rectangle.portrait.fill",
+     "color": "purple",
+     "link": "bonchhub://menu/zachetka",
+     "action": null,
+     "locked": "university_account"
+    },
+    {
+     "id": "catalog:setting.notifications.zachetka",
+     "kind": "setting",
+     "title": "Оценки в зачётке",
+     "titleHighlights": [
+      [
+       9,
+       15
+      ]
+     ],
+     "subtitle": "Профиль › Настройки уведомлений › Учёба",
+     "path": [
+      "Профиль",
+      "Настройки уведомлений",
+      "Учёба"
+     ],
+     "icon": "list.bullet.rectangle.portrait.fill",
+     "color": "purple",
+     "link": "bonchhub://profile/notifications?highlight=notifications-zachetka",
+     "action": null,
+     "locked": null,
+     "anchor": "notifications-zachetka"
+    }
+   ],
+   "total": 2,
+   "hasMore": false
+  }
+ ],
+ "partial": []
+}

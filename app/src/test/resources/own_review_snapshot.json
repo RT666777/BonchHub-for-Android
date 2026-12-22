@@ -1,0 +1,21 @@
+{
+  "teacherId": 1187,
+  "review": {
+    "id": 4412,
+    "teacherId": 1187,
+    "text": "Объясняет спокойно и по делу.",
+    "stars": 5,
+    "isAnonymous": false,
+    "author": "Марина Гусева",
+    "createdAt": "2026-09-18 23:51:07",
+    "editedAt": "2026-09-19 09:12:40"
+  },
+  "limits": {
+    "editsPerDay": 3,
+    "editsLeft": 0,
+    "editAvailableInSeconds": 3600,
+    "createBlockedReason": null,
+    "createAvailableInSeconds": null,
+    "recreateCooldownHours": 24
+  }
+}

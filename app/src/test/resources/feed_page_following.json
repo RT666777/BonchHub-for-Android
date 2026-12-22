@@ -1,0 +1,93 @@
+{
+  "scope": "following",
+  "session": null,
+  "items": [
+    {
+      "id": 118,
+      "author": {
+        "userId": "u1",
+        "name": "Анна Иванова",
+        "username": "anna",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Конспект по матанализу выложен в общую папку.",
+      "createdAt": "2026-10-27T10:15:00",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T10:15:00",
+      "clientPostId": null,
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": null,
+      "lesson": null,
+      "reactions": [
+        {
+          "emoji": "🔥",
+          "count": 3
+        }
+      ],
+      "myReaction": "🔥",
+      "reactionsVersion": 3,
+      "replyCount": 2,
+      "views": 14,
+      "topReply": null,
+      "isSeen": true,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": true,
+        "replyDenial": null,
+        "canReact": true,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    },
+    {
+      "id": 117,
+      "author": {
+        "userId": "u2",
+        "name": "Иван Петров",
+        "username": "ivan",
+        "avatarUrl": "https://api.example/get_media?file_path=media/avatars/x.webp",
+        "group": "ИКПИ-21",
+        "isOfficial": false,
+        "profileVisible": true
+      },
+      "body": "Кто идёт на консультацию?",
+      "createdAt": "2026-10-27T10:15:00",
+      "editedAt": null,
+      "editableUntil": "2026-10-28T10:15:00",
+      "clientPostId": null,
+      "audience": "everyone",
+      "replyPolicy": "everyone",
+      "photos": [],
+      "poll": null,
+      "lesson": null,
+      "reactions": [],
+      "myReaction": null,
+      "reactionsVersion": 0,
+      "replyCount": 0,
+      "views": 0,
+      "topReply": null,
+      "isSeen": false,
+      "capabilities": {
+        "isMine": false,
+        "isModerator": false,
+        "canReply": true,
+        "replyDenial": null,
+        "canReact": true,
+        "canDelete": false,
+        "followsAuthor": false
+      }
+    }
+  ],
+  "nextCursor": "c:117",
+  "hasMore": true,
+  "seenBoundaryPostId": null,
+  "newCount": 0,
+  "throttled": false,
+  "refreshAfterSeconds": 0
+}

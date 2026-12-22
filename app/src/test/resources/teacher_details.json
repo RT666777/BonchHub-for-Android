@@ -1,0 +1,55 @@
+{
+  "id": 1187,
+  "full_name": "Алексеев Алексей Борисович",
+  "short_name": "Алексеев А.Б.",
+  "photo": "https://sut.ru/teachers/1187.jpg",
+  "photos": ["https://sut.ru/teachers/1187-2.jpg"],
+  "description": "Кандидат технических наук, читает курс высшей математики с 2011 года.",
+  "rating": 4.6,
+  "reviews_count": 3,
+  "reviews": [
+    {
+      "id": 4412,
+      "review_date": "2026-08-13 23:51:07",
+      "review_text": "Объясняет спокойно и по делу, на консультациях всегда отвечает.",
+      "author": "Марина Гусева",
+      "email": "marina@example.invalid",
+      "stars": 5,
+      "is_anonymous": false,
+      "edited_at": "2026-08-15 09:12:40"
+    },
+    {
+      "id": 4390,
+      "review_date": "2026-06-30 12:04:55",
+      "review_text": "Спрашивает строго, но по программе.",
+      "author": "Анонимно",
+      "email": null,
+      "stars": 4,
+      "is_anonymous": true
+    },
+    {
+      "id": 4102,
+      "review_date": null,
+      "review_text": "Отзыв без даты — импортирован из старой базы.",
+      "author": "Пользователь",
+      "email": null,
+      "stars": 9,
+      "is_anonymous": false
+    }
+  ],
+  "phone": "+7 (812) 000-00-00",
+  "email": "alekseev@sut.ru",
+  "address": "пр. Большевиков, 22/1, ауд. 501",
+  "position": "Доцент",
+  "degree": "Кандидат технических наук",
+  "academic_title": "Доцент",
+  "disciplines": "Высшая математика; Дискретная математика",
+  "department": "Кафедра высшей математики",
+  "profile_url": "https://sut.ru/teachers/1187",
+  "ai_summary": {
+    "text": "  Объясняет спокойно и по делу, на консультациях отвечает. Спрашивает строго, но по программе.\n",
+    "reviews_count": 12,
+    "tags_count": 7,
+    "generated_at": "2026-11-28T21:30:00Z"
+  }
+}

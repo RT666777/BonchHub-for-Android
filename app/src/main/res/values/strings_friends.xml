@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="friends_title">Друзья</string>
+    <string name="friends_tab_friends">Друзья</string>
+    <string name="friends_tab_requests">Заявки</string>
+    <string name="friends_tab_followers">Подписчики</string>
+    <string name="friends_tab_following">Подписки</string>
+    <string name="friends_tabs_description">Разделы друзей</string>
+    <string name="friends_search">Поиск по имени</string>
+
+    <string name="friends_header_online">В сети · %1$d</string>
+    <string name="friends_header_others">Остальные</string>
+    <string name="friends_header_requests_new">Новые</string>
+    <string name="friends_header_requests_sent">Отправленные</string>
+    <string name="friends_header_followers">Подписаны на вас</string>
+    <string name="friends_header_following">Вы подписаны</string>
+    <string name="friends_header_mutual">Общие · %1$d</string>
+
+    <string name="friends_empty_title">Друзей пока нет</string>
+    <string name="friends_empty_body">Друзья — те, с кем вы подписаны друг на друга.</string>
+    <string name="friends_requests_empty_title">Заявок нет</string>
+    <string name="friends_followers_empty_title">Подписчиков нет</string>
+    <string name="friends_followers_empty_body">Здесь будут те, кто подписан на вас, но не у вас в друзьях.</string>
+    <string name="friends_following_empty_title">Подписок нет</string>
+    <string name="friends_following_empty_body">Здесь будут те, на кого вы подписаны, но кто не у вас в друзьях.</string>
+    <string name="friends_find_people">Найти людей</string>
+
+    <string name="friends_last_seen">был(а) %1$s</string>
+    <string name="friends_subtitle_waiting">ждёт ответа</string>
+    <string name="friends_subtitle_kept">оставили в подписчиках</string>
+    <string name="friends_subtitle_self">это вы</string>
+    <string name="friends_new_request">Новая заявка</string>
+
+    <string name="friends_action_write">Написать</string>
+    <string name="friends_action_accept">Принять</string>
+    <string name="friends_action_keep">Оставить</string>
+    <string name="friends_action_keep_long">Оставить в подписчиках</string>
+    <string name="friends_action_revoke">Отозвать</string>
+    <string name="friends_action_revoke_long">Отозвать заявку</string>
+    <string name="friends_action_add">Добавить</string>
+    <string name="friends_action_add_long">Добавить в друзья</string>
+    <string name="friends_action_unfollow">Отписаться</string>
+    <string name="friends_action_request_sent">Заявка</string>
+    <string name="friends_action_request_sent_description">Заявка отправлена. Отозвать</string>
+    <string name="friends_action_remove_friend">Удалить из друзей</string>
+    <string name="friends_action_remove_follower">Убрать из подписчиков</string>
+    <string name="friends_action_open_profile">Открыть профиль</string>
+    <string name="friends_already_friend">У вас в друзьях</string>
+
+    <string name="friends_remove_friend_title">Удалить %1$s из друзей?</string>
+    <string name="friends_remove_friend_body">%1$s останется в ваших подписчиках.</string>
+    <string name="friends_remove_follower_title">Убрать %1$s из подписчиков?</string>
+    <string name="friends_remove_follower_body">%1$s больше не будет подписан(а) на вас.</string>
+
+    <string name="friends_outcome_accepted">Друзья</string>
+    <string name="friends_outcome_kept">В подписчиках</string>
+
+    <string name="friends_action_sign_in">Войдите, чтобы добавлять друзей.</string>
+    <string name="friends_action_failed">Не получилось. Попробуйте позже.</string>
+
+    <string name="friends_banner_names_more">%1$s и ещё %2$d</string>
+
+    <string name="card_find_friends">Найти друзей</string>
+    <string name="card_friends_description">%1$s, %2$s</string>
+    <string name="card_friends_open">Открыть друзей</string>
+    <string name="card_friends_unseen">Новые заявки в друзья</string>
+
+    <string name="people_lists_tab_count">%1$s %2$s</string>
+
+    <string name="profile_action_accept">Принять</string>
+    <string name="profile_action_accept_description">Принять заявку в друзья</string>
+    <string name="profile_action_keep_follower">Оставить в подписчиках</string>
+
+    <string name="notifications_section_friends">Друзья</string>
+    <string name="notifications_social_follows">Заявки в друзья</string>
+    <string name="notifications_social_follows_subtitle">Новые заявки и ответы на ваши</string>
+    <string name="notifications_channel_friends">Друзья</string>
+    <string name="notifications_channel_friends_description">Заявки в друзья и ответы на ваши заявки</string>
+    <string name="profile_requests_badge">Новые заявки в друзья</string>
+</resources>

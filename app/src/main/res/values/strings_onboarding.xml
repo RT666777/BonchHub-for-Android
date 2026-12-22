@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="onboarding_continue">Далее</string>
+    <string name="onboarding_finish">Начать</string>
+    <string name="onboarding_back">Назад</string>
+    <string name="onboarding_page_of">Страница %1$d из %2$d</string>
+
+    <string name="onboarding_intro_title">Что нового в Bonch Hub</string>
+    <string name="onboarding_intro_subtitle">Коротко о том, что появилось в этой версии.</string>
+    <string name="onboarding_intro_continue">Посмотреть</string>
+    <string name="onboarding_intro_version">Версия %1$s</string>
+    <string name="onboarding_intro_changes">Что изменилось: %1$s</string>
+    <string name="onboarding_note_free_title">Всё бесплатно</string>
+    <string name="onboarding_note_free_text">Подписок и платных функций в приложении нет.</string>
+    <string name="onboarding_note_bug_title">Нашли ошибку?</string>
+    <string name="onboarding_note_bug_text">Напишите через «Предложить улучшение» в профиле — исправим.</string>
+
+    <string name="onboarding_dating_title">Знакомства</string>
+    <string name="onboarding_dating_subtitle">Анкеты студентов для дружбы, учёбы и отношений. В меню, с 18 лет.</string>
+    <string name="onboarding_group_title">Группа</string>
+    <string name="onboarding_group_subtitle">Задания и объявления от старосты. Предложить задание может каждый.</string>
+    <string name="onboarding_group_chat_title">Групповые чаты</string>
+    <string name="onboarding_group_chat_subtitle">Один чат на всю группу или на команду по курсовой.</string>
+    <string name="onboarding_exams_title">Сессия в расписании</string>
+    <string name="onboarding_exams_subtitle">Зачёты и экзамены — в неделе рядом с парами, дни сессии с точкой.</string>
+    <string name="onboarding_calendar_title">Календарь</string>
+    <string name="onboarding_calendar_subtitle">Пары группы в календаре телефона, обновляются сами. Включается в профиле.</string>
+
+    <string name="onboarding_settings_title">Пара настроек</string>
+    <string name="onboarding_settings_save">Сохранить</string>
+    <string name="onboarding_settings_public_profile">Публичный профиль</string>
+    <string name="onboarding_settings_feed_tab">Вкладка «Лента»</string>
+    <string name="onboarding_settings_failed_network">Не удалось открыть профиль. Проверьте интернет.</string>
+    <string name="onboarding_settings_failed_unknown">Не удалось открыть профиль. Попробуйте ещё раз.</string>
+    <string name="onboarding_preview_public_found">Виден в поиске</string>
+    <string name="onboarding_preview_private_title">Профиль скрыт</string>
+    <string name="onboarding_preview_private_value">Виден только собеседникам</string>
+</resources>

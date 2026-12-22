@@ -1,0 +1,47 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="card_university_name">Санкт-Петербургский государственный университет телекоммуникаций им. проф. М.А. Бонч-Бруевича</string>
+    <string name="card_wordmark_spb" translatable="false">СПб</string>
+    <string name="card_wordmark_gut" translatable="false">ГУТ</string>
+    <string name="card_role_student">Студент</string>
+    <string name="card_status_badge">Значок статуса</string>
+    <string name="card_photo_open">Открыть фото</string>
+
+    <string name="presence_online">в сети</string>
+    <string name="presence_just_now">только что</string>
+    <string name="presence_today">сегодня в %1$s</string>
+    <string name="presence_yesterday">вчера в %1$s</string>
+
+    <string name="profile_action_write">Написать</string>
+    <string name="profile_action_sound">Звук</string>
+    <string name="profile_action_muted">Без звука</string>
+    <string name="profile_action_restrict">Ограничить</string>
+    <string name="profile_action_allow">Разрешить</string>
+    <string name="profile_action_delete_chat">Удалить чат</string>
+    <string name="profile_action_mute_description">Отключить уведомления от этого человека</string>
+    <string name="profile_action_unmute_description">Включить уведомления от этого человека</string>
+    <string name="profile_action_restrict_description">Запретить этому человеку писать вам</string>
+    <string name="profile_action_allow_description">Снова разрешить этому человеку писать вам</string>
+
+    <string name="profile_info_about">О себе</string>
+    <string name="profile_info_copy">Скопировать</string>
+    <string name="profile_info_edit">Изменить</string>
+
+    <string name="academic_group">Группа</string>
+    <string name="academic_course">Курс</string>
+    <string name="academic_faculty">Факультет</string>
+    <string name="academic_source">Подтверждено личным кабинетом СПбГУТ</string>
+    <string name="academic_configure">Настроить показ</string>
+    <string name="academic_title">Учебные сведения</string>
+    <string name="academic_section_header">Показывать в профиле</string>
+    <string name="academic_footer">Сведения приходят из личного кабинета СПбГУТ и обновляются сами — изменить их нельзя, только показать или скрыть. Включённые видят все, кто может открыть ваш профиль.</string>
+    <string name="academic_synced">Обновлено %1$s</string>
+    <string name="academic_pending">Загружается из личного кабинета…</string>
+    <string name="academic_missing">Нет в личном кабинете</string>
+    <string name="academic_empty_title">Сведения не загрузились</string>
+    <string name="academic_empty_body">Потяните экран вниз, чтобы попробовать снова.</string>
+    <string name="academic_summary_none">Скрыты</string>
+    <string name="academic_summary_all">Все</string>
+    <string name="privacy_section_academic">Учёба</string>
+    <string name="privacy_academic_footer">Группа, курс и факультет из личного кабинета. Видны в профиле только те, что вы включили.</string>
+</resources>
