@@ -70,6 +70,7 @@ fun <T : Any> SectionPage(
     snackbarHostState: SnackbarHostState? = null,
     mood: WinterMood = WinterMood.QUIET,
     actions: @Composable RowScope.() -> Unit = {},
+    errorAction: @Composable (() -> Unit)? = null,
     skeleton: @Composable () -> Unit = { SectionSkeleton() },
     body: LazyListScope.(T) -> Unit,
 ) {
@@ -123,7 +124,12 @@ fun <T : Any> SectionPage(
                             ),
                         ) {
                             if (status.hasFailed) {
-                                item(key = "stale") { StaleBanner() }
+                                item(key = "stale") {
+                                    Column(horizontalAlignment = Alignment.CenterHorizontally) {
+                                        StaleBanner()
+                                        errorAction?.invoke()
+                                    }
+                                }
                             }
                             content?.let { body(it) }
                         }
@@ -131,7 +137,7 @@ fun <T : Any> SectionPage(
                         SectionPhase.SKELETON -> skeleton()
 
                         SectionPhase.ERROR -> FullPage {
-                            status.error?.let { ErrorState(error = it, onRetry = onRetry) }
+                            status.error?.let { ErrorState(error = it, onRetry = onRetry, extraAction = errorAction) }
                         }
 
                         SectionPhase.EMPTY -> FullPage {

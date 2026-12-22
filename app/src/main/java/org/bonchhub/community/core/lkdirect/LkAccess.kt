@@ -191,13 +191,6 @@ class LkAccess internal constructor(
         return value
     }
 
-    suspend fun <T> onPhone(userId: String, resource: String, phone: suspend (LkCredentials) -> T): T {
-        if (!available || tokenStore.read()?.userId != userId) throw LkDirectException.NoCredentials
-        val credentials = store.load(userId) ?: throw LkDirectException.NoCredentials
-        if (store.isRejected(credentials)) throw LkDirectException.CredentialsRejected
-        return viaPhone(resource, credentials, phone)
-    }
-
     fun isStale(isCached: Boolean?, updatedAt: String?): Boolean =
         LkRouting.isStale(isCached, updatedAt, clock.instant())
 

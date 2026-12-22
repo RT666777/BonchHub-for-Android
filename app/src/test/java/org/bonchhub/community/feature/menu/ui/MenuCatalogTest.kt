@@ -16,4 +16,12 @@ class MenuCatalogTest {
     fun `hiding «Знакомства» hides nothing else`() {
         MenuEntry.entries.filter { it != MenuEntry.DATING }.forEach { assertTrue(it.name, it.isAvailable) }
     }
+
+    @Test
+    fun `an entry opens either a screen or a site over https`() {
+        MenuEntry.entries.forEach { entry ->
+            assertTrue(entry.name, (entry.route == null) != (entry.url == null))
+            assertTrue(entry.name, entry.url?.startsWith("https://") != false)
+        }
+    }
 }

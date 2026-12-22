@@ -149,9 +149,6 @@ data object CertificatesDestination
 data object ServiceAccessDestination
 
 @Serializable
-data object LibraryDestination
-
-@Serializable
 data object RecordBookDestination
 
 @Serializable

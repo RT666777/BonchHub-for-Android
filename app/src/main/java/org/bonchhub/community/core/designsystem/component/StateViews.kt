@@ -83,6 +83,7 @@ fun ErrorState(
     onRetry: () -> Unit,
     modifier: Modifier = Modifier,
     icon: ImageVector = Icons.Default.Warning,
+    extraAction: @Composable (() -> Unit)? = null,
 ) {
     MessageState(
         icon = icon,
@@ -104,6 +105,7 @@ fun ErrorState(
         modifier = modifier,
         action = {
             Button(onClick = onRetry) { Text(stringResource(R.string.action_retry)) }
+            extraAction?.invoke()
         },
     )
 }

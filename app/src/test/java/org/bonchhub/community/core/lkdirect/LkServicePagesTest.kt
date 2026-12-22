@@ -1,19 +1,13 @@
 package org.bonchhub.community.core.lkdirect
 
-import org.bonchhub.community.feature.cabinet.domain.CabinetWatch
-import org.bonchhub.community.feature.cabinet.domain.ElectivesPhase
-import org.bonchhub.community.feature.cabinet.domain.pending
-import org.bonchhub.community.feature.cabinet.domain.phase
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse
+import org.junit.Assert.assertNull
 import org.junit.Assert.assertThrows
 import org.junit.Assert.assertTrue
 import org.junit.Test
-import java.time.LocalDateTime
 
 class LkServicePagesTest {
-    private val evening = LocalDateTime.of(2026, 12, 15, 20, 0)
-
     private fun electivesPage(notice: String, priority: String = "") = """
         <h2>Дисциплины по выбору</h2><form id="frm"><table><tr><td>Учебный год</td><td><select id="schet" name="schet">
         <option value="205.2728/1_5" selected>1 семестр 27/28 уч.г.</option><option value="205.2627/2_4">2 семестр 26/27 уч.г.</option>
@@ -25,7 +19,7 @@ class LkServicePagesTest {
         <tr><td>2</td><td>Основы ПЛИС </td><td>ОПЭС</td><td>БТС</td><td></td><td></td><td></td></tr></table>"""
 
     @Test
-    fun `a closed choice keeps its list and says when it ended`() {
+    fun `a closed choice keeps its list and its notice`() {
         val page = LkServicePages.parseElectives(electivesPage("Период выбора дисциплин закончился 19.12.2026 23:59."))
 
         assertEquals("ТС-0001", page.group)
@@ -33,45 +27,26 @@ class LkServicePagesTest {
         assertEquals(listOf(true, false), page.terms.map { it.isSelected })
         assertEquals("Блок ДВ02", page.blocks.single().title)
         assertEquals(listOf("Радиоавтоматика", "Основы ПЛИС"), page.blocks.single().electives.map { it.name })
+        assertEquals("Период выбора дисциплин закончился 19.12.2026 23:59.", page.notice)
         assertFalse(page.acceptsChoice)
-        assertEquals(ElectivesPhase.CLOSED, page.phase(evening))
     }
 
     @Test
-    fun `a priority that can be set means the choice is open`() {
+    fun `a priority that can be set is an active field`() {
         val select = "<select name=\"p1\"><option value=\"0\">...</option><option value=\"2\" selected>2</option></select>"
         val page = LkServicePages.parseElectives(electivesPage("Выберите дисциплины", select))
 
         assertTrue(page.acceptsChoice)
         assertEquals("2", page.blocks.single().electives.first().priority)
-        assertEquals(ElectivesPhase.OPEN, page.phase(evening))
     }
 
     @Test
-    fun `a period that has not begun is not announced as open`() {
-        val page = LkServicePages.parseElectives(electivesPage("Период выбора дисциплин начнётся 20.12.2026 00:00."))
-        assertEquals(ElectivesPhase.UPCOMING, page.phase(evening))
-    }
-
-    @Test
-    fun `only a period of choice opens it, not any date`() {
-        mapOf(
-            "Период выбора дисциплин до 20.12.2026 23:59." to ElectivesPhase.OPEN,
-            "Выбор завершится, успейте до 20.12.2026" to ElectivesPhase.OPEN,
-            "Выбор дисциплин с 10.12.2026 до 20.12.2026" to ElectivesPhase.OPEN,
-            "Выбор дисциплин с 18.12.2026 до 25.12.2026" to ElectivesPhase.UPCOMING,
-            "Выбор дисциплин до 10.12.2026" to ElectivesPhase.CLOSED,
-            "Результаты выбора будут опубликованы 20.12.2026" to ElectivesPhase.UNKNOWN,
-        ).forEach { (notice, expected) ->
-            assertEquals(notice, expected, LkServicePages.parseElectives(electivesPage(notice)).phase(evening))
+    fun `a disabled or read-only field is not active`() {
+        listOf("disabled", "readonly").forEach { state ->
+            val page = LkServicePages.parseElectives(electivesPage("", "<input type=\"text\" value=\"1\" $state>"))
+            assertFalse(state, page.acceptsChoice)
+            assertEquals("1", page.blocks.single().electives.first().priority)
         }
-    }
-
-    @Test
-    fun `a disabled field does not open the choice`() {
-        val page = LkServicePages.parseElectives(electivesPage("", "<input type=\"text\" value=\"1\" disabled>"))
-        assertFalse(page.acceptsChoice)
-        assertEquals("1", page.blocks.single().electives.first().priority)
     }
 
     @Test
@@ -81,14 +56,8 @@ class LkServicePagesTest {
             <p><input name="dis" res="Химия (Петров П.П.)"></p><input name="dis" res="Физика (Иванов И.И.)">
             <h4>2 семестр</h4><p><input name="dis" res="История (Сидоров С.С.)"></p>""",
         )
-        assertEquals(listOf("Физика", "Химия", "История"), survey.pending.map { it.subject })
+        assertEquals(listOf("Физика", "Химия", "История"), survey.entries.filterNot { it.isDone }.map { it.subject })
         assertEquals("1 семестр", survey.entries.first { it.subject == "Химия" }.term)
-    }
-
-    @Test
-    fun `a notice without a period or a form promises nothing`() {
-        val page = LkServicePages.parseElectives(electivesPage("Обратитесь в деканат."))
-        assertEquals(ElectivesPhase.UNKNOWN, page.phase(evening))
     }
 
     @Test
@@ -101,9 +70,7 @@ class LkServicePagesTest {
 
         assertEquals(listOf("Физика", "Химия"), survey.entries.map { it.subject })
         assertEquals("2 семестр 25/26 уч.г.", survey.entries.first().term)
-        assertEquals(listOf("Петров П.П."), survey.pending.map { it.teacher })
-        assertEquals(1, CabinetWatch.newSurveys(survey, emptySet()).size)
-        assertEquals(0, CabinetWatch.newSurveys(survey, survey.pending.map(CabinetWatch::surveyMark).toSet()).size)
+        assertEquals(listOf("Петров П.П."), survey.entries.filterNot { it.isDone }.map { it.teacher })
     }
 
     @Test
@@ -129,24 +96,60 @@ class LkServicePagesTest {
     }
 
     @Test
-    fun `networks and the code word are read, and a missing login stays empty`() {
-        val access = LkServicePages.parseServiceAccess(
-            """<h2>Доступ к информационным сервисам СПбГУТ</h2><a href="https://evil.example.com/lms.sut.ru">x</a><em>Внимание</em><a href="http://lms.spbgut.ru/"> lms </a><br>
-            Кодовое слово - <em>ТС-0001</em><br>Тех.поддержка СДО: <b>help@example.com</b><p></p>
-            <p>Сеть WiFi с web-аутентификацией: <b>Bonch Lite</b> (Ключ сети: <b>test-key</b>)</p>
-            <p>Основная сеть WiFi: <b>Bonch</b>. Тип безопасности: <b>WPA2-Enterprise</b> (<b>EAP-PEAP</b>)
-            </p><p>Ваш логин: <b></b></p>""",
-        )
+    fun `every network is read with its own way in, and the open page's unclosed paragraph does not mix them`() {
+        val access = LkServicePages.parseServiceAccess(accessPage())
 
-        assertEquals("Bonch Lite", access.openNetwork)
-        assertEquals("test-key", access.openNetworkKey)
-        assertEquals("Bonch", access.mainNetwork)
-        assertEquals("WPA2-Enterprise · EAP-PEAP", access.mainSecurity)
-        assertEquals("", access.login)
-        assertEquals("ТС-0001", access.lmsCodeWord)
+        assertEquals(
+            listOf(
+                LkWifiNetwork("Demo Lite", "Сеть WiFi с web-аутентификацией", "test-key", null, emptyList(), true, null),
+                LkWifiNetwork("Demo", "Основная сеть WiFi", null, "WPA2-Enterprise", listOf("EAP-PEAP", "MS-CHAPv2"), false, false),
+            ),
+            access.networks,
+        )
+        assertEquals("demo.student", access.login)
         assertEquals("http://lms.spbgut.ru/", access.lmsUrl)
+        assertEquals("ТС-0001", access.lmsCodeWord)
         assertEquals("help@example.com", access.lmsSupport)
     }
+
+    @Test
+    fun `what the page leaves blank stays unknown`() {
+        val access = LkServicePages.parseServiceAccess(
+            accessPage().replace("demo.student", "").replace(">ТС-0001<", "><").replace("lms.spbgut.ru", "lms.example.com"),
+        )
+
+        assertEquals(2, access.networks.size)
+        assertNull(access.login)
+        assertNull(access.lmsCodeWord)
+        assertNull(access.lmsUrl)
+        assertEquals("help@example.com", access.lmsSupport)
+    }
+
+    @Test
+    fun `a page without Wi-Fi has no networks, a changed one is an error`() {
+        val heading = "<h2>Доступ к информационным сервисам СПбГУТ</h2>"
+        val access = LkServicePages.parseServiceAccess("$heading<p>Ваш логин: <b>demo.student</b></p>")
+        assertEquals(emptyList<LkWifiNetwork>(), access.networks)
+        assertEquals("demo.student", access.login)
+
+        val changed = accessPage().replace("<b>Demo Lite</b>", "<strong>Demo Lite</strong>").replace("<b>Demo</b>", "<strong>Demo</strong>")
+        assertThrows(LkDirectException.UnexpectedPage::class.java) { LkServicePages.parseServiceAccess(changed) }
+    }
+
+    private fun accessPage() = """
+        <div class="container-fluid"><h2>Доступ к информационным сервисам СПбГУТ</h2><br />
+        <div class="alert alert-info" role="alert"><svg width="1em"></svg><b>Система дистанционного обучения (СДО) </b></div>
+        <a href="https://example.com/lms.sut.ru">x</a>
+        Очная форма обучения - <a href='http://lms.spbgut.ru/' target='_blank'> http://lms.spbgut.ru/</a> <br />
+        Кодовое слово - <em style="font-weight: normal">ТС-0001</em><br />
+        Тех.поддержка СДО: <b><!--old@example.com-->help@example.com</b></p><br />
+        <div class="alert alert-info" role="alert"><b>WiFi и КИМ</b></div>
+        <p align='left'>На данный момент, используя ваш индивидуальный логин и пароль, вы можете:</p>
+        <ul><li align='left'>получить доступ к сети Интернет СПбГУТ через WiFi</li></ul><br />
+        <p>Сеть WiFi с web-аутентификацией: <b>Demo Lite</b> (Ключ сети: <b>test-key</b>)</p>
+        <p>Основная сеть WiFi: <b>Demo</b>. Тип безопасности: <b>WPA2-Enterprise</b> (<b>EAP-PEAP</b>, <b>MS-CHAPv2</b>, без проверки сертификата сервера)
+        <p>Ваш логин: <b>demo.student</b></p>
+        <p>Вы можете создать или восстановить свой <b style='color:red;'>пароль</b>&nbsp;&nbsp;для сервисного логина.</p></div>"""
 
     @Test
     fun `an unfamiliar page is an error, not an empty section`() {

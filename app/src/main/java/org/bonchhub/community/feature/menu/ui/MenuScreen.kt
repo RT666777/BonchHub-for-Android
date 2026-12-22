@@ -291,7 +291,7 @@ fun MenuScreen(
                                                 sheet = MenuSheet.Locked(entry)
                                             } else if (entry.url != null) {
                                                 context.openUrl(entry.url)
-                                            } else {
+                                            } else if (entry.route != null) {
                                                 onOpenSection(entry.route)
                                             }
                                         },

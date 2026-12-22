@@ -330,9 +330,9 @@ class LkDirectCabinet @Inject constructor(
             }
         }
 
-    suspend fun electives(credentials: LkCredentials, term: String): LkElectives = withSession(credentials) { miden ->
+    suspend fun electives(credentials: LkCredentials, term: String?): LkElectives = withSession(credentials) { miden ->
         val current = formPage("dv.php", "1888", miden).let { html -> parse { LkServicePages.parseElectives(html) } }
-        if (term.isEmpty() || current.terms.any { it.value == term && it.isSelected }) return@withSession current
+        if (term == null || current.terms.any { it.value == term && it.isSelected }) return@withSession current
         val asked = current.terms.firstOrNull { it.value == term }
             ?: throw LkDirectException.UnexpectedPage("В личном кабинете больше нет этого семестра.")
         val html = pageText(

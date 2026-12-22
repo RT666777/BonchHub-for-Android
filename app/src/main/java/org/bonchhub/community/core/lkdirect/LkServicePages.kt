@@ -1,14 +1,10 @@
 package org.bonchhub.community.core.lkdirect
 
-import androidx.compose.runtime.Immutable
+import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable
 
-@Immutable
-@Serializable
 data class LkElectiveTerm(val value: String, val label: String, val isSelected: Boolean = false)
 
-@Immutable
-@Serializable
 data class LkElective(
     val index: String,
     val name: String,
@@ -18,12 +14,8 @@ data class LkElective(
     val note: String = "",
 )
 
-@Immutable
-@Serializable
 data class LkElectiveBlock(val title: String, val electives: List<LkElective>)
 
-@Immutable
-@Serializable
 data class LkElectives(
     val group: String = "",
     val groupKey: String = "",
@@ -33,26 +25,16 @@ data class LkElectives(
     val blocks: List<LkElectiveBlock> = emptyList(),
 )
 
-@Immutable
-@Serializable
 data class LkSurveyEntry(val term: String, val subject: String, val teacher: String, val isDone: Boolean) {
     val id: String get() = "$term|$subject|$teacher"
 }
 
-@Immutable
-@Serializable
 data class LkSurvey(val entries: List<LkSurveyEntry> = emptyList())
 
-@Immutable
-@Serializable
 data class LkCertificateDocument(val id: String, val title: String)
 
-@Immutable
-@Serializable
 data class LkCertificateOffice(val group: String, val title: String, val address: String, val note: String)
 
-@Immutable
-@Serializable
 data class LkCertificates(
     val documents: List<LkCertificateDocument> = emptyList(),
     val destinations: List<String> = emptyList(),
@@ -60,17 +42,23 @@ data class LkCertificates(
     val notes: List<String> = emptyList(),
 )
 
-@Immutable
 @Serializable
+data class LkWifiNetwork(
+    val ssid: String,
+    val label: String,
+    val password: String?,
+    val security: String?,
+    @SerialName("eap_methods") val eapMethods: List<String>,
+    @SerialName("web_auth") val webAuth: Boolean,
+    @SerialName("validate_server_certificate") val validateServerCertificate: Boolean?,
+)
+
 data class LkServiceAccess(
-    val login: String = "",
-    val mainNetwork: String = "",
-    val mainSecurity: String = "",
-    val openNetwork: String = "",
-    val openNetworkKey: String = "",
-    val lmsUrl: String = "",
-    val lmsCodeWord: String = "",
-    val lmsSupport: String = "",
+    val networks: List<LkWifiNetwork> = emptyList(),
+    val login: String? = null,
+    val lmsUrl: String? = null,
+    val lmsCodeWord: String? = null,
+    val lmsSupport: String? = null,
 )
 
 object LkServicePages {
@@ -81,8 +69,8 @@ object LkServicePages {
     private val SpaceAfter = Regex("([(«]) ")
     private val DocumentType = Regex("typedoc=(\\d+)")
     private val LmsAddress = Regex("https?://lms\\.(sut|spbgut)\\.ru(/.*)?")
-    private val CodeWord = Regex("Кодовое слово\\s*[-–—:]\\s*(\\S+)")
-    private val Email = Regex("[\\w.+-]+@[\\w-]+\\.[\\w.]+")
+    private val Email = Regex("[\\w.+-]+@[\\w-]+(?:\\.[\\w-]+)+")
+    private val WifiWord = Regex("wi-?fi", RegexOption.IGNORE_CASE)
 
     private fun clean(node: LkHtmlNode): String =
         node.text(" ")
@@ -174,7 +162,7 @@ object LkServicePages {
                 ?.attribute("value").orEmpty(),
             terms = terms,
             notice = document.elements { it.name == "div" && it.hasClass("alert") }.map(::clean)
-                .firstOrNull { it.isNotEmpty() }.orEmpty(),
+                .filter { it.isNotEmpty() }.distinct().joinToString("\n"),
             acceptsChoice = acceptsChoice,
             blocks = blocks,
         )
@@ -262,21 +250,58 @@ object LkServicePages {
         val document = LkHtmlParser.parse(html)
         requireHeading(document, "Доступ к информационным сервисам")
 
-        val paragraphs = document.elements("p").map { clean(it) to it.elements("b").map(::clean) }
-        val open = paragraphs.firstOrNull { "Ключ сети" in it.first }?.second.orEmpty()
-        val main = paragraphs.firstOrNull { "Основная сеть" in it.first }?.second.orEmpty()
-        val login = paragraphs.firstOrNull { "Ваш логин" in it.first }?.second?.firstOrNull().orEmpty()
-        val lms = document.elements("a").firstOrNull { LmsAddress.matches(it.attribute("href").orEmpty().trim()) }
-
+        val paragraphs = document.elements("p")
+        val networks = paragraphs.mapNotNull(::parseNetwork)
+        if (networks.isEmpty() && WifiWord.containsMatchIn(clean(document))) {
+            throw LkDirectException.UnexpectedPage("Личный кабинет изменил страницу доступа к Wi-Fi.")
+        }
         return LkServiceAccess(
-            login = login,
-            mainNetwork = main.firstOrNull().orEmpty(),
-            mainSecurity = main.drop(1).joinToString(" · "),
-            openNetwork = open.firstOrNull().orEmpty(),
-            openNetworkKey = open.getOrNull(1).orEmpty(),
-            lmsUrl = lms?.attribute("href")?.trim().orEmpty(),
-            lmsCodeWord = CodeWord.find(clean(document))?.groupValues?.get(1).orEmpty(),
-            lmsSupport = Email.find(clean(document).substringAfter("Тех.поддержка", missingDelimiterValue = ""))?.value.orEmpty(),
+            networks = networks,
+            login = paragraphs.firstNotNullOfOrNull { boldAfter(it, "Ваш логин:") },
+            lmsUrl = document.elements("a").map { it.attribute("href").orEmpty().trim() }.firstOrNull { LmsAddress.matches(it) },
+            lmsCodeWord = elementAfter(document, "Кодовое слово")?.let(::clean)?.ifEmpty { null },
+            lmsSupport = elementAfter(document, "Тех.поддержка")?.let { Email.find(clean(it))?.value },
         )
+    }
+
+    private fun parseNetwork(paragraph: LkHtmlNode): LkWifiNetwork? {
+        val opening = paragraph.children.takeWhile { it.kind == LkHtmlNode.Kind.TEXT }
+        val heading = opening.joinToString("") { it.text }.replace(Spaces, " ").trim()
+        if (!heading.endsWith(":") || !WifiWord.containsMatchIn(heading)) return null
+        val ssid = paragraph.children.getOrNull(opening.size)?.takeIf { it.name == "b" }?.let(::clean).orEmpty()
+        if (ssid.isEmpty()) return null
+
+        val label = heading.dropLast(1).trim()
+        val securityAt = boldIndexAfter(paragraph, "Тип безопасности:")
+        return LkWifiNetwork(
+            ssid = ssid,
+            label = label,
+            password = boldAfter(paragraph, "Ключ сети:"),
+            security = boldAfter(paragraph, "Тип безопасности:"),
+            eapMethods = if (securityAt == null) {
+                emptyList()
+            } else {
+                paragraph.children.drop(securityAt + 1).filter { it.name == "b" }.map(::clean).filter { it.isNotEmpty() }
+            },
+            webAuth = "web-аутентификац" in label.lowercase(),
+            validateServerCertificate = if ("без проверки сертификата" in clean(paragraph).lowercase()) false else null,
+        )
+    }
+
+    private fun boldIndexAfter(paragraph: LkHtmlNode, label: String): Int? =
+        paragraph.children.indices.firstOrNull { index ->
+            index > 0 && paragraph.children[index].name == "b" &&
+                paragraph.children[index - 1].text.trimEnd().endsWith(label, ignoreCase = true)
+        }
+
+    private fun boldAfter(paragraph: LkHtmlNode, label: String): String? =
+        boldIndexAfter(paragraph, label)?.let { clean(paragraph.children[it]) }?.ifEmpty { null }
+
+    private fun elementAfter(document: LkHtmlNode, label: String): LkHtmlNode? {
+        for (parent in listOf(document) + document.descendants) {
+            val at = parent.children.indexOfFirst { it.kind == LkHtmlNode.Kind.TEXT && label in it.text }
+            if (at >= 0) return parent.children.drop(at + 1).firstOrNull { it.kind == LkHtmlNode.Kind.ELEMENT }
+        }
+        return null
     }
 }

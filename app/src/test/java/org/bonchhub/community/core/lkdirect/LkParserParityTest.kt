@@ -101,6 +101,14 @@ class LkParserParityTest {
             },
         )
 
+        "service_access" -> runCatching {
+            val access = LkServicePages.parseServiceAccess(html)
+            buildJsonObject {
+                put("wifi_networks", json.encodeToJsonElement(ListSerializer(LkWifiNetwork.serializer()), access.networks))
+                put("service_login", access.login)
+            }
+        }.getOrElse { buildJsonObject { put("error", true) } }
+
         else -> null
     }
 

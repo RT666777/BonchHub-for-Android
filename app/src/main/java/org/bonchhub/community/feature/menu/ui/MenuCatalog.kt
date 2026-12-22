@@ -13,7 +13,6 @@ import org.bonchhub.community.navigation.DiaryDestination
 import org.bonchhub.community.navigation.ElectivesDestination
 import org.bonchhub.community.navigation.FeedDestination
 import org.bonchhub.community.navigation.GroupBoardDestination
-import org.bonchhub.community.navigation.LibraryDestination
 import org.bonchhub.community.navigation.NavigatorDestination
 import org.bonchhub.community.navigation.PublicUsersDestination
 import org.bonchhub.community.navigation.RecordBookDestination
@@ -72,7 +71,7 @@ enum class MenuSection(
 }
 
 enum class MenuEntry(
-    val route: Any,
+    val route: Any? = null,
     @param:StringRes val titleRes: Int,
     @param:StringRes val subtitleRes: Int,
     val requiresAccount: Boolean = false,
@@ -180,7 +179,6 @@ enum class MenuEntry(
         requiresAccount = true,
     ),
     LIBRARY(
-        route = LibraryDestination,
         titleRes = R.string.menu_library,
         subtitleRes = R.string.menu_library_subtitle,
         url = LIBRARY_URL,

@@ -8,7 +8,6 @@ import org.bonchhub.community.core.coroutines.ApplicationScope
 import org.bonchhub.community.core.mock.DemoFirstLaunch
 import org.bonchhub.community.core.notifications.BonchNotificationChannel
 import org.bonchhub.community.core.notifications.push.FirebaseInitializer
-import org.bonchhub.community.feature.cabinet.data.CabinetWatcher
 import org.bonchhub.community.feature.messenger.data.MessengerConnectionManager
 import org.bonchhub.community.feature.settings.data.AppIconRepository
 import org.bonchhub.community.feature.tasks.data.TasksSyncManager
@@ -49,9 +48,6 @@ class BonchHubApplication : Application(), SingletonImageLoader.Factory {
     lateinit var calendarSync: org.bonchhub.community.feature.calendarsync.data.CalendarSyncService
 
     @Inject
-    lateinit var cabinetWatcher: Lazy<CabinetWatcher>
-
-    @Inject
     @ApplicationScope
     lateinit var applicationScope: CoroutineScope
 
@@ -66,7 +62,6 @@ class BonchHubApplication : Application(), SingletonImageLoader.Factory {
         socialStore.start()
         preferencesSync.start()
         calendarSync.start()
-        cabinetWatcher.get().start()
         applicationScope.launch { appIcons.get().reconcile() }
     }
 

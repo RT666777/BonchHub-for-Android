@@ -810,7 +810,7 @@
     <string name="notifications_group_files_subtitle">Выложили новый файл</string>
     <string name="notifications_auto_attendance">Автопосещение</string>
     <string name="notifications_auto_attendance_subtitle">Приложение отметило вас на паре</string>
-    <string name="notifications_cabinet_footer">Сервер сам заходит в личный кабинет и сравнивает с тем, что видел в прошлый раз, — поэтому уведомление приходит, даже когда приложение закрыто. Выключить сами отметки посещаемости можно в разделе «Университет»: этот тумблер убирает только сообщения о них. Выбор дисциплин и анкеты несколько раз в день проверяет сам телефон.</string>
+    <string name="notifications_cabinet_footer">Сервер сам заходит в личный кабинет и сравнивает с тем, что видел в прошлый раз, — поэтому уведомление приходит, даже когда приложение закрыто. Выключить сами отметки посещаемости можно в разделе «Университет»: этот тумблер убирает только сообщения о них.</string>
 
     <string name="notifications_section_messages">Сообщения</string>
     <string name="notifications_messenger">Мессенджер</string>
@@ -1573,38 +1573,43 @@
     <string name="menu_library">Библиотека</string>
     <string name="menu_library_subtitle">Электронный каталог на сайте</string>
     <string name="cabinet_open">Открыть личный кабинет</string>
-    <string name="cabinet_needs_password_title">Нужен вход в личный кабинет</string>
-    <string name="cabinet_needs_password_body">Телефон берёт этот раздел прямо из кабинета. Сохраните логин и пароль от него в настройках приложения. Если вы меняли пароль, введите новый.</string>
+    <string name="cabinet_password_hint">Телефон может открыть раздел сам, если сервер не достаёт до ЛК. Для этого нужен пароль от ЛК.</string>
+    <string name="cabinet_password_enter">Ввести пароль от ЛК</string>
     <string name="electives_empty_title">Дисциплин по выбору нет</string>
+    <string name="electives_empty_term">На этот семестр дисциплин нет</string>
+    <string name="electives_default_term">Вернуться к текущему семестру</string>
     <string name="electives_open">Выбор открыт</string>
     <string name="electives_upcoming">Выбор скоро откроется</string>
     <string name="electives_closed">Выбор закрыт</string>
     <string name="electives_unknown">Сроки выбора не указаны</string>
     <string name="electives_priority">Приоритет %1$s</string>
     <string name="electives_priority_footer">Приоритет 1 — хочу изучать в первую очередь, 2 — во вторую, 3 — в третью. Выбор отправляется на сайте личного кабинета.</string>
-    <string name="electives_push_title">Открыт выбор дисциплин</string>
-    <string name="electives_push_body">Расставьте приоритеты в личном кабинете</string>
     <string name="teacher_survey_empty_title">Анкет пока нет</string>
     <string name="teacher_survey_done">Все анкеты пройдены</string>
     <string name="teacher_survey_progress">Пройдено %1$d из %2$d</string>
     <string name="teacher_survey_row_done">Пройдено</string>
     <string name="teacher_survey_row_waiting">Ждёт</string>
-    <string name="teacher_survey_footer">Анкету проводит университет, ответы анонимны. Заполнить её можно на сайте личного кабинета.</string>
-    <string name="teacher_survey_push_title">Преподаватель глазами студентов</string>
+    <string name="teacher_survey_footer">Анкету проводит университет, приложение ответы не видит. Заполнить её можно на сайте личного кабинета.</string>
     <string name="certificates_empty_title">Справок для заказа нет</string>
     <string name="certificates_section_documents">Что можно заказать</string>
     <string name="certificates_documents_footer">Заявка оформляется на сайте личного кабинета, в разделе «Личное» → «Единый цифровой деканат».</string>
     <string name="certificates_section_destinations">Куда дают справку об обучении</string>
     <string name="certificates_section_notes">Важно</string>
     <string name="service_access_empty_title">Данных о доступе нет</string>
-    <string name="service_access_open_network">Сеть %1$s</string>
-    <string name="service_access_open_footer">После подключения откроется страница входа.</string>
+    <string name="service_access_account">Доступ к сервисам</string>
+    <string name="service_access_account_footer">Кабинет не показывает пароль. Его можно создать или восстановить на сайте: «Личное» → «Доступы к сервисам», инструкция придёт на почту.</string>
+    <string name="service_access_network">Сеть Wi-Fi</string>
+    <string name="service_access_ssid">Имя сети</string>
     <string name="service_access_key">Ключ сети</string>
-    <string name="service_access_main_network">Сеть %1$s</string>
-    <string name="service_access_main_footer">Кабинет не показывает пароль. Его можно создать или восстановить на сайте: «Личное» → «Доступы к сервисам», инструкция придёт на почту.</string>
     <string name="service_access_login">Логин</string>
     <string name="service_access_login_missing">Ещё не создан</string>
     <string name="service_access_security">Безопасность</string>
+    <string name="service_access_eap">Метод EAP</string>
+    <string name="service_access_eap_inner">Аутентификация, этап 2</string>
+    <string name="service_access_certificate">Сертификат ЦС</string>
+    <string name="service_access_certificate_skip">Не проверять</string>
+    <string name="service_access_login_footer">Вход по логину и паролю от сервисов.</string>
+    <string name="service_access_web_footer">После подключения откроется страница входа.</string>
     <string name="service_access_password">Пароль</string>
     <string name="service_access_password_reset">Создать или восстановить</string>
     <string name="service_access_lms">LMS</string>
@@ -1620,11 +1625,5 @@
         <item quantity="few">Осталось %d анкеты</item>
         <item quantity="many">Осталось %d анкет</item>
         <item quantity="other">Осталось %d анкеты</item>
-    </plurals>
-    <plurals name="teacher_survey_push_body">
-        <item quantity="one">Ждёт %d новая анкета</item>
-        <item quantity="few">Ждут %d новые анкеты</item>
-        <item quantity="many">Ждут %d новых анкет</item>
-        <item quantity="other">Ждут %d новые анкеты</item>
     </plurals>
 </resources>
