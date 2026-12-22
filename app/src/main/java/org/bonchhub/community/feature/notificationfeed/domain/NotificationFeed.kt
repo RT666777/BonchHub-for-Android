@@ -33,6 +33,8 @@ object NotificationKind {
     const val LK_GROUP_FILES = "lk_group_files"
     const val LK_ZACHETKA = "lk_zachetka"
     const val LK_ATTESTATION = "lk_attestation"
+    const val LK_ELECTIVES = "lk_electives"
+    const val LK_TEACHER_SURVEY = "lk_teacher_survey"
     const val LK_DIARY = "lk_diary"
     const val LK_ABSENCE = "lk_absence"
     const val REVIEW_COMMENT = "review_comment"
@@ -53,7 +55,7 @@ object NotificationKind {
 
     fun categoryOf(kind: String): NotificationCategory = when (kind) {
         SCHEDULE_CHANGE, AUTO_MARK -> NotificationCategory.SCHEDULE
-        LK_ZACHETKA, LK_ATTESTATION, LK_DIARY, LK_ABSENCE,
+        LK_ZACHETKA, LK_ATTESTATION, LK_ELECTIVES, LK_TEACHER_SURVEY, LK_DIARY, LK_ABSENCE,
         GROUP_ANNOUNCEMENT, GROUP_HOMEWORK, GROUP_HOMEWORK_DIGEST, GROUP_PROPOSAL, GROUP_PROPOSAL_RESOLVED,
         -> NotificationCategory.STUDY
         LK_MESSAGE, LK_GROUP_FILES, WALL_POST, WALL_COMMENT, FEED_REPLY, SOCIAL_REQUEST, SOCIAL_FRIEND,

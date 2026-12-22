@@ -26,6 +26,8 @@ fun notificationLook(kind: String): NotificationLook {
         NotificationKind.AUTO_MARK -> NotificationLook(Icons.Default.CheckCircle, palette.teal)
         NotificationKind.LK_ZACHETKA -> NotificationLook(BonchIcons.Description, palette.red)
         NotificationKind.LK_ATTESTATION -> NotificationLook(BonchIcons.FactCheck, palette.pink)
+        NotificationKind.LK_ELECTIVES -> NotificationLook(BonchIcons.TouchApp, palette.indigo)
+        NotificationKind.LK_TEACHER_SURVEY -> NotificationLook(BonchIcons.HowToReg, palette.orange)
         NotificationKind.LK_DIARY -> NotificationLook(BonchIcons.Grade, palette.purple)
         NotificationKind.LK_ABSENCE -> NotificationLook(BonchIcons.Cancel, palette.red)
         NotificationKind.LK_MESSAGE -> NotificationLook(BonchIcons.Mail, palette.teal)

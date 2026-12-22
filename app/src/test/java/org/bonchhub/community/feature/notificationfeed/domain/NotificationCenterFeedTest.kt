@@ -97,6 +97,8 @@ class NotificationCenterFeedTest {
     fun `kinds fall under their categories, the unknown under the app`() {
         assertEquals(NotificationCategory.SCHEDULE, NotificationKind.categoryOf(NotificationKind.SCHEDULE_CHANGE))
         assertEquals(NotificationCategory.STUDY, NotificationKind.categoryOf(NotificationKind.LK_DIARY))
+        assertEquals(NotificationCategory.STUDY, NotificationKind.categoryOf(NotificationKind.LK_ELECTIVES))
+        assertEquals(NotificationCategory.STUDY, NotificationKind.categoryOf(NotificationKind.LK_TEACHER_SURVEY))
         assertEquals(NotificationCategory.STUDY, NotificationKind.categoryOf(NotificationKind.GROUP_HOMEWORK))
         assertEquals(NotificationCategory.MESSAGES, NotificationKind.categoryOf(NotificationKind.WALL_COMMENT))
         assertEquals(NotificationCategory.APP, NotificationKind.categoryOf("нечто, чего эта сборка не знает"))
