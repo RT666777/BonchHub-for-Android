@@ -57,7 +57,7 @@ fun ElectivesRoute(onBack: () -> Unit, viewModel: ElectivesViewModel = hiltViewM
         if (electives.terms.size > 1) {
             item(key = "terms") { TermChips(electives, viewModel::onTermSelected) }
         }
-        if (electives.blocks.isEmpty()) {
+        if (electives.hasPage && electives.blocks.isEmpty()) {
             item(key = "empty") {
                 Text(
                     text = stringResource(R.string.electives_empty_term),
@@ -86,6 +86,7 @@ fun ElectivesRoute(onBack: () -> Unit, viewModel: ElectivesViewModel = hiltViewM
 @Composable
 private fun ElectivesStatusCard(electives: Electives, status: ElectivesStatus) {
     val palette = LocalAccentPalette.current
+    val isUnavailable = status == ElectivesStatus.UNKNOWN && !electives.hasPage
     val quiet = AccentColors(
         accent = MaterialTheme.colorScheme.onSurfaceVariant,
         container = MaterialTheme.colorScheme.surfaceContainerHigh,
@@ -95,7 +96,8 @@ private fun ElectivesStatusCard(electives: Electives, status: ElectivesStatus) {
         icon = when (status) {
             ElectivesStatus.OPEN -> BonchIcons.EventAvailable
             ElectivesStatus.CLOSED -> BonchIcons.Lock
-            ElectivesStatus.UPCOMING, ElectivesStatus.UNKNOWN -> BonchIcons.Schedule
+            ElectivesStatus.UPCOMING -> BonchIcons.Schedule
+            ElectivesStatus.UNKNOWN -> if (isUnavailable) BonchIcons.Lock else BonchIcons.Schedule
         },
         accent = when (status) {
             ElectivesStatus.OPEN -> palette.green
@@ -107,11 +109,11 @@ private fun ElectivesStatusCard(electives: Electives, status: ElectivesStatus) {
                 ElectivesStatus.OPEN -> R.string.electives_open
                 ElectivesStatus.UPCOMING -> R.string.electives_upcoming
                 ElectivesStatus.CLOSED -> R.string.electives_closed
-                ElectivesStatus.UNKNOWN -> R.string.electives_unknown
+                ElectivesStatus.UNKNOWN -> if (isUnavailable) R.string.electives_unavailable else R.string.electives_unknown
             },
         ),
         body = electives.notice,
-        showsCabinetButton = status == ElectivesStatus.OPEN || status == ElectivesStatus.UNKNOWN,
+        showsCabinetButton = status == ElectivesStatus.OPEN || (status == ElectivesStatus.UNKNOWN && !isUnavailable),
     )
 }
 

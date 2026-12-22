@@ -161,7 +161,12 @@ class LkServicePagesTest {
         val reason = "Сервис доступен только для студентов очной формы обучения!"
         assertEquals(LkCertificates(notes = listOf(reason)), LkServicePages.certificatesNotOffered(reason))
         assertNull(LkServicePages.certificatesNotOffered("<h2>Единый цифровой деканат</h2>"))
-        assertThrows(LkDirectException.UnexpectedPage::class.java) { LkServicePages.parseElectives("Ошибка доступа.") }
+
+        val denied = LkServicePages.parseElectives("Ошибка доступа.")
+        assertEquals(LkElectives(notice = "Раздел недоступен в вашем кабинете."), denied)
+        assertThrows(LkDirectException.UnexpectedPage::class.java) {
+            LkServicePages.parseElectives("Ошибка доступа к базе данных, повторите позже")
+        }
     }
 
     @Test

@@ -1581,6 +1581,7 @@
     <string name="electives_open">Выбор открыт</string>
     <string name="electives_upcoming">Выбор скоро откроется</string>
     <string name="electives_closed">Выбор закрыт</string>
+    <string name="electives_unavailable">Выбор недоступен</string>
     <string name="electives_unknown">Сроки выбора не указаны</string>
     <string name="electives_priority">Приоритет %1$s</string>
     <string name="electives_priority_footer">Приоритет 1 — хочу изучать в первую очередь, 2 — во вторую, 3 — в третью. Выбор отправляется на сайте личного кабинета.</string>

@@ -1,6 +1,11 @@
 # Changelog
 
-## Unreleased
+## 1.0.42
+
+- Cabinet sections: electives, teacher surveys, certificates, and Wi-Fi with the learning system. The app only reads them; choosing, answering and ordering stay on the university site. First written by lebedevdim85-lgtm in pull request #1.
+- A link to the university library catalogue.
+
+## 1.0.41
 
 First community snapshot, app version 1.0.41.
 

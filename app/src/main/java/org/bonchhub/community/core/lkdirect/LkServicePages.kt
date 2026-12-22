@@ -75,6 +75,8 @@ object LkServicePages {
         "(?:сейчас\\s+)?выбор\\s+дисциплин\\s+закрыт(?![а-я])|нет\\s+опроса(?![а-я])|сервис\\s+доступен\\s+только(?![а-я])",
         RegexOption.IGNORE_CASE,
     )
+    private val AccessDenied = Regex("ошибка\\s+доступа\\s*[.!]?", RegexOption.IGNORE_CASE)
+    private const val NOT_AVAILABLE = "Раздел недоступен в вашем кабинете."
     private val WifiWord = Regex("wi-?fi", RegexOption.IGNORE_CASE)
 
     private fun clean(node: LkHtmlNode): String =
@@ -90,8 +92,11 @@ object LkServicePages {
         }
     }
 
-    private fun notOffered(document: LkHtmlNode): String? =
-        clean(document).takeIf { it.length <= STUB_MAX_CHARS && NotOffered.find(it)?.range?.first == 0 }
+    private fun notOffered(document: LkHtmlNode): String? {
+        val text = clean(document)
+        if (AccessDenied.matches(text)) return NOT_AVAILABLE
+        return text.takeIf { it.length <= STUB_MAX_CHARS && NotOffered.find(it)?.range?.first == 0 }
+    }
 
     fun certificatesNotOffered(html: String): LkCertificates? =
         notOffered(LkHtmlParser.parse(html))?.let { LkCertificates(documents = emptyList(), notes = listOf(it)) }

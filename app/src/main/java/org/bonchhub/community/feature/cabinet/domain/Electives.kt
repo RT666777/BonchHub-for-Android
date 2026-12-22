@@ -15,7 +15,8 @@ data class Electives(
     val endsAt: LocalDateTime?,
     val blocks: List<ElectiveBlock>,
 ) {
-    val isEmpty: Boolean get() = blocks.isEmpty() && terms.isEmpty() && notice.isEmpty()
+    val hasPage: Boolean get() = blocks.isNotEmpty() || terms.isNotEmpty()
+    val isEmpty: Boolean get() = !hasPage && notice.isEmpty()
 
     fun statusAt(now: LocalDateTime): ElectivesStatus = when {
         endsAt != null && endsAt.isBefore(now) -> ElectivesStatus.CLOSED
