@@ -41,6 +41,7 @@ class ElectivesNotice private constructor(
         private val Until = Regex("(?:^|\\s)(?:до|по|не позднее)$")
         private val From = Regex("(?:^|\\s)(?:с|со|от)$")
         private val ClosedUntil = Regex("(?<![а-я])закрыт[а-я]*\\s+до$")
+        private val ClosedUntilDate = Regex("(?<![а-я])закрыт[а-я]*\\s+до\\s+\\d")
         private val Dash = Regex("(?:г\\.?|года)?\\s*[-–—]")
         private val Closing = Regex("(?<![а-я])(?:закр|законч|заканч|заверш|оконч|продл)")
         private val Opening = Regex("(?<![а-я])(?:откр|нач|старт)")
@@ -71,7 +72,8 @@ class ElectivesNotice private constructor(
                     } else if (OtherSubject.containsMatchIn(clause)) {
                         aboutChoice = false
                     }
-                    if (aboutChoice != false && Finished.containsMatchIn(clause) && !Future.containsMatchIn(clause)) {
+                    val isPast = !Future.containsMatchIn(clause) && !ClosedUntilDate.containsMatchIn(clause)
+                    if (aboutChoice != false && isPast && Finished.containsMatchIn(clause)) {
                         saysFinished = true
                     }
                     if (aboutChoice == true) collectDates(clause, starts, ends)

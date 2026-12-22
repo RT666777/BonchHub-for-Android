@@ -51,6 +51,18 @@ class ElectivesNoticeTest {
     }
 
     @Test
+    fun `a choice closed until a date opens on it and is not finished`() {
+        val notice = ElectivesNotice.parse("Выбор закрыт до 20.12.2026")
+        val later = LocalDateTime.of(2026, 12, 21, 12, 0)
+
+        assertEquals(LocalDateTime.of(2026, 12, 20, 0, 0), notice.startsAt)
+        assertNull(notice.endsAt)
+        assertEquals(ElectivesStatus.UPCOMING, notice.statusAt(evening, hasActiveFields = true))
+        assertEquals(ElectivesStatus.UNKNOWN, notice.statusAt(later, hasActiveFields = false))
+        assertEquals(ElectivesStatus.OPEN, notice.statusAt(later, hasActiveFields = true))
+    }
+
+    @Test
     fun `a period under way is open without a field`() {
         listOf(
             "Период выбора дисциплин до 20.12.2026 23:59.",
