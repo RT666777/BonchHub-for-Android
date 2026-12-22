@@ -119,6 +119,10 @@ class AppSettingsViewModel @Inject constructor(
         viewModelScope.launch { settings.setHapticsEnabled(enabled) }
     }
 
+    fun onSnowChanged(enabled: Boolean) {
+        viewModelScope.launch { settings.setSnowEnabled(enabled) }
+    }
+
     fun onAppIconSelected(icon: AppIcon) {
         viewModelScope.launch { appIcons.select(icon) }
     }

@@ -50,6 +50,7 @@ import org.bonchhub.community.core.ui.LoadStatus
 import org.bonchhub.community.core.ui.LocalHaptics
 import org.bonchhub.community.core.ui.ScrollToTopHandler
 import org.bonchhub.community.core.ui.collapsingAppBarScroll
+import org.bonchhub.community.core.winter.WinterMood
 import kotlinx.coroutines.delay
 
 @OptIn(ExperimentalMaterial3Api::class)
@@ -67,6 +68,7 @@ fun <T : Any> SectionPage(
     emptyBody: String? = null,
     isEmpty: (T) -> Boolean = { false },
     snackbarHostState: SnackbarHostState? = null,
+    mood: WinterMood = WinterMood.QUIET,
     actions: @Composable RowScope.() -> Unit = {},
     skeleton: @Composable () -> Unit = { SectionSkeleton() },
     body: LazyListScope.(T) -> Unit,
@@ -76,6 +78,7 @@ fun <T : Any> SectionPage(
         onBack = onBack,
         modifier = modifier,
         snackbarHostState = snackbarHostState,
+        mood = mood,
         actions = actions,
     ) { padding ->
         val listState = rememberLazyListState()

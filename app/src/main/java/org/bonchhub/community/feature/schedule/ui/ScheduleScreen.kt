@@ -31,7 +31,6 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Surface
@@ -42,6 +41,8 @@ import androidx.compose.material3.pulltorefresh.PullToRefreshBox
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableFloatStateOf
+import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.rememberCoroutineScope
@@ -52,12 +53,19 @@ import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.layout.LayoutCoordinates
+import androidx.compose.ui.layout.onGloballyPositioned
+import androidx.compose.ui.layout.onPlaced
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.contentDescription
 import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
+import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.hilt.lifecycle.viewmodel.compose.hiltViewModel
 import androidx.lifecycle.Lifecycle
@@ -72,11 +80,16 @@ import org.bonchhub.community.core.designsystem.component.BonchActionSheet
 import org.bonchhub.community.core.designsystem.component.BonchIcons
 import org.bonchhub.community.core.designsystem.component.MaxContentWidth
 import org.bonchhub.community.core.designsystem.theme.BonchMotion
+import org.bonchhub.community.core.time.STUDY_DAYS_PER_WEEK
 import org.bonchhub.community.core.time.startOfStudyWeek
 import org.bonchhub.community.core.time.studyWeekDates
 import org.bonchhub.community.core.ui.LocalHaptics
 import org.bonchhub.community.core.ui.ScrollToTopHandler
 import org.bonchhub.community.core.ui.ScrollToTopTarget
+import org.bonchhub.community.core.winter.LocalWinterWeather
+import org.bonchhub.community.core.winter.WinterMood
+import org.bonchhub.community.core.winter.WinterScaffold
+import org.bonchhub.community.core.winter.WinterWeather
 import org.bonchhub.community.feature.announcements.ui.AnnouncementBannerHost
 import org.bonchhub.community.feature.announcements.ui.AnnouncementsUiState
 import org.bonchhub.community.feature.announcements.ui.AnnouncementsViewModel
@@ -101,6 +114,8 @@ import kotlinx.coroutines.flow.Flow
 import kotlinx.coroutines.flow.drop
 import kotlinx.coroutines.launch
 import java.time.LocalDate
+import java.time.temporal.ChronoUnit
+import kotlin.math.roundToInt
 import kotlin.time.Duration.Companion.minutes
 
 private val ATTENDANCE_TICK = 1.minutes
@@ -304,9 +319,27 @@ fun ScheduleScreen(
         if (uiState.needsGroupSelection) showGroupPicker = true
     }
 
-    Scaffold(
+    val winter = LocalWinterWeather.current
+    val density = LocalDensity.current
+    val driftLine = remember { mutableFloatStateOf(Float.NaN) }
+    var screen by remember { mutableStateOf<LayoutCoordinates?>(null) }
+    var stripWidth by remember { mutableIntStateOf(0) }
+    val shownWeek = remember { arrayOf(uiState.weekStart) }
+    LaunchedEffect(uiState.weekStart) {
+        val previous = shownWeek[0]
+        shownWeek[0] = uiState.weekStart
+        if (uiState.weekStart != previous) winter?.gust(towardStart = uiState.weekStart > previous)
+    }
+    val isWinter = winter?.isWinter == true
+    val headerColor = MaterialTheme.colorScheme.surfaceContainer.let { if (isWinter) it.copy(alpha = 0f) else it }
+
+    WinterScaffold(
+        mood = WinterMood.SCENE,
+        groundY = { driftLine.floatValue },
+        modifier = Modifier.onPlaced { screen = it },
         topBar = {
             ScheduleTopBar(
+                containerColor = headerColor,
                 groupName = uiState.selectedGroup?.name,
                 unseenChanges = unseenChanges,
                 layout = uiState.layout,
@@ -330,7 +363,18 @@ fun ScheduleScreen(
                 .padding(innerPadding)
                 .fillMaxSize(),
         ) {
-            Surface(color = MaterialTheme.colorScheme.surfaceContainer, modifier = Modifier.fillMaxWidth()) {
+            Surface(
+                color = headerColor,
+                contentColor = MaterialTheme.colorScheme.onSurface,
+                modifier = Modifier
+                    .fillMaxWidth()
+                    .onGloballyPositioned { strip ->
+                        stripWidth = strip.size.width
+                        screen?.takeIf { it.isAttached }?.let {
+                            driftLine.floatValue = it.localPositionOf(strip, Offset(0f, strip.size.height.toFloat())).y.roundToInt().toFloat()
+                        }
+                    },
+            ) {
                 val commonBreakDays = remember(uiState.weekStart, uiState.window, comparison) {
                     uiState.weekStart.studyWeekDates()
                         .filter { date ->
@@ -344,7 +388,14 @@ fun ScheduleScreen(
                     caption = remember(uiState.weekStart) { WeekCaption.of(uiState.weekStart) },
                     chips = uiState.weekChips,
                     selectionOffset = dayPager::selectionOffsetWithin,
-                    onDaySelected = if (isWeekLayout) openDay else goToDate,
+                    onDaySelected = { date ->
+                        winter?.puffOffDay(
+                            index = ChronoUnit.DAYS.between(uiState.weekStart, date).toInt(),
+                            stripWidth = with(density) { stripWidth.toDp() },
+                            stripBottom = with(density) { driftLine.floatValue.toDp() },
+                        )
+                        if (isWeekLayout) openDay(date) else goToDate(date)
+                    },
                     onPreviousWeek = { goToDate(uiState.selectedDate.minusWeeks(1)) },
                     onNextWeek = { goToDate(uiState.selectedDate.plusWeeks(1)) },
                     onWeekRangeClick = { showWeekPicker = true },
@@ -528,11 +579,13 @@ private fun SchedulePager(
     modifier: Modifier = Modifier,
 ) {
     val haptics = LocalHaptics.current
+    val winter = LocalWinterWeather.current
 
     PullToRefreshBox(
         isRefreshing = uiState.isRefreshing,
         onRefresh = {
             haptics.threshold()
+            winter?.shakeGround()
             onRefresh()
         },
         modifier = modifier.fillMaxSize(),
@@ -572,6 +625,19 @@ private fun SchedulePager(
     }
 }
 
+private fun WinterWeather.puffOffDay(index: Int, stripWidth: Dp, stripBottom: Dp) {
+    val width = minOf(stripWidth, MaxContentWidth)
+    if (width <= 0.dp || stripBottom.value.isNaN()) return
+    val cell = width / STUDY_DAYS_PER_WEEK
+    puff(
+        x = ((stripWidth - width) / 2 + cell * (index + 0.5f)).value,
+        y = (stripBottom - DayCellFoot).value,
+        spread = (cell * 0.8f).value,
+    )
+}
+
+private val DayCellFoot = 12.dp
+
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ScheduleWeek(
@@ -586,11 +652,13 @@ private fun ScheduleWeek(
     modifier: Modifier = Modifier,
 ) {
     val haptics = LocalHaptics.current
+    val winter = LocalWinterWeather.current
 
     PullToRefreshBox(
         isRefreshing = uiState.isRefreshing,
         onRefresh = {
             haptics.threshold()
+            winter?.shakeGround()
             onRefresh()
         },
         modifier = modifier.fillMaxSize(),
@@ -632,6 +700,7 @@ private fun ScheduleWeek(
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
 private fun ScheduleTopBar(
+    containerColor: Color,
     groupName: String?,
     unseenChanges: Int,
     layout: ScheduleLayout,
@@ -680,7 +749,7 @@ private fun ScheduleTopBar(
             }
         },
         colors = TopAppBarDefaults.topAppBarColors(
-            containerColor = MaterialTheme.colorScheme.surfaceContainer,
+            containerColor = containerColor,
         ),
     )
 }

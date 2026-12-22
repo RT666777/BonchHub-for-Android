@@ -74,6 +74,7 @@ import org.bonchhub.community.core.designsystem.theme.BonchMotion
 import org.bonchhub.community.core.designsystem.theme.LocalAccentPalette
 import org.bonchhub.community.core.ui.LocalCollapsingAppBar
 import org.bonchhub.community.core.ui.LocalHaptics
+import org.bonchhub.community.core.winter.winterBarColors
 import org.bonchhub.community.feature.feed.domain.FeedRelativeTime
 import org.bonchhub.community.feature.feed.domain.feedRelativeTime
 import org.bonchhub.community.feature.feed.ui.countText
@@ -320,9 +321,10 @@ private fun friendsMenu(
 @Composable
 private fun FriendsTabs(pagerState: PagerState, incomingRequests: Int, onSelect: (FriendsSection) -> Unit) {
     val collapse = LocalCollapsingAppBar.current?.state?.collapsedFraction ?: 0f
+    val barColors = winterBarColors()
     val container = lerp(
-        MaterialTheme.colorScheme.surface,
-        MaterialTheme.colorScheme.surfaceContainer,
+        barColors.resting,
+        barColors.scrolled,
         FastOutLinearInEasing.transform(collapse),
     )
     val description = stringResource(R.string.friends_tabs_description)

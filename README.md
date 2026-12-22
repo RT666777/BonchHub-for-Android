@@ -147,6 +147,7 @@ bash Scripts/demo.sh menu/navigator
 | [onboarding](app/src/main/java/org/bonchhub/community/feature/onboarding), [roadmap](app/src/main/java/org/bonchhub/community/feature/roadmap), [feedback](app/src/main/java/org/bonchhub/community/feature/feedback), [appstatus](app/src/main/java/org/bonchhub/community/feature/appstatus) | Первый запуск, дорожная карта, предложения, статистика |
 | [core/network](app/src/main/java/org/bonchhub/community/core/network), [core/lkdirect](app/src/main/java/org/bonchhub/community/core/lkdirect) | Запросы к серверу и личному кабинету ([описание](Documentation/Modules/Network.md)) |
 | [core/designsystem](app/src/main/java/org/bonchhub/community/core/designsystem) | Тема и общие элементы интерфейса |
+| [core/winter](app/src/main/java/org/bonchhub/community/core/winter) | Зимний фон с декабря по февраль |
 | [core/mock](app/src/main/java/org/bonchhub/community/core/mock) | Общие демо-данные |
 
 Как части связаны между собой, описано в [архитектуре](Documentation/Architecture.md).

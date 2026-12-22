@@ -19,6 +19,8 @@ import org.bonchhub.community.core.appentry.AppPresenceReporter
 import org.bonchhub.community.core.designsystem.theme.BonchHubTheme
 import org.bonchhub.community.core.notifications.BonchNotifier
 import org.bonchhub.community.core.notifications.push.PushTokenRegistrar
+import org.bonchhub.community.core.winter.LocalWinterWeather
+import org.bonchhub.community.core.winter.rememberWinterWeather
 import org.bonchhub.community.feature.identitylink.domain.identityLinkCodeOf
 import org.bonchhub.community.feature.onboarding.ui.OnboardingGate
 import org.bonchhub.community.feature.onboarding.ui.OnboardingViewModel
@@ -102,6 +104,7 @@ class MainActivity : ComponentActivity() {
             BonchHubTheme(darkTheme = darkTheme) {
                 CompositionLocalProvider(
                     LocalHaptics provides rememberBonchHaptics(resolved.hapticsEnabled),
+                    LocalWinterWeather provides rememberWinterWeather(resolved.snowEnabled),
                 ) {
                     BonchHubApp(
                         pushLink = pushLinks?.let(::resolveAppLink),

@@ -55,6 +55,7 @@ import org.bonchhub.community.core.designsystem.component.rememberSkeletonAlpha
 import org.bonchhub.community.core.ui.LoadError
 import org.bonchhub.community.core.ui.LocalHaptics
 import org.bonchhub.community.core.ui.copyPlainText
+import org.bonchhub.community.core.winter.WinterMood
 import org.bonchhub.community.feature.academicinfo.domain.AcademicField
 import org.bonchhub.community.feature.awards.ui.AwardsSheets
 import org.bonchhub.community.feature.awards.ui.AwardsUiState
@@ -250,6 +251,7 @@ fun PublicProfileScreen(
         emptyTitle = stringResource(R.string.users_profile_missing_title),
         emptyBody = stringResource(R.string.users_profile_missing_body),
         snackbarHostState = snackbarHostState,
+        mood = WinterMood.BACKDROP,
         actions = {
             user?.let {
                 ProfileMenu(

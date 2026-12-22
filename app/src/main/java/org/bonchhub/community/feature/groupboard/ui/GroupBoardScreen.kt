@@ -8,6 +8,7 @@ import androidx.compose.material3.TabRowDefaults
 import androidx.compose.runtime.snapshotFlow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.lerp
+import org.bonchhub.community.core.winter.winterBarColors
 import kotlin.math.ceil
 import kotlin.math.floor
 import androidx.compose.animation.AnimatedVisibility
@@ -422,7 +423,7 @@ private fun BoardTabs(
     val waiting = if (uiState.isStaff) uiState.proposals.size else 0
     PrimaryTabRow(
         selectedTabIndex = selected.ordinal,
-        containerColor = MaterialTheme.colorScheme.surface,
+        containerColor = winterBarColors().resting,
         indicator = {
             TabRowDefaults.PrimaryIndicator(
                 modifier = Modifier.tabIndicatorLayout { measurable, constraints, positions ->

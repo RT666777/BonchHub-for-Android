@@ -658,6 +658,7 @@
 
     <string name="settings_haptics">Вибрация</string>
     <string name="settings_haptics_subtitle">Отклик на действия и жесты</string>
+    <string name="settings_snow">Снег</string>
 
     <string name="settings_installed_version">Установленная версия</string>
 

@@ -30,6 +30,7 @@ object BonchIcons {
     val Devices: ImageVector @Composable get() = vector(R.drawable.ic_devices)
     val Palette: ImageVector @Composable get() = vector(R.drawable.ic_palette)
     val Vibration: ImageVector @Composable get() = vector(R.drawable.ic_vibration)
+    val Snowflake: ImageVector @Composable get() = vector(R.drawable.ic_snowflake)
     val Widgets: ImageVector @Composable get() = vector(R.drawable.ic_widgets)
     val Lightbulb: ImageVector @Composable get() = vector(R.drawable.ic_lightbulb)
     val Language: ImageVector @Composable get() = vector(R.drawable.ic_language)

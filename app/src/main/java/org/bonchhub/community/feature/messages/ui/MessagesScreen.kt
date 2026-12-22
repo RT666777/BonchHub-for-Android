@@ -19,7 +19,6 @@ import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.PrimaryTabRow
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Tab
@@ -48,6 +47,9 @@ import org.bonchhub.community.core.designsystem.component.CenteredContent
 import org.bonchhub.community.core.designsystem.theme.BonchMotion
 import org.bonchhub.community.core.ui.LocalCollapsingAppBar
 import org.bonchhub.community.core.ui.ScrollToTopHandler
+import org.bonchhub.community.core.winter.WinterMood
+import org.bonchhub.community.core.winter.WinterScaffold
+import org.bonchhub.community.core.winter.winterBarColors
 import org.bonchhub.community.feature.messenger.ui.chats.ChatListSection
 import org.bonchhub.community.feature.messenger.ui.chats.ChatListUiState
 import org.bonchhub.community.feature.messenger.ui.chats.ChatListViewModel
@@ -160,7 +162,8 @@ private fun MessagesScreen(
         MessagesSection.TEACHERS -> teachersState.isSignedIn
     }
 
-    Scaffold(
+    WinterScaffold(
+        mood = WinterMood.CHAT,
         topBar = {
             MessagesHeader(
                 scrollBehavior = scrollBehavior,
@@ -254,12 +257,9 @@ private fun MessagesHeader(
     val scrolled by remember {
         derivedStateOf { scrollBehavior.state.overlappedFraction > ScrolledThreshold }
     }
+    val barColors = winterBarColors()
     val container by animateColorAsState(
-        targetValue = if (scrolled) {
-            MaterialTheme.colorScheme.surfaceContainer
-        } else {
-            MaterialTheme.colorScheme.surface
-        },
+        targetValue = if (scrolled) barColors.scrolled else barColors.resting,
         animationSpec = BonchMotion.EffectsColor,
         label = "header-container",
     )

@@ -16,7 +16,6 @@ import androidx.compose.material3.IconButton
 import androidx.compose.material3.LargeTopAppBar
 import androidx.compose.material3.LocalTextStyle
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
@@ -31,6 +30,9 @@ import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import org.bonchhub.community.R
 import org.bonchhub.community.core.ui.LocalCollapsingAppBar
+import org.bonchhub.community.core.winter.WinterMood
+import org.bonchhub.community.core.winter.WinterScaffold
+import org.bonchhub.community.core.winter.winterBarColors
 
 val MaxContentWidth = 640.dp
 
@@ -43,17 +45,20 @@ fun DetailScaffold(
     onBack: () -> Unit,
     modifier: Modifier = Modifier,
     snackbarHostState: SnackbarHostState? = null,
+    mood: WinterMood = WinterMood.QUIET,
     actions: @Composable RowScope.() -> Unit = {},
     floatingActionButton: @Composable () -> Unit = {},
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val scrollBehavior = TopAppBarDefaults.exitUntilCollapsedScrollBehavior()
+    val barColors = winterBarColors()
 
     BoxWithConstraints(modifier = modifier) {
         val titleInset = ((maxWidth - MaxContentWidth) / 2).coerceAtLeast(0.dp)
         val expandedTitleSize = MaterialTheme.typography.headlineSmall.fontSize
 
-        Scaffold(
+        WinterScaffold(
+            mood = mood,
             topBar = {
                 LargeTopAppBar(
                     title = {
@@ -76,8 +81,8 @@ fun DetailScaffold(
                     actions = actions,
                     expandedHeight = LargeAppBarHeight,
                     colors = TopAppBarDefaults.topAppBarColors(
-                        containerColor = MaterialTheme.colorScheme.surface,
-                        scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer,
+                        containerColor = barColors.resting,
+                        scrolledContainerColor = barColors.scrolled,
                     ),
                     scrollBehavior = scrollBehavior,
                 )

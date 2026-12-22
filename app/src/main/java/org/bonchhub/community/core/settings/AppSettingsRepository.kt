@@ -23,6 +23,7 @@ data class AppSettings(
     val hapticsEnabled: Boolean = true,
     val tabOrder: List<String> = emptyList(),
     val feedTabEnabled: Boolean = false,
+    val snowEnabled: Boolean = true,
 )
 
 @Singleton
@@ -37,6 +38,7 @@ class AppSettingsRepository @Inject constructor(
                 hapticsEnabled = preferences[HAPTICS_ENABLED] ?: AppSettings().hapticsEnabled,
                 tabOrder = tabOrderOf(preferences[TAB_ORDER]),
                 feedTabEnabled = preferences[FEED_TAB_ENABLED] ?: AppSettings().feedTabEnabled,
+                snowEnabled = preferences[SNOW_ENABLED] ?: AppSettings().snowEnabled,
             )
         }
         .distinctUntilChanged()
@@ -57,11 +59,16 @@ class AppSettingsRepository @Inject constructor(
         dataStore.edit { it[FEED_TAB_ENABLED] = enabled }
     }
 
+    suspend fun setSnowEnabled(enabled: Boolean) {
+        dataStore.edit { it[SNOW_ENABLED] = enabled }
+    }
+
     private companion object {
         val THEME = stringPreferencesKey("app_theme")
         val HAPTICS_ENABLED = booleanPreferencesKey("app_haptics_enabled")
         val TAB_ORDER = stringPreferencesKey("app_tab_order")
         val FEED_TAB_ENABLED = booleanPreferencesKey("feed_tab_enabled")
+        val SNOW_ENABLED = booleanPreferencesKey("app_snow_enabled")
     }
 }
 

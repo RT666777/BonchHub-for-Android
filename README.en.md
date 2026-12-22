@@ -147,6 +147,7 @@ Shared parts are in [core](app/src/main/java/org/bonchhub/community/core), secti
 | [onboarding](app/src/main/java/org/bonchhub/community/feature/onboarding), [roadmap](app/src/main/java/org/bonchhub/community/feature/roadmap), [feedback](app/src/main/java/org/bonchhub/community/feature/feedback), [appstatus](app/src/main/java/org/bonchhub/community/feature/appstatus) | First launch, roadmap, suggestions, statistics |
 | [core/network](app/src/main/java/org/bonchhub/community/core/network), [core/lkdirect](app/src/main/java/org/bonchhub/community/core/lkdirect) | Requests to the server and the university account ([notes](Documentation/Modules/Network.md)) |
 | [core/designsystem](app/src/main/java/org/bonchhub/community/core/designsystem) | Theme and shared interface elements |
+| [core/winter](app/src/main/java/org/bonchhub/community/core/winter) | Winter background from December to February |
 | [core/mock](app/src/main/java/org/bonchhub/community/core/mock) | Shared demo data |
 
 [Architecture](Documentation/Architecture.md) explains how the parts connect.

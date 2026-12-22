@@ -84,6 +84,7 @@ import org.bonchhub.community.core.ui.ScrollToTopHandler
 import org.bonchhub.community.core.ui.collapsingAppBarScroll
 import org.bonchhub.community.core.ui.copyPlainText
 import org.bonchhub.community.core.ui.toLoadError
+import org.bonchhub.community.core.winter.WinterMood
 import org.bonchhub.community.feature.feed.data.FeedNotice
 import org.bonchhub.community.feature.feed.domain.FeedPost
 import org.bonchhub.community.feature.feed.domain.FeedPostAction
@@ -264,6 +265,7 @@ fun FeedScreen(
         title = stringResource(R.string.feed_title),
         onBack = onBack,
         snackbarHostState = snackbarHostState,
+        mood = WinterMood.BACKDROP,
         actions = {
             IconButton(onClick = { sheet = FeedSheet.More }) {
                 Icon(imageVector = Icons.Default.MoreVert, contentDescription = stringResource(R.string.feed_screen_actions))

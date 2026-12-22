@@ -26,6 +26,7 @@ import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Alignment
@@ -56,6 +57,7 @@ import org.bonchhub.community.core.settings.ThemeChoice
 import org.bonchhub.community.core.ui.LocalHaptics
 import org.bonchhub.community.core.ui.ScrollToTopHandler
 import org.bonchhub.community.core.ui.collapsingAppBarScroll
+import org.bonchhub.community.core.winter.WinterWeather
 import org.bonchhub.community.feature.settings.domain.AppIcon
 import org.bonchhub.community.feature.widgets.domain.WidgetKind
 import org.bonchhub.community.feature.widgets.ui.config.widgetConfigIntent
@@ -85,6 +87,7 @@ fun AppSettingsRoute(
         onOpenWidget = { appWidgetId -> context.startActivity(widgetConfigIntent(context, appWidgetId)) },
         onAddWidget = viewModel::onAddWidget,
         onHapticsChanged = viewModel::onHapticsChanged,
+        onSnowChanged = viewModel::onSnowChanged,
         onLkPrefersPhoneChanged = viewModel::onLkPrefersPhoneChanged,
         onLkPasswordSheetOpened = viewModel::onLkPasswordSheetOpened,
         onLkPasswordSubmitted = viewModel::onLkPasswordSubmitted,
@@ -102,6 +105,7 @@ fun AppSettingsScreen(
     onOpenWidget: (appWidgetId: Int) -> Unit,
     onAddWidget: (WidgetKind) -> Unit,
     onHapticsChanged: (Boolean) -> Unit,
+    onSnowChanged: (Boolean) -> Unit = {},
     onLkPrefersPhoneChanged: (Boolean) -> Unit = {},
     onLkPasswordSheetOpened: () -> Unit = {},
     onLkPasswordSubmitted: (login: String, password: String, enablePhoneFirst: Boolean) -> Unit = { _, _, _ -> },
@@ -113,6 +117,8 @@ fun AppSettingsScreen(
     var editingLkPassword by rememberSaveable { mutableStateOf(false) }
     var lkEnableOnSave by rememberSaveable { mutableStateOf(false) }
     val haptics = LocalHaptics.current
+    val showsSnow = remember { WinterWeather.isAvailable() }
+    val appearanceRows = if (showsSnow) 5 else 4
 
     LaunchedEffect(events) {
         events.collect { event ->
@@ -142,17 +148,17 @@ fun AppSettingsScreen(
                                 haptics.tick()
                                 onThemeSelected(it)
                             },
-                            shape = BonchListDefaults.rowShape(index = 0, count = 4),
+                            shape = BonchListDefaults.rowShape(index = 0, count = appearanceRows),
                         )
                         AppIconRow(
                             icon = uiState.appIcon,
                             onClick = { pickingIcon = true },
-                            shape = BonchListDefaults.rowShape(index = 1, count = 4),
+                            shape = BonchListDefaults.rowShape(index = 1, count = appearanceRows),
                         )
                         WidgetsRow(
                             count = uiState.widgets.size,
                             onClick = { showingWidgets = true },
-                            shape = BonchListDefaults.rowShape(index = 2, count = 4),
+                            shape = BonchListDefaults.rowShape(index = 2, count = appearanceRows),
                         )
                         HapticsRow(
                             enabled = uiState.settings.hapticsEnabled,
@@ -160,8 +166,18 @@ fun AppSettingsScreen(
                                 if (enabled) haptics.toggle(true)
                                 onHapticsChanged(enabled)
                             },
-                            shape = BonchListDefaults.rowShape(index = 3, count = 4),
+                            shape = BonchListDefaults.rowShape(index = 3, count = appearanceRows),
                         )
+                        if (showsSnow) {
+                            SnowRow(
+                                enabled = uiState.settings.snowEnabled,
+                                onCheckedChange = { enabled ->
+                                    haptics.toggle(enabled)
+                                    onSnowChanged(enabled)
+                                },
+                                shape = BonchListDefaults.rowShape(index = 4, count = appearanceRows),
+                            )
+                        }
                     }
                 }
 
@@ -341,6 +357,25 @@ private fun HapticsRow(
             subtitle = stringResource(R.string.settings_haptics_subtitle),
             titleMaxLines = 1,
         )
+    }
+}
+
+@Composable
+private fun SnowRow(
+    enabled: Boolean,
+    onCheckedChange: (Boolean) -> Unit,
+    shape: Shape,
+) {
+    val accent = LocalAccentPalette.current.cyan
+
+    BonchSwitchRow(shape = shape, checked = enabled, onCheckedChange = onCheckedChange) {
+        BonchRowIcon(
+            icon = BonchIcons.Snowflake,
+            container = accent.container,
+            tint = accent.onContainer,
+        )
+        Spacer(Modifier.width(14.dp))
+        BonchRowText(title = stringResource(R.string.settings_snow), titleMaxLines = 1)
     }
 }
 

@@ -24,7 +24,6 @@ import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
@@ -51,6 +50,8 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import org.bonchhub.community.R
 import org.bonchhub.community.core.designsystem.theme.BonchMotion
+import org.bonchhub.community.core.winter.WinterMood
+import org.bonchhub.community.core.winter.WinterScaffold
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
@@ -67,7 +68,8 @@ fun ChatScaffold(
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val leaving = rememberLeavingKeyboard()
-    Scaffold(
+    WinterScaffold(
+        mood = WinterMood.CHAT,
         modifier = modifier.dropsKeyboardWhenLeft(leaving),
         topBar = {
             TopAppBar(

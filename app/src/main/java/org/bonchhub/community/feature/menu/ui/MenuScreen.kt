@@ -6,6 +6,9 @@ import androidx.compose.foundation.text.input.clearText
 import androidx.compose.foundation.text.input.setTextAndPlaceCursorAtEnd
 import androidx.compose.runtime.saveable.rememberSaveable
 import org.bonchhub.community.core.designsystem.component.SearchQueryEffect
+import org.bonchhub.community.core.winter.WinterMood
+import org.bonchhub.community.core.winter.WinterScaffold
+import org.bonchhub.community.core.winter.winterBarColors
 import org.bonchhub.community.feature.search.domain.SearchItem
 import org.bonchhub.community.feature.search.domain.SearchSection
 import org.bonchhub.community.feature.search.ui.MenuSearchFieldRow
@@ -49,7 +52,6 @@ import org.bonchhub.community.navigation.NotificationFeedDestination
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
-import androidx.compose.material3.Scaffold
 import androidx.compose.material3.Text
 import androidx.compose.material3.TopAppBar
 import androidx.compose.material3.TopAppBarDefaults
@@ -218,7 +220,9 @@ fun MenuScreen(
             )
         },
     ) { scope ->
-        Scaffold(
+        val barColors = winterBarColors()
+        WinterScaffold(
+            mood = WinterMood.BACKDROP,
             topBar = {
                 TopAppBar(
                     title = { Text(stringResource(R.string.nav_menu)) },
@@ -235,8 +239,8 @@ fun MenuScreen(
                         )
                     },
                     colors = TopAppBarDefaults.topAppBarColors(
-                        containerColor = MaterialTheme.colorScheme.surface,
-                        scrolledContainerColor = MaterialTheme.colorScheme.surfaceContainer,
+                        containerColor = barColors.resting,
+                        scrolledContainerColor = barColors.scrolled,
                     ),
                     scrollBehavior = scrollBehavior,
                 )
