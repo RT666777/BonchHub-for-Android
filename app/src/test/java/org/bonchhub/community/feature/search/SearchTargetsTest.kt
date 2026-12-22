@@ -107,14 +107,14 @@ class SearchTargetsTest {
 
     @Test
     fun `the server's answer loses what cannot open, its counts shrink and an empty section goes`() {
-        val wifi = row(SearchKind.SECTION, "bonchhub://menu/nowhere")
+        val missing = row(SearchKind.SECTION, "bonchhub://menu/nowhere")
         val diary = row(SearchKind.SECTION, "bonchhub://menu/diary")
         val roles = row(SearchKind.SECTION, "bonchhub://profile/roles")
         val answer = SearchResponse(
             query = "q",
-            topHit = wifi,
+            topHit = missing,
             sections = listOf(
-                SearchSection(SearchSectionId.SETTINGS, "Настройки и разделы", listOf(diary, wifi), total = 7, hasMore = true),
+                SearchSection(SearchSectionId.SETTINGS, "Настройки и разделы", listOf(diary, missing), total = 7, hasMore = true),
                 SearchSection(SearchSectionId.ACTIONS, "Действия", listOf(roles), total = 1, hasMore = false),
             ),
         ).fittedToThisBuild(searchReachability(isSignedIn = true))

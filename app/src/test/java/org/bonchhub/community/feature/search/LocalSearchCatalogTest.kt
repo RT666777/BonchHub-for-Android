@@ -69,10 +69,22 @@ class LocalSearchCatalogTest {
         val titles = { query: String ->
             catalog.search(query, signedIn).let { r -> listOfNotNull(r.topHit) + r.sections.flatMap { it.items } }.map { it.title }
         }
-        assertTrue("Wi-Fi" in titles("wifi"))
         assertFalse("Анимации" in titles("анимации"))
         assertTrue("Друзья" in titles("друзья"))
         assertFalse("Старосты" in titles("старосты"))
+    }
+
+    @Test
+    fun `the cabinet's sections are found by the words students use`() {
+        val expected = mapOf(
+            "wifi" to "Wi-Fi",
+            "кодовое слово" to "Wi-Fi",
+            "элективы" to "Дисциплины по выбору",
+            "анкета" to "Преподаватель глазами студентов",
+            "заказать справку" to "Справки",
+        )
+        val wrong = expected.filter { (query, title) -> first(query) != title }
+        assertTrue(wrong.toString(), wrong.isEmpty())
     }
 
     @Test
