@@ -244,7 +244,7 @@
     <string name="sign_in_password_show">Показать</string>
     <string name="sign_in_password_hide">Скрыть</string>
     <string name="sign_in_submit">Войти</string>
-    <string name="sign_in_privacy">Пароль не сохраняется на телефоне: он нужен серверу, чтобы забирать за вас новые оценки и сообщения.</string>
+    <string name="sign_in_privacy">Пароль хранится на сервере и на телефоне в зашифрованном виде. Он нужен, чтобы забирать за вас новые оценки и сообщения.</string>
     <string name="sign_in_error_credentials">Неверный логин или пароль</string>
     <string name="sign_in_error_cabinet">Личный кабинет СПбГУТ сейчас недоступен. Попробуйте позже — пароль тут ни при чём</string>
     <string name="sign_in_error_throttled">Слишком много попыток. Подождите минуту и попробуйте снова</string>
