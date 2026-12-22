@@ -140,7 +140,7 @@ class CabinetServicesSourceTest {
 
         override suspend fun electives(request: ElectivesRequest): ElectivesDto {
             askedElectives = request
-            return ElectivesDto(group = "ТС-0001")
+            return ElectivesDto(group = "ТС-0001", isCached = false, updatedAt = "2026-11-20T14:00:00")
         }
 
         override suspend fun teacherSurvey(request: CabinetServiceRequest) = TeacherSurveyDto()
