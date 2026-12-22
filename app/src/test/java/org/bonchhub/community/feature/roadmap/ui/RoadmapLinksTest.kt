@@ -24,13 +24,13 @@ class RoadmapLinksTest {
 
     @Test
     fun `a screen only iOS has leaves the item plain instead of landing on the menu`() {
-        assertNull(roadmapLinkTarget("bonchhub://menu/wifi"))
+        assertNull(roadmapLinkTarget("bonchhub://menu/nowhere"))
     }
 
     @Test
     fun `every screen the built-in roadmap links to but Wi-Fi is one this build opens`() {
         val links = BundledRoadmap.milestones.flatMap { it.items }.mapNotNull { it.link }
-        links.filterNot { it == "bonchhub://menu/wifi" }.forEach { link ->
+        links.filterNot { it == "bonchhub://menu/nowhere" }.forEach { link ->
             assertEquals(link, true, roadmapLinkTarget(link) is RoadmapLinkTarget.InApp)
         }
     }

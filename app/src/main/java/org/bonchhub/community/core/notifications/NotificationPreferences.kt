@@ -16,6 +16,8 @@ data class NotificationPreferences(
     val newGrades: Boolean = true,
     val attestations: Boolean = true,
     val groupFiles: Boolean = true,
+    val electives: Boolean = true,
+    val teacherSurvey: Boolean = true,
     val autoAttendance: Boolean = true,
 
     val messengerMessages: Boolean = true,

@@ -108,6 +108,8 @@ class NotificationsCallbacks(private val viewModel: NotificationsViewModel) {
     val onNewGrades: (Boolean) -> Unit = viewModel::onNewGradesChanged
     val onAttestations: (Boolean) -> Unit = viewModel::onAttestationsChanged
     val onGroupFiles: (Boolean) -> Unit = viewModel::onGroupFilesChanged
+    val onElectives: (Boolean) -> Unit = viewModel::onElectivesChanged
+    val onTeacherSurvey: (Boolean) -> Unit = viewModel::onTeacherSurveyChanged
     val onAutoAttendance: (Boolean) -> Unit = viewModel::onAutoAttendanceChanged
     val onMessengerMessages: (Boolean) -> Unit = viewModel::onMessengerMessagesChanged
     val onShowMessageText: (Boolean) -> Unit = viewModel::onShowMessageTextChanged
@@ -340,7 +342,7 @@ private fun CabinetSection(
             title = stringResource(R.string.notifications_cabinet_messages),
             subtitle = stringResource(R.string.notifications_cabinet_messages_subtitle),
             checked = preferences.cabinetMessages,
-            shape = BonchListDefaults.rowShape(index = 0, count = 5),
+            shape = BonchListDefaults.rowShape(index = 0, count = 7),
             onCheckedChange = {
                 haptics.toggle(it)
                 callbacks.onCabinetMessages(it)
@@ -352,7 +354,7 @@ private fun CabinetSection(
             title = stringResource(R.string.notifications_new_grades),
             subtitle = stringResource(R.string.notifications_new_grades_subtitle),
             checked = preferences.newGrades,
-            shape = BonchListDefaults.rowShape(index = 1, count = 5),
+            shape = BonchListDefaults.rowShape(index = 1, count = 7),
             onCheckedChange = {
                 haptics.toggle(it)
                 callbacks.onNewGrades(it)
@@ -364,7 +366,7 @@ private fun CabinetSection(
             title = stringResource(R.string.notifications_attestations),
             subtitle = stringResource(R.string.notifications_attestations_subtitle),
             checked = preferences.attestations,
-            shape = BonchListDefaults.rowShape(index = 2, count = 5),
+            shape = BonchListDefaults.rowShape(index = 2, count = 7),
             onCheckedChange = {
                 haptics.toggle(it)
                 callbacks.onAttestations(it)
@@ -376,10 +378,34 @@ private fun CabinetSection(
             title = stringResource(R.string.notifications_group_files),
             subtitle = stringResource(R.string.notifications_group_files_subtitle),
             checked = preferences.groupFiles,
-            shape = BonchListDefaults.rowShape(index = 3, count = 5),
+            shape = BonchListDefaults.rowShape(index = 3, count = 7),
             onCheckedChange = {
                 haptics.toggle(it)
                 callbacks.onGroupFiles(it)
+            },
+        )
+        SwitchRow(
+            icon = BonchIcons.TouchApp,
+            accent = accents.blue,
+            title = stringResource(R.string.menu_electives),
+            subtitle = stringResource(R.string.notifications_electives_subtitle),
+            checked = preferences.electives,
+            shape = BonchListDefaults.rowShape(index = 4, count = 7),
+            onCheckedChange = {
+                haptics.toggle(it)
+                callbacks.onElectives(it)
+            },
+        )
+        SwitchRow(
+            icon = BonchIcons.HowToReg,
+            accent = accents.orange,
+            title = stringResource(R.string.menu_teacher_survey),
+            subtitle = stringResource(R.string.notifications_teacher_survey_subtitle),
+            checked = preferences.teacherSurvey,
+            shape = BonchListDefaults.rowShape(index = 5, count = 7),
+            onCheckedChange = {
+                haptics.toggle(it)
+                callbacks.onTeacherSurvey(it)
             },
         )
         SwitchRow(
@@ -388,7 +414,7 @@ private fun CabinetSection(
             title = stringResource(R.string.notifications_auto_attendance),
             subtitle = stringResource(R.string.notifications_auto_attendance_subtitle),
             checked = preferences.autoAttendance,
-            shape = BonchListDefaults.rowShape(index = 4, count = 5),
+            shape = BonchListDefaults.rowShape(index = 6, count = 7),
             onCheckedChange = {
                 haptics.toggle(it)
                 callbacks.onAutoAttendance(it)

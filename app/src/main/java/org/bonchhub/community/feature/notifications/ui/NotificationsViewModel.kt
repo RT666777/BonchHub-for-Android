@@ -108,6 +108,10 @@ class NotificationsViewModel @Inject constructor(
 
     fun onGroupFilesChanged(enabled: Boolean) = save { repository.setGroupFiles(it, enabled) }
 
+    fun onElectivesChanged(enabled: Boolean) = save { repository.setElectives(it, enabled) }
+
+    fun onTeacherSurveyChanged(enabled: Boolean) = save { repository.setTeacherSurvey(it, enabled) }
+
     fun onAutoAttendanceChanged(enabled: Boolean) = save { repository.setAutoAttendance(it, enabled) }
 
     fun onMessengerMessagesChanged(enabled: Boolean) =

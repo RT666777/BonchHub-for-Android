@@ -170,6 +170,10 @@ private fun menuPage(slug: String): Any? = when (slug) {
     "group" -> GroupBoardDestination()
     "diary" -> DiaryDestination
     "attestation" -> AttestationDestination
+    "electives" -> ElectivesDestination
+    "teacher-survey" -> TeacherSurveyDestination
+    "certificates" -> CertificatesDestination
+    "wifi" -> ServiceAccessDestination
     "zachetka" -> RecordBookDestination
     "study-plan" -> StudyPlanDestination
     "semester-progress" -> SemesterProgressDestination

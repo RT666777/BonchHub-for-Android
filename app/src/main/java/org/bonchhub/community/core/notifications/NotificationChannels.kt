@@ -56,6 +56,12 @@ enum class BonchNotificationChannel(
         descriptionRes = R.string.notifications_channel_group_files_description,
         importance = NotificationManager.IMPORTANCE_LOW,
     ),
+    CABINET_EVENTS(
+        id = "cabinet_events",
+        titleRes = R.string.notifications_channel_cabinet_events,
+        descriptionRes = R.string.notifications_channel_cabinet_events_description,
+        importance = NotificationManager.IMPORTANCE_DEFAULT,
+    ),
     AUTO_ATTENDANCE(
         id = "auto_attendance",
         titleRes = R.string.notifications_channel_auto_attendance,

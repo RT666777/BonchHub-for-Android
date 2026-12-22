@@ -137,6 +137,21 @@ data object LeaderboardDestination
 data object AttestationDestination
 
 @Serializable
+data object ElectivesDestination
+
+@Serializable
+data object TeacherSurveyDestination
+
+@Serializable
+data object CertificatesDestination
+
+@Serializable
+data object ServiceAccessDestination
+
+@Serializable
+data object LibraryDestination
+
+@Serializable
 data object RecordBookDestination
 
 @Serializable

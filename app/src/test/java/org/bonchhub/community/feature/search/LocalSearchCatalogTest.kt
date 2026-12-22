@@ -69,7 +69,7 @@ class LocalSearchCatalogTest {
         val titles = { query: String ->
             catalog.search(query, signedIn).let { r -> listOfNotNull(r.topHit) + r.sections.flatMap { it.items } }.map { it.title }
         }
-        assertFalse("Wi-Fi" in titles("wifi"))
+        assertTrue("Wi-Fi" in titles("wifi"))
         assertFalse("Анимации" in titles("анимации"))
         assertTrue("Друзья" in titles("друзья"))
         assertFalse("Старосты" in titles("старосты"))
@@ -97,7 +97,7 @@ class LocalSearchCatalogTest {
     fun `a pasted address of ours is offered as a link, a foreign one is not`() {
         val ours = catalog.search("bonchhub://menu/tasks", signedIn)
         assertNotNull(ours.sections.flatMap { it.items }.firstOrNull { it.link == "bonchhub://menu/tasks" && it.kind == "link" })
-        val nowhere = catalog.search("bonchhub://menu/wifi", signedIn)
+        val nowhere = catalog.search("bonchhub://menu/nowhere", signedIn)
         assertNull(nowhere.sections.flatMap { it.items }.firstOrNull { it.kind == "link" })
     }
 

@@ -111,6 +111,18 @@ class NotificationPreferencesRepository @Inject constructor(
         JsonPrimitive(enabled),
     ) { it.copy(groupFiles = enabled) }
 
+    suspend fun setElectives(userId: String, enabled: Boolean) = edit(
+        userId,
+        NotificationPreferenceKeys.ELECTIVES,
+        JsonPrimitive(enabled),
+    ) { it.copy(electives = enabled) }
+
+    suspend fun setTeacherSurvey(userId: String, enabled: Boolean) = edit(
+        userId,
+        NotificationPreferenceKeys.TEACHER_SURVEY,
+        JsonPrimitive(enabled),
+    ) { it.copy(teacherSurvey = enabled) }
+
     suspend fun setAutoAttendance(userId: String, enabled: Boolean) = edit(
         userId,
         NotificationPreferenceKeys.AUTO_ATTENDANCE,
@@ -254,6 +266,8 @@ internal fun NotificationPreferencesDto.toDomain(): NotificationPreferences {
         newGrades = newGrades ?: defaults.newGrades,
         attestations = attestations ?: defaults.attestations,
         groupFiles = groupFiles ?: defaults.groupFiles,
+        electives = electives ?: defaults.electives,
+        teacherSurvey = teacherSurvey ?: defaults.teacherSurvey,
         autoAttendance = autoAttendance ?: defaults.autoAttendance,
         messengerMessages = messengerMessages ?: defaults.messengerMessages,
         showMessageText = showMessageText ?: defaults.showMessageText,
@@ -322,6 +336,8 @@ private fun NotificationPreferencesDto.merging(patch: JsonObject): NotificationP
         newGrades = flag(NotificationPreferenceKeys.NEW_GRADES, newGrades),
         attestations = flag(NotificationPreferenceKeys.ATTESTATIONS, attestations),
         groupFiles = flag(NotificationPreferenceKeys.GROUP_FILES, groupFiles),
+        electives = flag(NotificationPreferenceKeys.ELECTIVES, electives),
+        teacherSurvey = flag(NotificationPreferenceKeys.TEACHER_SURVEY, teacherSurvey),
         autoAttendance = flag(NotificationPreferenceKeys.AUTO_ATTENDANCE, autoAttendance),
         messengerMessages = flag(NotificationPreferenceKeys.MESSENGER_MESSAGES, messengerMessages),
         showMessageText = flag(NotificationPreferenceKeys.SHOW_MESSAGE_TEXT, showMessageText),

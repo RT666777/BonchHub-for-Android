@@ -41,6 +41,8 @@ class PushLinksTest {
         assertEquals(PushLinks.MESSAGES_GROUP_FILES, PushLinks.fallback("lk_group_files", emptyMap()))
         assertEquals(PushLinks.SCHEDULE, PushLinks.fallback("auto_mark", emptyMap()))
         assertEquals(PushLinks.MENU_ATTESTATION, PushLinks.fallback("lk_attestation", emptyMap()))
+        assertEquals(PushLinks.MENU_ELECTIVES, PushLinks.fallback("lk_electives", emptyMap()))
+        assertEquals(PushLinks.MENU_TEACHER_SURVEY, PushLinks.fallback("lk_teacher_survey", emptyMap()))
         assertEquals(PushLinks.PROFILE_MY_SUGGESTIONS, PushLinks.fallback("suggestion_status", emptyMap()))
     }
 

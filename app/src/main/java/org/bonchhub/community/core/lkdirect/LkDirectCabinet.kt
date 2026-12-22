@@ -330,6 +330,50 @@ class LkDirectCabinet @Inject constructor(
             }
         }
 
+    suspend fun electives(credentials: LkCredentials, term: String): LkElectives = withSession(credentials) { miden ->
+        val current = formPage("dv.php", "1888", miden).let { html -> parse { LkServicePages.parseElectives(html) } }
+        if (term.isEmpty() || current.terms.any { it.value == term && it.isSelected }) return@withSession current
+        val asked = current.terms.firstOrNull { it.value == term }
+            ?: throw LkDirectException.UnexpectedPage("В личном кабинете больше нет этого семестра.")
+        val html = pageText(
+            http.post(
+                "$BASE/project/cabinet/forms/dv.php",
+                listOf("schet" to asked.value, "group" to current.groupKey),
+                miden,
+                loggedInReferer,
+            ),
+        )
+        val answer = parse { LkServicePages.parseElectives(html) }
+        if (answer.terms.none { it.value == term && it.isSelected }) {
+            throw LkDirectException.UnexpectedPage("Личный кабинет прислал другой семестр.")
+        }
+        answer
+    }
+
+    suspend fun teacherSurvey(credentials: LkCredentials): LkSurvey = withSession(credentials) { miden ->
+        val html = formPage("anketa_prep.php", "2109", miden)
+        parse { LkServicePages.parseSurvey(html) }
+    }
+
+    suspend fun certificates(credentials: LkCredentials): LkCertificates = withSession(credentials) { miden ->
+        val list = formPage("doc_zakaz_el.php", "2042", miden)
+        val documents = parse { LkServicePages.parseCertificateDocuments(list) }
+        if (documents.none { it.id == LkServicePages.CERTIFICATE_OF_STUDY }) return@withSession LkCertificates(documents)
+        val form = pageText(
+            http.get(
+                "$BASE/project/cabinet/forms/doc_zakaz_el.php?typedoc=${LkServicePages.CERTIFICATE_OF_STUDY}",
+                miden,
+                loggedInReferer,
+            ),
+        )
+        parse { LkServicePages.parseCertificateForm(form, documents) }
+    }
+
+    suspend fun serviceAccess(credentials: LkCredentials): LkServiceAccess = withSession(credentials) { miden ->
+        val html = formPage("wifi.php", "691", miden)
+        parse { LkServicePages.parseServiceAccess(html) }
+    }
+
     private companion object {
         const val BASE = LkPageParsers.CABINET_BASE
         val ACADEMIC_LIFETIME: Duration = Duration.ofMinutes(10)

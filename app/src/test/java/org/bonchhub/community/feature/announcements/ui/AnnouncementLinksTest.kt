@@ -18,8 +18,8 @@ class AnnouncementLinksTest {
 
     @Test
     fun `a screen of ours this build lacks leads nowhere rather than to the browser or the tab`() {
-        assertNull(announcementLinkTarget("bonchhub://menu/wifi"))
-        assertNull(announcementLinkTarget("BonchHub://menu/wifi"))
+        assertNull(announcementLinkTarget("bonchhub://menu/nowhere"))
+        assertNull(announcementLinkTarget("BonchHub://menu/nowhere"))
     }
 
     @Test

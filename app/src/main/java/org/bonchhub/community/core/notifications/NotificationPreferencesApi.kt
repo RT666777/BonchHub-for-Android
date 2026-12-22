@@ -27,6 +27,8 @@ data class NotificationPreferencesDto(
     @SerialName("lk_zachetka") val newGrades: Boolean? = null,
     @SerialName("lk_attestation") val attestations: Boolean? = null,
     @SerialName("lk_group_files") val groupFiles: Boolean? = null,
+    @SerialName("lk_electives") val electives: Boolean? = null,
+    @SerialName("lk_teacher_survey") val teacherSurvey: Boolean? = null,
     @SerialName("auto_mark") val autoAttendance: Boolean? = null,
     @SerialName("messenger_message") val messengerMessages: Boolean? = null,
     @SerialName("messages_full_text") val showMessageText: Boolean? = null,
@@ -57,6 +59,8 @@ object NotificationPreferenceKeys {
     const val NEW_GRADES = "lk_zachetka"
     const val ATTESTATIONS = "lk_attestation"
     const val GROUP_FILES = "lk_group_files"
+    const val ELECTIVES = "lk_electives"
+    const val TEACHER_SURVEY = "lk_teacher_survey"
     const val AUTO_ATTENDANCE = "auto_mark"
     const val MESSENGER_MESSAGES = "messenger_message"
     const val SHOW_MESSAGE_TEXT = "messages_full_text"

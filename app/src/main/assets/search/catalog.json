@@ -277,12 +277,75 @@
    "boost": 2.0
   },
   {
+   "id": "catalog:section.electives",
+   "kind": "section",
+   "title": "Дисциплины по выбору",
+   "path": [
+    "Меню",
+    "Личный кабинет"
+   ],
+   "icon": "checklist",
+   "color": "indigo",
+   "link": "bonchhub://menu/electives",
+   "keywords": [
+    "двс",
+    "элективы",
+    "выбор дисциплин",
+    "приоритеты"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.teacher_survey",
+   "kind": "section",
+   "title": "Преподаватель глазами студентов",
+   "path": [
+    "Меню",
+    "Личный кабинет"
+   ],
+   "icon": "checkmark.circle.fill",
+   "color": "orange",
+   "link": "bonchhub://menu/teacher-survey",
+   "keywords": [
+    "опрос",
+    "анкета",
+    "оценить преподавателя"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
+   "id": "catalog:section.certificates",
+   "kind": "section",
+   "title": "Справки",
+   "path": [
+    "Меню",
+    "Личный кабинет"
+   ],
+   "icon": "doc.text.fill",
+   "color": "blue",
+   "link": "bonchhub://menu/certificates",
+   "keywords": [
+    "справка об обучении",
+    "заказать справку",
+    "деканат",
+    "выписка из приказа",
+    "характеристика"
+   ],
+   "availability": "university_account",
+   "action": null,
+   "boost": 2.0
+  },
+  {
    "id": "catalog:section.wifi",
    "kind": "section",
    "title": "Wi-Fi",
    "path": [
     "Меню",
-    "Университет"
+    "Личный кабинет"
    ],
    "icon": "wifi",
    "color": "blue",
@@ -292,7 +355,9 @@
     "интернет",
     "пароль от wi-fi",
     "сеть университета",
-    "подключиться"
+    "подключиться",
+    "lms",
+    "кодовое слово"
    ],
    "availability": "university_account",
    "action": null,

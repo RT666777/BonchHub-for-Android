@@ -38,6 +38,20 @@ class AppLinkTest {
     }
 
     @Test
+    fun `the cabinet's sections open over the menu, and only signed in`() {
+        mapOf(
+            "electives" to ElectivesDestination,
+            "teacher-survey" to TeacherSurveyDestination,
+            "certificates" to CertificatesDestination,
+            "wifi" to ServiceAccessDestination,
+        ).forEach { (slug, page) ->
+            val link = appLinkOf("bonchhub://menu/$slug")
+            assertEquals(AppLink.InTab(AppLinkTab.MENU, listOf(page)), link)
+            assertTrue((link as AppLink.InTab).requiresAccount)
+        }
+    }
+
+    @Test
     fun `the notification feed has an address of its own, and it is the account's`() {
         val link = appLinkOf("bonchhub://menu/notifications") as AppLink.InTab
 
@@ -160,7 +174,7 @@ class AppLinkTest {
     @Test
     fun `what is not ours or not here is refused`() {
         assertNull(appLinkOf("https://schedule/changes"))
-        assertNull(appLinkOf("bonchhub://menu/wifi"))
+        assertNull(appLinkOf("bonchhub://menu/nowhere"))
         assertNull(appLinkOf("bonchhub://schedule/changes/extra"))
         assertNull(appLinkOf("bonchhub://wall/post/0"))
         assertNull(appLinkOf("bonchhub://wall/post/five"))
@@ -174,7 +188,7 @@ class AppLinkTest {
     fun `an unreadable link gives way to the push's type before its tab`() {
         assertEquals(
             AppLink.InTab(AppLinkTab.MENU, listOf(RecordBookDestination)),
-            resolveAppLink(listOf("bonchhub://menu/wifi", PushLinks.MENU_RECORD_BOOK)),
+            resolveAppLink(listOf("bonchhub://menu/nowhere", PushLinks.MENU_RECORD_BOOK)),
         )
     }
 
@@ -182,7 +196,7 @@ class AppLinkTest {
     fun `when no screen can be read, the tab the link points into is still somewhere`() {
         assertEquals(
             AppLink.InTab(AppLinkTab.MENU),
-            resolveAppLink(listOf("bonchhub://menu/wifi")),
+            resolveAppLink(listOf("bonchhub://menu/nowhere")),
         )
         assertEquals(
             AppLink.InTab(AppLinkTab.PROFILE),

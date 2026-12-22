@@ -60,6 +60,10 @@ import org.bonchhub.community.core.ui.ScrollToTopRegistry
 import org.bonchhub.community.feature.academicinfo.ui.AcademicInfoRoute
 import org.bonchhub.community.feature.appstatus.ui.AppStatusRoute
 import org.bonchhub.community.feature.attestation.ui.AttestationRoute
+import org.bonchhub.community.feature.cabinet.ui.CertificatesRoute
+import org.bonchhub.community.feature.cabinet.ui.ElectivesRoute
+import org.bonchhub.community.feature.cabinet.ui.ServiceAccessRoute
+import org.bonchhub.community.feature.cabinet.ui.TeacherSurveyRoute
 import org.bonchhub.community.feature.auth.ui.SignInRoute
 import org.bonchhub.community.feature.diary.ui.DiaryRoute
 import org.bonchhub.community.feature.diary.ui.DiarySubjectRoute
@@ -992,6 +996,10 @@ private fun androidx.navigation.NavGraphBuilder.menuGraph(navController: NavHost
         datingPages(navController)
 
         composable<AttestationDestination> { AttestationRoute(onBack = onBack) }
+        composable<ElectivesDestination> { ElectivesRoute(onBack = onBack) }
+        composable<TeacherSurveyDestination> { TeacherSurveyRoute(onBack = onBack) }
+        composable<CertificatesDestination> { CertificatesRoute(onBack = onBack) }
+        composable<ServiceAccessDestination> { ServiceAccessRoute(onBack = onBack) }
         composable<StudyPlanDestination> { StudyPlanRoute(onBack = onBack) }
         composable<SemesterProgressDestination> {
             SemesterProgressRoute(

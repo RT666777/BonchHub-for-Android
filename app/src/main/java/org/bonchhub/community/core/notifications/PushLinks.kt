@@ -10,6 +10,8 @@ object PushLinks {
     const val SCHEDULE_CHANGES = "$SCHEME://schedule/changes"
     const val MENU_RECORD_BOOK = "$SCHEME://menu/zachetka"
     const val MENU_ATTESTATION = "$SCHEME://menu/attestation"
+    const val MENU_ELECTIVES = "$SCHEME://menu/electives"
+    const val MENU_TEACHER_SURVEY = "$SCHEME://menu/teacher-survey"
     const val MENU_TEACHERS = "$SCHEME://menu/teachers"
     const val MESSAGES_TEACHERS = "$SCHEME://messages/teachers"
     const val MESSAGES_USERS = "$SCHEME://messages/users"
@@ -48,6 +50,8 @@ object PushLinks {
         "lk_group_files" -> MESSAGES_GROUP_FILES
         "lk_zachetka" -> MENU_RECORD_BOOK
         "lk_attestation" -> MENU_ATTESTATION
+        "lk_electives" -> MENU_ELECTIVES
+        "lk_teacher_survey" -> MENU_TEACHER_SURVEY
         "messenger_message" -> data.long(KEY_CHAT_ID)?.let { chat(it, data[KEY_SENDER_USER_ID]) }
             ?: MESSAGES_USERS
         "review_comment" -> {

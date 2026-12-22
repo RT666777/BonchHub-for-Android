@@ -99,15 +99,15 @@ class SearchTargetsTest {
 
     @Test
     fun `what this build lacks leads nowhere`() {
-        assertNull(searchTargetOf(row(SearchKind.SECTION, "bonchhub://menu/wifi"), true))
+        assertNull(searchTargetOf(row(SearchKind.SECTION, "bonchhub://menu/nowhere"), true))
         assertNull(searchTargetOf(row(SearchKind.SETTING, "bonchhub://profile/app?highlight=app-animations"), true))
         assertNull(searchTargetOf(row(SearchKind.SECTION, "bonchhub://profile/roles"), true))
-        assertNull("locked does not make a missing screen appear", searchTargetOf(row(SearchKind.SECTION, "bonchhub://menu/wifi", locked = "university_account"), true))
+        assertNull("locked does not make a missing screen appear", searchTargetOf(row(SearchKind.SECTION, "bonchhub://menu/nowhere", locked = "university_account"), true))
     }
 
     @Test
     fun `the server's answer loses what cannot open, its counts shrink and an empty section goes`() {
-        val wifi = row(SearchKind.SECTION, "bonchhub://menu/wifi")
+        val wifi = row(SearchKind.SECTION, "bonchhub://menu/nowhere")
         val diary = row(SearchKind.SECTION, "bonchhub://menu/diary")
         val roles = row(SearchKind.SECTION, "bonchhub://profile/roles")
         val answer = SearchResponse(

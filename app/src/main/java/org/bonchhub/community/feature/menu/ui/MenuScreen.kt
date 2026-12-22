@@ -63,6 +63,7 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.pluralStringResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.text.style.TextOverflow
@@ -84,6 +85,7 @@ import org.bonchhub.community.core.designsystem.theme.LocalAccentPalette
 import org.bonchhub.community.core.ui.LocalCollapsingAppBar
 import org.bonchhub.community.core.ui.ScrollToTopHandler
 import org.bonchhub.community.core.ui.collapsingAppBarScroll
+import org.bonchhub.community.core.ui.openUrl
 import org.bonchhub.community.feature.groupboard.domain.GroupMenuBadge
 import org.bonchhub.community.feature.menu.ui.components.AccountSheet
 import org.bonchhub.community.feature.menu.ui.components.LinkAccountSheet
@@ -174,6 +176,7 @@ fun MenuScreen(
     search: MenuSearch,
 ) {
     var sheet by remember { mutableStateOf<MenuSheet?>(null) }
+    val context = LocalContext.current
     val scrollBehavior = TopAppBarDefaults.pinnedScrollBehavior()
     val listState = rememberLazyListState()
     val resultsState = rememberLazyListState()
@@ -286,6 +289,8 @@ fun MenuScreen(
                                         onClick = {
                                             if (uiState.isLocked(entry)) {
                                                 sheet = MenuSheet.Locked(entry)
+                                            } else if (entry.url != null) {
+                                                context.openUrl(entry.url)
                                             } else {
                                                 onOpenSection(entry.route)
                                             }
@@ -512,6 +517,13 @@ private fun MenuRow(
                 modifier = Modifier.size(18.dp),
             )
 
+            entry.url != null -> Icon(
+                imageVector = BonchIcons.OpenInNew,
+                contentDescription = null,
+                tint = MaterialTheme.colorScheme.onSurfaceVariant,
+                modifier = Modifier.size(18.dp),
+            )
+
             entry.isComingSoon -> BonchBadge(
                 text = stringResource(R.string.label_coming_soon),
                 container = MaterialTheme.colorScheme.surfaceContainerHighest,
@@ -585,6 +597,11 @@ internal fun MenuEntry.accent(): AccentColors = with(LocalAccentPalette.current)
         MenuEntry.DATING -> red
         MenuEntry.PUBLIC_USERS -> orange
         MenuEntry.APP_STATUS -> blue
+        MenuEntry.ELECTIVES -> indigo
+        MenuEntry.TEACHER_SURVEY -> orange
+        MenuEntry.CERTIFICATES -> blue
+        MenuEntry.SERVICE_ACCESS -> cyan
+        MenuEntry.LIBRARY -> purple
     }
 }
 
@@ -604,4 +621,9 @@ internal fun MenuEntry.icon(): ImageVector = when (this) {
     MenuEntry.PUBLIC_USERS -> Icons.Default.AccountCircle
     MenuEntry.NAVIGATOR -> Icons.Default.Place
     MenuEntry.APP_STATUS -> BonchIcons.BarChart
+    MenuEntry.ELECTIVES -> BonchIcons.TouchApp
+    MenuEntry.TEACHER_SURVEY -> BonchIcons.HowToReg
+    MenuEntry.CERTIFICATES -> BonchIcons.Description
+    MenuEntry.SERVICE_ACCESS -> BonchIcons.Wifi
+    MenuEntry.LIBRARY -> BonchIcons.LocalLibrary
 }

@@ -34,6 +34,8 @@ object BonchIcons {
     val Widgets: ImageVector @Composable get() = vector(R.drawable.ic_widgets)
     val Lightbulb: ImageVector @Composable get() = vector(R.drawable.ic_lightbulb)
     val Language: ImageVector @Composable get() = vector(R.drawable.ic_language)
+    val Wifi: ImageVector @Composable get() = vector(R.drawable.ic_wifi)
+    val LocalLibrary: ImageVector @Composable get() = vector(R.drawable.ic_local_library)
 
     val Notifications: ImageVector @Composable get() = vector(R.drawable.ic_notification)
 

@@ -30,6 +30,16 @@ enum class PushType(
         channel = BonchNotificationChannel.GROUP_FILES,
         pref = NotificationPreferences::groupFiles,
     ),
+    ELECTIVES(
+        wireName = "lk_electives",
+        channel = BonchNotificationChannel.CABINET_EVENTS,
+        pref = NotificationPreferences::electives,
+    ),
+    TEACHER_SURVEY(
+        wireName = "lk_teacher_survey",
+        channel = BonchNotificationChannel.CABINET_EVENTS,
+        pref = NotificationPreferences::teacherSurvey,
+    ),
     AUTO_ATTENDANCE(
         wireName = "auto_mark",
         channel = BonchNotificationChannel.AUTO_ATTENDANCE,

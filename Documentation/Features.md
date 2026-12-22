@@ -35,6 +35,17 @@ Open any route with `bash Scripts/demo.sh ROUTE`. Paths are relative to the repo
 | Auto attendance | `menu/auto-attendance` | [AutoAttendanceScreen](../app/src/main/java/org/bonchhub/community/feature/university/ui/AutoAttendanceScreen.kt) | [UniversityData](../app/src/main/java/org/bonchhub/community/feature/university/data/UniversityData.kt) |
 | Teachers | `menu/teachers` | [TeachersScreen](../app/src/main/java/org/bonchhub/community/feature/teachers/ui/TeachersScreen.kt) | [TeachersData](../app/src/main/java/org/bonchhub/community/feature/teachers/data/TeachersData.kt) |
 
+## Cabinet
+
+The phone reads these sections from the university cabinet itself, see [Cabinet.md](Modules/Cabinet.md). The library entry opens the university website.
+
+| Screen | Route | Start here | Demo data |
+|---|---|---|---|
+| Electives | `menu/electives` | [ElectivesRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
+| Teacher survey | `menu/teacher-survey` | [TeacherSurveyRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
+| Certificates | `menu/certificates` | [CertificatesRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
+| Wi-Fi and LMS | `menu/wifi` | [ServiceAccessRoute](../app/src/main/java/org/bonchhub/community/feature/cabinet/ui/CabinetScreens.kt) | [CabinetServicesData](../app/src/main/java/org/bonchhub/community/feature/cabinet/data/CabinetServicesData.kt) |
+
 ## People
 
 | Screen | Route | Start here | Demo data |
